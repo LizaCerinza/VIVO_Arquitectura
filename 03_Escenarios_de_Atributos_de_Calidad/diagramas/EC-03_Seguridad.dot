@@ -1,16 +1,17 @@
-digraph VIVO {
-graph [rankdir=TB, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="EC-03 · Seguridad ante operación no autorizada", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
-node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
-edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
-"0" [label="Fuente\nUsuario registrado con una\ncuenta legítima o comprometida", fillcolor="#e8f0fa"];
-"1" [label="Estímulo\nSolicita, consulta o intenta\nexpedir usando identidad,\nvehículo o solicitud de otro sin\npermiso; o la vinculación fue\nrevocada.", fillcolor="#e8f0fa"];
-"2" [label="Artefacto\nIdentidad, autorización,\nconsola, procesador y\nalmacenamiento documental.", fillcolor="#e8f0fa"];
-"3" [label="Ambiente\nOperación normal; varios\ntransportadores y permisos\ndistintos, incluso trabajos en\ncola.", fillcolor="#e8f0fa"];
-"4" [label="Respuesta\nRechazar sin revelar existencia\nni datos, registrar intento,\nrevalidar permiso y vigencia\nantes de ejecutar; alertar ante\nabuso repetido. Nunca llamar al\nRNDC si no hay autorización\nválida.", fillcolor="#e8f0fa"];
-"5" [label="Medida\n100% de casos negativos del\nconjunto de pruebas rechazados y\nauditados, 0 datos ajenos\nexpuestos, 0 llamadas oficiales\nno autorizadas; alerta ≤ 5 min\ndespués de 3 intentos (umbral\npropuesto).", fillcolor="#e8f0fa"];
-"0" -> "1" [label=""];
-"1" -> "2" [label=""];
-"2" -> "3" [label=""];
-"3" -> "4" [label=""];
-"4" -> "5" [label=""];
+digraph G {
+graph [rankdir=LR, bgcolor="#ffffff", pad="0.22", nodesep="0.32", ranksep="0.52", splines=polyline, fontname="Inter", labelloc=t,labeljust=l, label=<<FONT POINT-SIZE="22" COLOR="#18354d"><B>EC-03 · Seguridad</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="11" COLOR="#64748b">Estímulo, respuesta y control del escenario</FONT>>];
+node [shape=box,style="rounded,filled",fontname="Inter",margin="0.10,0.075",penwidth=1.25];
+edge [color="#64748b",fontcolor="#475569",fontname="Inter",fontsize=10,arrowsize=0.65,penwidth=1.15];
+a [fillcolor="#f1f5f9",color="#94a3b8",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Usuario</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Legítimo o comprometido</FONT></TD></TR></TABLE>>];
+b [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Identidad y vínculo</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Actor, vehículo y operación</FONT></TD></TR></TABLE>>];
+c [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Validación contextual</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Permiso y versión vigentes</FONT></TD></TR></TABLE>>];
+d [fillcolor="#fff2e7",color="#e5a576",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Denegar y auditar</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Sin datos ajenos ni llamada<BR ALIGN="LEFT"/>oficial</FONT></TD></TR></TABLE>>];
+f [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Revalidar en worker</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Antes de acción oficial</FONT></TD></TR></TABLE>>];
+g [fillcolor="#f4edff",color="#b5a0e4",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Tramitar</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Solo con habilitación</FONT></TD></TR></TABLE>>];
+a -> b [];
+b -> c [];
+c -> d [label="Sin permiso"];
+c -> f [label="Permitido"];
+f -> d [label="Revocado",constraint="false"];
+f -> g [label="Vigente"];
 }

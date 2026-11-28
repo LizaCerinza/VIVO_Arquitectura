@@ -1,21 +1,22 @@
-# ADR-005 · Identificador interno, estados verificables y conciliación
+# ADR-005 · Identidad de operación, estados verificables y conciliación
 
 ## Estado
-Propuesto para el diseño objetivo académico (28 de noviembre de 2026). El replanteamiento general fue aprobado por el negocio en la conversación; la implementación, revisión del equipo y validación de controles quedan pendientes. No equivale a aceptación de riesgos ni autorización productiva.
+Decisión del diseño objetivo académico. Su verificación corresponde a la implementación y no autoriza por sí sola la puesta en servicio.
 
 ## Contexto
-D-01/D-04; EC-02. Un timeout no demuestra rechazo; el identificador local no prueba idempotencia RNDC.
+D-01/D-04, EC-02. Timeout no prueba rechazo; UUID local no prueba idempotencia RNDC.
 
 ## Decisión
-Definir identidad estable de operación de transporte y de etapa/ocurrencia legítima, independiente de la versión de datos; unicidad y reserva atómica; registrar intento antes de llamada, evidencia y cambios de estado juntos. Ante resultado incierto, bloquear recreación y consultar con contrato validado; si no es concluyente, revisar manualmente sin repetir. Comparar reenvío automático (riesgo de duplicado), no reintentar nunca (puede dejar trabajo sin resolver) y conciliación controlada elegida. Solo repetir creación con no ejecución verificable o idempotencia externa probada.
+Identidad de operación real y etapa/ocurrencia legítima estable, independiente de versiones. Detectar solicitudes equivalentes y revisar ambigüedad. Unicidad y reserva atómica, intento antes de llamada y estado/evidencia juntos. Bloquear recreación incierta; consulta validada o revisión sin reenvío. Comparar reenvío automático, nunca reintentar y conciliación controlada. Repetir solo con no ejecución verificable o idempotencia externa probada y permiso vigente.
 
 ## Consecuencias
-Previene duplicados locales y reduce riesgo externo; sacrifica tiempo de resolución y requiere operador y contrato de consulta. Registrar cada remesa/etapa separada y no recrear etapas confirmadas.
+Previene duplicados locales y reduce riesgo externo a cambio de tiempo de resolución y carga operativa. Cada remesa/etapa conserva su resultado; no recrear etapas confirmadas.
 
 ## Cumplimiento
-VAL-02/05/06: respuesta perdida tras creación, concurrencia, caída del worker y evidencia tardía; 0 estados oficiales sin evidencia; pruebas de contrato y conciliación.
+VAL-02/05/06/11/15: respuesta perdida, concurrencia, caída del worker, solicitudes distintas del mismo viaje, restauración; 0 estados oficiales sin evidencia.
 
 ## Notas
-R-02/08/10. Ver máquina de estados 5.5. Un resultado negativo de consulta no basta sin semántica probada. Consultar [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+R-02/08/10/15; una consulta negativa no basta; ADR-008 para restauración. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 
-**Refinamiento (VAL-11/15):** detectar solicitudes diferentes referidas a una misma operación; revisar ambigúedad sin crear. Las versiones e intentos se almacenan por separado. Tras restauración, aplicar ADR-008 antes de reactivar creaciones.
+---
+[Volver al índice general](../README.md)

@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="532pt" height="421pt" viewBox="0.00 0.00 531.68 420.68" role="img" aria-label="EC-05 · Trazabilidad">
+<title>EC-05 · Trazabilidad</title><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 404.84)">
+<title>G</title>
+<polygon fill="#ffffff" stroke="transparent" points="-15.84,15.84 -15.84,-404.84 515.84,-404.84 515.84,15.84 -15.84,15.84"/>
+<text text-anchor="start" x="8" y="-368.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="22.00" fill="#18354d">EC-05 · Trazabilidad</text>
+<text text-anchor="start" x="8" y="-355.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.00" fill="#64748b">Estímulo, respuesta y control del escenario</text>
+<!-- a -->
+<g id="node1" class="node">
+<title>a</title>
+<path fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.25" d="M330,-348C330,-348 206,-348 206,-348 200,-348 194,-342 194,-336 194,-336 194,-320 194,-320 194,-314 200,-308 206,-308 206,-308 330,-308 330,-308 336,-308 342,-314 342,-320 342,-320 342,-336 342,-336 342,-342 336,-348 330,-348"/>
+<text text-anchor="start" x="235" y="-329.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Cumplimiento</text>
+<text text-anchor="start" x="237" y="-319" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Consulta autorizada</text>
+<g transform="translate(209.00,-339.00) scale(.87)" fill="none" stroke="#334155" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3.1"/><path d="M5 20v-2.3a7 7 0 0 1 14 0V20"/></g></g>
+<!-- b -->
+<g id="node2" class="node">
+<title>b</title>
+<path fill="#eaf7ef" stroke="#8dbb9b" stroke-width="1.25" d="M326,-271C326,-271 210,-271 210,-271 204,-271 198,-265 198,-259 198,-259 198,-243 198,-243 198,-237 204,-231 210,-231 210,-231 326,-231 326,-231 332,-231 338,-237 338,-243 338,-243 338,-259 338,-259 338,-265 332,-271 326,-271"/>
+<text text-anchor="start" x="239" y="-252.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Autorización</text>
+<text text-anchor="start" x="247.5" y="-242" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Validar recurso</text>
+<g transform="translate(213.00,-262.00) scale(.87)" fill="none" stroke="#166534" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 6v6c0 4.5-3.8 8-9 10-5.2-2-9-5.5-9-10V6z"/><path d="m7.5 12 3 3 6-6"/></g></g>
+<!-- a&#45;&gt;b -->
+<g id="edge1" class="edge">
+<title>a-&gt;b</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M268,-307.69C268,-298.59 268,-287.6 268,-277.81"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="270.28,-277.75 268,-271.25 265.73,-277.75 270.28,-277.75"/>
+</g>
+<!-- c -->
+<g id="node3" class="node">
+<title>c</title>
+<path fill="#eaf1ff" stroke="#7198df" stroke-width="1.25" d="M336,-194C336,-194 200,-194 200,-194 194,-194 188,-188 188,-182 188,-182 188,-166 188,-166 188,-160 194,-154 200,-154 200,-154 336,-154 336,-154 342,-154 348,-160 348,-166 348,-166 348,-182 348,-182 348,-188 342,-194 336,-194"/>
+<text text-anchor="start" x="229" y="-175.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Correlación</text>
+<text text-anchor="start" x="229" y="-165" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Identidad de operación</text>
+<g transform="translate(203.00,-185.00) scale(.87)" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.2M10 6.5h.2M8 13l-2 2 2 2m8-4 2 2-2 2"/></g></g>
+<!-- b&#45;&gt;c -->
+<g id="edge2" class="edge">
+<title>b-&gt;c</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M268,-230.69C268,-221.59 268,-210.6 268,-200.81"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="270.28,-200.75 268,-194.25 265.73,-200.75 270.28,-200.75"/>
+</g>
+<!-- d -->
+<g id="node4" class="node">
+<title>d</title>
+<path fill="#e8f7f5" stroke="#70b7b0" stroke-width="1.25" d="M156,-117C156,-117 12,-117 12,-117 6,-117 0,-111 0,-105 0,-105 0,-89 0,-89 0,-83 6,-77 12,-77 12,-77 156,-77 156,-77 162,-77 168,-83 168,-89 168,-89 168,-105 168,-105 168,-111 162,-117 156,-117"/>
+<text text-anchor="start" x="41" y="-98.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Versiones</text>
+<text text-anchor="start" x="41" y="-88" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Datos, reglas y permisos</text>
+<g transform="translate(15.00,-108.00) scale(.87)" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g></g>
+<!-- c&#45;&gt;d -->
+<g id="edge3" class="edge">
+<title>c-&gt;d</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M221.09,-153.88C195.46,-143.43 163.63,-130.46 137.1,-119.64"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="137.7,-117.43 130.82,-117.08 135.98,-121.65 137.7,-117.43"/>
+</g>
+<!-- e -->
+<g id="node5" class="node">
+<title>e</title>
+<path fill="#e8f7f5" stroke="#70b7b0" stroke-width="1.25" d="M333,-117C333,-117 203,-117 203,-117 197,-117 191,-111 191,-105 191,-105 191,-89 191,-89 191,-83 197,-77 203,-77 203,-77 333,-77 333,-77 339,-77 345,-83 345,-89 345,-89 345,-105 345,-105 345,-111 339,-117 333,-117"/>
+<text text-anchor="start" x="232" y="-98.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Intentos</text>
+<text text-anchor="start" x="232" y="-88" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Resultado y evidencia</text>
+<g transform="translate(206.00,-108.00) scale(.87)" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g></g>
+<!-- c&#45;&gt;e -->
+<g id="edge4" class="edge">
+<title>c-&gt;e</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M268,-153.69C268,-144.59 268,-133.6 268,-123.81"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="270.28,-123.75 268,-117.25 265.73,-123.75 270.28,-123.75"/>
+</g>
+<!-- f -->
+<g id="node6" class="node">
+<title>f</title>
+<path fill="#e8f7f5" stroke="#70b7b0" stroke-width="1.25" d="M488,-117C488,-117 380,-117 380,-117 374,-117 368,-111 368,-105 368,-105 368,-89 368,-89 368,-83 374,-77 380,-77 380,-77 488,-77 488,-77 494,-77 500,-83 500,-89 500,-89 500,-105 500,-105 500,-111 494,-117 488,-117"/>
+<text text-anchor="start" x="409" y="-98.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Entrega</text>
+<text text-anchor="start" x="409" y="-88" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Auditoría y cierre</text>
+<g transform="translate(383.00,-108.00) scale(.87)" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g></g>
+<!-- c&#45;&gt;f -->
+<g id="edge5" class="edge">
+<title>c-&gt;f</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M310.32,-153.88C333.34,-143.48 361.91,-130.57 385.8,-119.78"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="386.77,-121.83 391.76,-117.08 384.9,-117.69 386.77,-121.83"/>
+</g>
+<!-- g -->
+<g id="node7" class="node">
+<title>g</title>
+<path fill="#eaf7ef" stroke="#8dbb9b" stroke-width="1.25" d="M346.5,-40C346.5,-40 189.5,-40 189.5,-40 183.5,-40 177.5,-34 177.5,-28 177.5,-28 177.5,-12 177.5,-12 177.5,-6 183.5,0 189.5,0 189.5,0 346.5,0 346.5,0 352.5,0 358.5,-6 358.5,-12 358.5,-12 358.5,-28 358.5,-28 358.5,-34 352.5,-40 346.5,-40"/>
+<text text-anchor="start" x="219" y="-21.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Historia verificable</text>
+<text text-anchor="start" x="245" y="-11" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Sin datos ajenos</text>
+<g transform="translate(192.50,-31.00) scale(.87)" fill="none" stroke="#166534" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 6v6c0 4.5-3.8 8-9 10-5.2-2-9-5.5-9-10V6z"/><path d="m7.5 12 3 3 6-6"/></g></g>
+<!-- d&#45;&gt;g -->
+<g id="edge6" class="edge">
+<title>d-&gt;g</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M130.91,-76.88C156.54,-66.43 188.37,-53.46 214.9,-42.64"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="216.02,-44.65 221.18,-40.08 214.3,-40.43 216.02,-44.65"/>
+</g>
+<!-- e&#45;&gt;g -->
+<g id="edge7" class="edge">
+<title>e-&gt;g</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M268,-76.69C268,-67.59 268,-56.6 268,-46.81"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="270.28,-46.75 268,-40.25 265.73,-46.75 270.28,-46.75"/>
+</g>
+<!-- f&#45;&gt;g -->
+<g id="edge8" class="edge">
+<title>f-&gt;g</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M391.68,-76.88C368.66,-66.48 340.09,-53.57 316.2,-42.78"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="317.1,-40.69 310.24,-40.08 315.23,-44.83 317.1,-40.69"/>
+</g>
+</g>
+</svg>

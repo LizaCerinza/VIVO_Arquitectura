@@ -1,22 +1,16 @@
-digraph VIVO {
-graph [rankdir=LR, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="EC-03 · Seguridad · Mecanismos de diseño", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
-node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
-edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
-"T1" [label="T1 · Identificar y autenticar actores\n[Resistir]\nIdentidad — Alta verificada;\ncanal no prueba identidad por sí\nsolo; consola con MFA.", fillcolor="#e8f0fa"];
-"T2" [label="T2 · Autorizar actores y separar entidades\n[Resistir]\nAutorización, consultas y worker\n— Permiso por persona, vínculo,\nvehículo, solicitud y operación;\nmínimo privilegio y revocación.", fillcolor="#e8f0fa"];
-"T3" [label="T3 · Validar entrada e integridad del mensaje\n[Resistir/detectar]\nGateway y documentos — Firma\nwebhook, tamaño/tipo, cuarentena\ny análisis; datos extraídos no\nson autoridad.", fillcolor="#e8f0fa"];
-"T4" [label="T4 · Limitar exposición y cifrar\n[Resistir]\nBD y almacén documental — Acceso\nprivado, cifrado en\ntránsito/reposo, credenciales en\ngestor de secretos; sin datos\npersonales en logs.", fillcolor="#e8f0fa"];
-"T5" [label="T5 · Detectar intrusión y restringir acceso\n[Detectar/reaccionar]\nGateway, identidad y monitor —\nRegistrar abuso, limitar\nintentos y alertar con revisión;\nevitar bloqueo abusivo.", fillcolor="#e8f0fa"];
-"T6" [label="T6 · Auditoría e informar a actores\n[Recuperar/reaccionar]\nAuditoría y monitor — Evidencias\nprotegidas y revisión de\nincidentes; no confundir\nauditoría con no repudio.", fillcolor="#e8f0fa"];
-"P1" [label="P1 · Security Gateway\n[Patrón]\nEntrada — Control de entrada y\npolíticas comunes; no sustituye\nautorización de negocio.", fillcolor="#e8f0fa"];
-"P2" [label="P2 · Intercepting Validator\n[Patrón]\nEntrada — Validar mensajes antes\nde llegar al dominio.", fillcolor="#e8f0fa"];
-"objetivo" [label="EC-03\n[Objetivo]\nRespuesta y medida del\nescenario.", fillcolor="#d3e5fa"];
-"T1" -> "objetivo" [label="Apoya"];
-"T2" -> "objetivo" [label="Apoya"];
-"T3" -> "objetivo" [label="Apoya"];
-"T4" -> "objetivo" [label="Apoya"];
-"T5" -> "objetivo" [label="Apoya"];
-"T6" -> "objetivo" [label="Apoya"];
-"P1" -> "objetivo" [label="Apoya"];
-"P2" -> "objetivo" [label="Apoya"];
+digraph G {
+graph [rankdir=TB, bgcolor="#ffffff", pad="0.22", nodesep="0.32", ranksep="0.52", splines=polyline, fontname="Inter", labelloc=t,labeljust=l, label=<<FONT POINT-SIZE="22" COLOR="#18354d"><B>Tácticas y patrones · Seguridad</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="11" COLOR="#64748b">Controles seleccionados para el escenario principal</FONT>>];
+node [shape=box,style="rounded,filled",fontname="Inter",margin="0.10,0.075",penwidth=1.25];
+edge [color="#64748b",fontcolor="#475569",fontname="Inter",fontsize=10,arrowsize=0.65,penwidth=1.15];
+a [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Security Gateway</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">TLS, firma y límites</FONT></TD></TR></TABLE>>];
+b [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Intercepting Validator</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Entrada, tipo y cuarentena</FONT></TD></TR></TABLE>>];
+c [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Autenticación</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Alta verificada, MFA</FONT></TD></TR></TABLE>>];
+d [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Autorización contextual</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Actor, recurso y vigencia</FONT></TD></TR></TABLE>>];
+e [fillcolor="#e8f7f5",color="#70b7b0",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Datos protegidos</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Cifrado y acceso privado</FONT></TD></TR></TABLE>>];
+f [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Auditoría y alertas</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Detección y reacción</FONT></TD></TR></TABLE>>];
+a -> b [];
+b -> c [];
+c -> d [];
+d -> e [];
+d -> f [];
 }

@@ -1,19 +1,20 @@
-digraph VIVO {
-graph [rankdir=LR, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="C4 · Nivel 1 · Contexto de VIVO (objetivo)", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
-node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
-edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
-"conductor" [label="Conductor / propietario\n[Persona]\nSolicita, confirma y consulta\noperaciones autorizadas.", fillcolor="#e6edf5"];
-"operador" [label="Operador VIVO\n[Persona]\nRevisa excepciones y\nseguimiento.", fillcolor="#e6edf5"];
-"cumplimiento" [label="Responsable de cumplimiento / administrador\n[Persona]\nConfigura reglas y permisos;\ncontrola habilitación.", fillcolor="#e6edf5"];
-"whatsapp" [label="WhatsApp Business Platform\n[Sistema externo]\nCanal externo de mensajes y\nmedios.", fillcolor="#edf0f2"];
-"rndc" [label="RNDC\n[Sistema externo]\nSistema oficial de registro de\noperaciones.", fillcolor="#edf0f2"];
-"extractor" [label="Extracción documental (opcional)\n[Sistema externo]\nOCR/IA de candidatos; sin\nautoridad ni credenciales RNDC.", fillcolor="#edf0f2"];
-"vivo" [label="VIVO\n[Sistema de software]\nGestiona operaciones de\ntransporte y trámites\nautorizados.", fillcolor="#d3e5fa"];
-"conductor" -> "whatsapp" [label="Solicita y confirma\n[Chat]"];
-"whatsapp" -> "vivo" [label="Entrega mensajes y medios\n[HTTPS]"];
-"vivo" -> "whatsapp" [label="Notifica estado y resultado\n[HTTPS]"];
-"operador" -> "vivo" [label="Revisa y gestiona excepciones\n[HTTPS]"];
-"cumplimiento" -> "vivo" [label="Controla permisos y reglas\n[HTTPS]"];
-"vivo" -> "rndc" [label="Tramita y consulta\n[Servicio web]"];
-"vivo" -> "extractor" [label="Extrae candidatos opcionalmente\n[Adaptador]"];
+digraph G {
+graph [rankdir=LR, bgcolor="#ffffff", pad="0.22", nodesep="0.32", ranksep="0.52", splines=polyline, fontname="Inter", labelloc=t,labeljust=l, label=<<FONT POINT-SIZE="22" COLOR="#18354d"><B>C4 · Nivel 1 · Contexto</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="11" COLOR="#64748b">Personas, límite del sistema y dependencias externas</FONT>>];
+node [shape=box,style="rounded,filled",fontname="Inter",margin="0.10,0.075",penwidth=1.25];
+edge [color="#64748b",fontcolor="#475569",fontname="Inter",fontsize=10,arrowsize=0.65,penwidth=1.15];
+conductor [fillcolor="#f1f5f9",color="#94a3b8",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Conductor / propietario</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Solicita, confirma y consulta sus<BR ALIGN="LEFT"/>operaciones.</FONT></TD></TR></TABLE>>];
+operador [fillcolor="#f1f5f9",color="#94a3b8",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Operador VIVO</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Revisa excepciones y seguimiento.</FONT></TD></TR></TABLE>>];
+cumplimiento [fillcolor="#f1f5f9",color="#94a3b8",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Cumplimiento /<BR ALIGN="LEFT"/>administración</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Configura reglas, permisos y<BR ALIGN="LEFT"/>habilitación.</FONT></TD></TR></TABLE>>];
+whatsapp [fillcolor="#f4edff",color="#b5a0e4",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>WhatsApp Business Platform</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Canal de mensajes y medios.</FONT></TD></TR></TABLE>>];
+rndc [fillcolor="#f4edff",color="#b5a0e4",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>RNDC</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Fuente oficial de resultados.</FONT></TD></TR></TABLE>>];
+extractor [fillcolor="#f4edff",color="#b5a0e4",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Extracción documental</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">OCR/IA de candidatos, opcional,<BR ALIGN="LEFT"/>sin autoridad.</FONT></TD></TR></TABLE>>];
+vivo [fillcolor="#eaf1ff",color="#7198df",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>VIVO</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Gestión de operaciones reales de<BR ALIGN="LEFT"/>transporte.</FONT></TD></TR></TABLE>>];
+{ rank=same; conductor; operador; cumplimiento; }
+{ rank=same; rndc; extractor; }
+conductor -> whatsapp [label="Solicita y confirma"];
+whatsapp -> vivo [label="Eventos / estados",dir="both"];
+operador -> vivo [label="Revisa excepciones"];
+cumplimiento -> vivo [label="Controla reglas y permisos"];
+vivo -> rndc [label="Tramita y consulta"];
+vivo -> extractor [label="Solicita candidatos"];
 }

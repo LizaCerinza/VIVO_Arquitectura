@@ -1,9 +1,14 @@
-# Tareas · Autorización por persona, vehículo y operación
+# Actividades de construcción · Autorización por persona, vehículo y operación
 
-- [ ] Definir roles y recursos.
-- [ ] alta verificada.
-- [ ] matriz permisos.
-- [ ] revocación.
-- [ ] pruebas negativas y registros.
-- [ ] Ejecutar VAL-03 con datos sintéticos y conservar evidencia.
-- [ ] Revisar riesgos y ADR antes de implementar en producción.
+| Orden | Actividad |
+| --- | --- |
+| 1 | Diseñar alta verificada y recuperación |
+| 2 | Definir biblioteca de políticas versionadas |
+| 3 | Aplicar filtros de repositorio y MFA de consola |
+| 4 | Revalidar antes de cada acción |
+| 5 | Probar revocación y permisos negativos |
+
+Criterio de término de la implementación: evidencias de VAL-03/07/09. Ver [plan](plan.md).
+
+---
+[Volver al índice general](../../README.md)

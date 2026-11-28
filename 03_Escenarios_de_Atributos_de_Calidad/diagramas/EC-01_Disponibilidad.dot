@@ -1,16 +1,18 @@
-digraph VIVO {
-graph [rankdir=TB, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="EC-01 · Disponibilidad ante caída del RNDC", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
-node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
-edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
-"0" [label="Fuente\nRNDC", fillcolor="#e8f0fa"];
-"1" [label="Estímulo\nEl servicio no responde durante\n30 minutos.", fillcolor="#e8f0fa"];
-"2" [label="Artefacto\nRecepción, persistencia y\nprocesador de trámites.", fillcolor="#e8f0fa"];
-"3" [label="Ambiente\nPico de diseño; WhatsApp y\nalmacenamiento interno\ndisponibles.", fillcolor="#e8f0fa"];
-"4" [label="Respuesta\nPersistir eventos aceptados,\ndescargar soportes de forma\ndiferida y no confirmar\ndocumento recibido hasta\nguardarlo. Mantener solicitudes\npendientes, abrir circuito y\nalertar. Al recuperarse,\nreanudar solo trabajos\nelegibles; no repetir creaciones\ninciertas.", fillcolor="#e8f0fa"];
-"5" [label="Medida\n0 eventos aceptados perdidos en\nla prueba; p95 de recepción\ninterna ≤ 3 s; alerta ≤ 5 min;\niniciar reanudación de trabajos\nelegibles ≤ 15 min desde\nrecuperación confirmada;\nobjetivo mensual interno ≥\n99,5%, no medible en una prueba\nde 30 min.", fillcolor="#e8f0fa"];
-"0" -> "1" [label=""];
-"1" -> "2" [label=""];
-"2" -> "3" [label=""];
-"3" -> "4" [label=""];
-"4" -> "5" [label=""];
+digraph G {
+graph [rankdir=TB, bgcolor="#ffffff", pad="0.22", nodesep="0.32", ranksep="0.52", splines=polyline, fontname="Inter", labelloc=t,labeljust=l, label=<<FONT POINT-SIZE="22" COLOR="#18354d"><B>EC-01 · Disponibilidad</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="11" COLOR="#64748b">Estímulo, respuesta y control del escenario</FONT>>];
+node [shape=box,style="rounded,filled",fontname="Inter",margin="0.10,0.075",penwidth=1.25];
+edge [color="#64748b",fontcolor="#475569",fontname="Inter",fontsize=10,arrowsize=0.65,penwidth=1.15];
+wa [fillcolor="#f4edff",color="#b5a0e4",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>WhatsApp</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Eventos firmados</FONT></TD></TR></TABLE>>];
+api [fillcolor="#eaf1ff",color="#7198df",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Recepción</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Validar y persistir evento</FONT></TD></TR></TABLE>>];
+bd [fillcolor="#e8f7f5",color="#70b7b0",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>BD y trabajo</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">ACK después de commit</FONT></TD></TR></TABLE>>];
+worker [fillcolor="#eaf1ff",color="#7198df",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Worker</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Trabajo elegible</FONT></TD></TR></TABLE>>];
+rndc [fillcolor="#fff2e7",color="#e5a576",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>RNDC no responde</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">30 minutos</FONT></TD></TR></TABLE>>];
+cb [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Circuit Breaker</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Abrir, alertar y conservar<BR ALIGN="LEFT"/>pendiente</FONT></TD></TR></TABLE>>];
+re [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Recuperación</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Reanudar trabajo seguro</FONT></TD></TR></TABLE>>];
+wa -> api [];
+api -> bd [];
+bd -> worker [];
+worker -> rndc [];
+rndc -> cb [label="Timeout"];
+cb -> re [label="Recuperación confirmada"];
 }

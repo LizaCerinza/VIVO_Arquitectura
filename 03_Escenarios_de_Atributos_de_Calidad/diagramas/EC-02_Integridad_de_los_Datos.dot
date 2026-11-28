@@ -1,16 +1,18 @@
-digraph VIVO {
-graph [rankdir=TB, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="EC-02 · Integridad ante resultado incierto de expedición", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
-node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
-edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
-"0" [label="Fuente\nRNDC o red", fillcolor="#e8f0fa"];
-"1" [label="Estímulo\nSe pierde la respuesta tras\nenviar una creación oficial.", fillcolor="#e8f0fa"];
-"2" [label="Artefacto\nOrquestador, adaptador RNDC y\npersistencia de operaciones.", fillcolor="#e8f0fa"];
-"3" [label="Ambiente\nSolicitud autorizada, remesas\nprevias verificadas y operación\nen trámite.", fillcolor="#e8f0fa"];
-"4" [label="Respuesta\nMarcar resultado incierto y\nconservar referencia/intento;\nbloquear nueva creación.\nConsultar usando mecanismo\noficial confirmado; si existe\nresultado verificable, registrar\nnúmero y evidencia; si sigue\nincierto, revisión manual sin\nreenvío. Solo se habilita otro\nintento con evidencia autorizada\nde no ejecución o idempotencia\nexterna probada.", fillcolor="#e8f0fa"];
-"5" [label="Medida\n0 duplicados y 0 estados Emitida\nsin evidencia en casos de\nprueba; 100% de intentos\nauditados; asignar a\nconciliación/revisión ≤ 30 min\n(objetivo de diseño, no\nresolución oficial).", fillcolor="#e8f0fa"];
-"0" -> "1" [label=""];
-"1" -> "2" [label=""];
-"2" -> "3" [label=""];
-"3" -> "4" [label=""];
-"4" -> "5" [label=""];
+digraph G {
+graph [rankdir=TB, bgcolor="#ffffff", pad="0.22", nodesep="0.32", ranksep="0.52", splines=polyline, fontname="Inter", labelloc=t,labeljust=l, label=<<FONT POINT-SIZE="22" COLOR="#18354d"><B>EC-02 · Integridad</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="11" COLOR="#64748b">Estímulo, respuesta y control del escenario</FONT>>];
+node [shape=box,style="rounded,filled",fontname="Inter",margin="0.10,0.075",penwidth=1.25];
+edge [color="#64748b",fontcolor="#475569",fontname="Inter",fontsize=10,arrowsize=0.65,penwidth=1.15];
+a [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Etapa autorizada</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Identidad estable y reserva</FONT></TD></TR></TABLE>>];
+b [fillcolor="#e8f7f5",color="#70b7b0",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Intento persistido</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Marca posible envío</FONT></TD></TR></TABLE>>];
+c [fillcolor="#f4edff",color="#b5a0e4",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>RNDC</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Creación oficial</FONT></TD></TR></TABLE>>];
+d [fillcolor="#fff2e7",color="#e5a576",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Respuesta perdida</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Estado incierto</FONT></TD></TR></TABLE>>];
+e [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Conciliar</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Consultar con contrato válido</FONT></TD></TR></TABLE>>];
+f [fillcolor="#e8f7f5",color="#70b7b0",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Evidencia positiva</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Emitida, con número y<BR ALIGN="LEFT"/>evidencia</FONT></TD></TR></TABLE>>];
+g [fillcolor="#fff2e7",color="#e5a576",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Incertidumbre</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Bloquear y revisar sin<BR ALIGN="LEFT"/>recrear</FONT></TD></TR></TABLE>>];
+a -> b [];
+b -> c [];
+c -> d [];
+d -> e [];
+e -> f [label="Confirmada"];
+e -> g [label="No concluyente"];
 }

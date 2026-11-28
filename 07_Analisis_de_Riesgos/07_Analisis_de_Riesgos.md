@@ -1,10 +1,15 @@
 # 7. Análisis de riesgos
 
-La evaluación usa probabilidad e impacto de 1 a 3 según SA-20262-Technique-Risks pp. 10–12. Se trata de una valoración inicial del diseño, no de una probabilidad estadística ni resultado de risk storming realizado. Horizonte: construcción y primera puesta en servicio. La habilitación pendiente es una condición actual, no una autorización futura asegurada.
+Se usa una valoración cualitativa de probabilidad e impacto de 1 a 3 según SA-20262-Technique-Risks. Horizonte: construcción y primera puesta en servicio. El análisis identifica 19 exposiciones: 18 altas y una media. La habilitación es una condición de salida, no un evento probabilístico; R-01 evalúa el riesgo de intentar operar sin ella.
 
-| Documento | Contenido |
-|---|---|
-| [Matriz de riesgos](Matriz_de_Riesgos.md) | Riesgos, componentes, drivers, causas y calificación. |
-| [Plan de mitigación](Plan_de_Mitigacion.md) | Acciones para todos los riesgos medios y altos, responsables propuestos, prueba y residual. |
+![Mapa de riesgos](diagramas/Mapa_de_Riesgos.svg)
 
-Los riesgos residuales son metas condicionadas a evidencia; no se consideran reducidos ni aceptados por escribir una acción. Antes de producción el responsable debe revisar cada riesgo y bloquear salida si siguen pendientes requisitos legales o controles críticos.
+[Ampliar diagrama](diagramas/Mapa_de_Riesgos.svg)
+
+- [Matriz de riesgos](Matriz_de_Riesgos.md): causas, componentes, drivers, probabilidad e impacto.
+- [Plan de mitigación](Plan_de_Mitigacion.md): tratamiento, responsables por rol, validación y meta residual.
+
+Las metas residuales solo se aceptan tras evidencia y decisión del responsable. Las pruebas académicas no autorizan trámites oficiales.
+
+---
+[Volver al índice general](../README.md)

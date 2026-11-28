@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 520" width="1060" height="520" role="img" aria-label="Mapa de riesgos · probabilidad × impacto" font-family="Inter, Segoe UI, Arial, sans-serif"><title>Mapa de riesgos · probabilidad × impacto</title><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#64748b"/></marker></defs><rect width="1060" height="520" rx="12" fill="#fff"/>
+<text x="30" y="36" font-size="24" fill="#18354d" font-weight="700" text-anchor="start">Mapa de riesgos · probabilidad × impacto</text>
+<text x="30" y="58" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">19 exposiciones evaluadas · 18 altas · 1 media</text>
+<text x="245" y="98" font-size="15" fill="#18354d" font-weight="600" text-anchor="middle">1 Baja</text>
+<text x="495" y="98" font-size="15" fill="#18354d" font-weight="600" text-anchor="middle">2 Media</text>
+<text x="745" y="98" font-size="15" fill="#18354d" font-weight="600" text-anchor="middle">3 Alta</text>
+<text x="100" y="169" font-size="15" fill="#18354d" font-weight="600" text-anchor="end">3 Alto</text>
+<rect x="120" y="115" width="240" height="106" rx="9" fill="#fff1d4" stroke="#e2e8f0"/>
+<text x="133" y="137" font-size="13" fill="#92400e" font-weight="600" text-anchor="start">3 · Medio</text>
+<text x="133" y="159" font-size="17" fill="#92400e" font-weight="700" text-anchor="start">0 riesgos</text>
+<rect x="370" y="115" width="240" height="106" rx="9" fill="#fee9e7" stroke="#e2e8f0"/>
+<text x="383" y="137" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">6 · Alto</text>
+<text x="383" y="159" font-size="17" fill="#9a3412" font-weight="700" text-anchor="start">16 riesgos</text>
+<text x="383" y="176" font-size="11" fill="#9a3412" font-weight="400" text-anchor="start">03, 04, 05, 06, 07, 08, 10, 11</text>
+<text x="383" y="190" font-size="11" fill="#9a3412" font-weight="400" text-anchor="start">12, 13, 14, 15, 16, 17, 18, 19</text>
+<rect x="620" y="115" width="240" height="106" rx="9" fill="#fee9e7" stroke="#e2e8f0"/>
+<text x="633" y="137" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">9 · Alto</text>
+<text x="633" y="159" font-size="17" fill="#9a3412" font-weight="700" text-anchor="start">2 riesgos</text>
+<text x="633" y="176" font-size="11" fill="#9a3412" font-weight="400" text-anchor="start">01, 02</text>
+<text x="100" y="285" font-size="15" fill="#18354d" font-weight="600" text-anchor="end">2 Medio</text>
+<rect x="120" y="231" width="240" height="106" rx="9" fill="#e9f5ed" stroke="#e2e8f0"/>
+<text x="133" y="253" font-size="13" fill="#166534" font-weight="600" text-anchor="start">2 · Bajo</text>
+<text x="133" y="275" font-size="17" fill="#166534" font-weight="700" text-anchor="start">0 riesgos</text>
+<rect x="370" y="231" width="240" height="106" rx="9" fill="#fff1d4" stroke="#e2e8f0"/>
+<text x="383" y="253" font-size="13" fill="#92400e" font-weight="600" text-anchor="start">4 · Medio</text>
+<text x="383" y="275" font-size="17" fill="#92400e" font-weight="700" text-anchor="start">1 riesgo</text>
+<text x="383" y="292" font-size="11" fill="#92400e" font-weight="400" text-anchor="start">09</text>
+<rect x="620" y="231" width="240" height="106" rx="9" fill="#fee9e7" stroke="#e2e8f0"/>
+<text x="633" y="253" font-size="13" fill="#9a3412" font-weight="600" text-anchor="start">6 · Alto</text>
+<text x="633" y="275" font-size="17" fill="#9a3412" font-weight="700" text-anchor="start">0 riesgos</text>
+<text x="100" y="401" font-size="15" fill="#18354d" font-weight="600" text-anchor="end">1 Bajo</text>
+<rect x="120" y="347" width="240" height="106" rx="9" fill="#e9f5ed" stroke="#e2e8f0"/>
+<text x="133" y="369" font-size="13" fill="#166534" font-weight="600" text-anchor="start">1 · Bajo</text>
+<text x="133" y="391" font-size="17" fill="#166534" font-weight="700" text-anchor="start">0 riesgos</text>
+<rect x="370" y="347" width="240" height="106" rx="9" fill="#e9f5ed" stroke="#e2e8f0"/>
+<text x="383" y="369" font-size="13" fill="#166534" font-weight="600" text-anchor="start">2 · Bajo</text>
+<text x="383" y="391" font-size="17" fill="#166534" font-weight="700" text-anchor="start">0 riesgos</text>
+<rect x="620" y="347" width="240" height="106" rx="9" fill="#fff1d4" stroke="#e2e8f0"/>
+<text x="633" y="369" font-size="13" fill="#92400e" font-weight="600" text-anchor="start">3 · Medio</text>
+<text x="633" y="391" font-size="17" fill="#92400e" font-weight="700" text-anchor="start">0 riesgos</text>
+<text x="120" y="486" font-size="13" fill="#64748b" font-weight="400" text-anchor="start">Los números corresponden a los identificadores R-01 a R-19. El residual requiere evidencia.</text>
+</svg>

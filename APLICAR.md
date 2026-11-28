@@ -1,5 +1,8 @@
-# Incorporar y revisar cambios
+# Consulta de la entrega
 
-La actualización se preparó sobre la versión de arquitectura del commit `151c5cf174de053fd46670204106d8fe377e5259`. No sustituir cambios locales incompatibles. Revisar `git status` y `git diff`; mantener fuentes anteriores en historial Git. La aplicación no hace commit, push ni merge automáticos. Las autoras deben revisar los cambios y subirlos manualmente cuando los aprueben.
+La documentación se consulta desde el [índice general](README.md) o el [portal de documentación](index.html), que se abre en el navegador desde la carpeta extraída. La [presentación de sustentación](08_Evaluacion_de_Arquitectura/presentacion/VIVO_Presentacion.html) permite avanzar con las flechas del teclado, consultar el guion y usar pantalla completa.
 
-Verificar diagramas Mermaid y DSL de Structurizr, abrir presentación HTML y comprobar los enlaces. Consultar [validación documental](VALIDACION_DOCUMENTAL.md) y [plan de validación](08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md). No ejecutar RNDC real ni usar datos personales en pruebas.
+Los Markdown contienen los diagramas SVG en rutas relativas. No se requiere instalar paquetes ni ejecutar código para leer la entrega.
+
+---
+[Volver al índice general](README.md)

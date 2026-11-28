@@ -1,9 +1,14 @@
-# Tareas · Recepción de solicitud
+# Actividades de construcción · Recepción de solicitud
 
-- [ ] Diseñar contrato webhook.
-- [ ] restricción única.
-- [ ] transacción evento+trabajo.
-- [ ] simulador.
-- [ ] errores de descarga y reenvío.
-- [ ] Ejecutar VAL-01/04/05 con datos sintéticos y conservar evidencia.
-- [ ] Revisar riesgos y ADR antes de implementar en producción.
+| Orden | Actividad |
+| --- | --- |
+| 1 | Definir contrato de webhook y firma |
+| 2 | Persistir evento y trabajo en una transacción |
+| 3 | Deduplicar por proveedor/ID |
+| 4 | Separar ACK, descarga y reenvío |
+| 5 | Probar caída y expiración |
+
+Criterio de término de la implementación: evidencias de VAL-01/04/05/14. Ver [plan](plan.md).
+
+---
+[Volver al índice general](../../README.md)

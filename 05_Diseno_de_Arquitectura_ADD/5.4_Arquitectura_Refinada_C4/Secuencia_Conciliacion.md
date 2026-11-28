@@ -1,38 +1,16 @@
-# Vista dinámica complementaria · EC-02
+# Vista dinámica · EC-02
 
-```mermaid
-%%{init: {"theme":"base","themeVariables":{"fontFamily":"Inter, Segoe UI, Arial, sans-serif","fontSize":"14px","primaryColor":"#e8f0ff","primaryTextColor":"#16253b","primaryBorderColor":"#91add8","lineColor":"#64748b","secondaryColor":"#e7f7f4","tertiaryColor":"#f8fafc","clusterBkg":"#f8fafc","clusterBorder":"#cbd5e1"}}}%%
-sequenceDiagram
-    participant W as Worker
-    participant B as BD / evidencias
-    participant A as Adaptador
-    participant R as RNDC
-    participant C as Conciliador
-    W->>B: Reserva identidad de etapa y revalida permisos
-    W->>B: Persiste intento y posible envío
-    W->>A: Comando autorizado
-    A->>R: Crear operación oficial
-    alt Confirmación verificable
-        R-->>A: Número y evidencia
-        A-->>W: Confirmado
-        W->>B: Persistir resultado y estado
-    else Timeout o respuesta perdida
-        A-->>W: Resultado incierto
-        W->>B: Bloquear nueva creación equivalente
-        W->>C: Derivar a conciliación
-        C->>A: Consulta autorizada
-        A->>R: Consultar con referencia válida
-        alt Resultado verificable
-            R-->>A: Evidencia
-            A-->>C: Confirmación
-            C->>B: Guardar estado y evidencia
-        else Sin evidencia concluyente
-            C->>B: Mantener bloqueo y escalar
-        end
-    end
-```
+![Secuencia de conciliación](imagenes/Secuencia_Conciliacion.svg)
 
+[Ampliar diagrama](imagenes/Secuencia_Conciliacion.svg)
 
-Si el proceso se cae sin actualizar estado, el intento persistido como posible envío activa conciliación en recuperación. Solo una prueba de no ejecución o idempotencia externa demostrada permite un nuevo envío. Una consulta negativa no es automáticamente prueba de no ejecución.
+1. Worker reserva etapa estable y verifica autorización vigente, habilitación y versión; registra intento y posible envío antes de la llamada.
+2. Adaptador ejecuta la creación autorizada. El RNDC puede efectuarla aunque la respuesta se pierda.
+3. Ante timeout o caída después de posible envío, persistir incertidumbre (o detectarla durante recuperación). Bloquear nuevas creaciones equivalentes.
+4. Conciliador consulta con mecanismo oficial validado. Si hay evidencia positiva, guarda número, evidencia y estado en una transacción; notifica por separado.
+5. Si no hay evidencia concluyente, deriva a revisión sin repetir. Solo se permite nuevo intento si la no ejecución está demostrada o la idempotencia externa es verificable, y se revalida autorización.
 
-La identidad de etapa es estable aun con cambio de versión de solicitud. El mismo principio se aplica a restauración: primero reconciliar la ventana afectada y solo después reactivar creaciones (VAL-15).
+La identidad de etapa es estable aun con cambios de versión; una consulta negativa no demuestra por sí misma no ejecución. La recuperación tras restauración aplica el mismo principio a toda la ventana afectada (VAL-15).
+
+---
+[Volver al índice general](../../README.md)

@@ -1,14 +1,12 @@
-# Guía visual de diagramas VIVO
+# Guía visual
 
-Los diagramas actuales viven dentro de cada `.md` en bloques `mermaid`. GitHub renderiza Mermaid de forma nativa; no se requiere importar JavaScript de terceros ni instalar paquetes en el repositorio para leerlos. La tipografía declarada es `Inter, Segoe UI, Arial, sans-serif`: se usa la primera fuente disponible; GitHub puede aplicar su propia configuración. Los pictogramas Unicode son opcionales, con rótulos textuales completos para que el diagrama siga siendo legible cuando falte un glifo.
+Todos los diagramas de la entrega son SVG estáticos y autónomos, referenciados desde los Markdown con rutas relativas. Se visualizan en GitHub y en el portal local sin Mermaid, CDN, extensiones ni dependencias de ejecución. Los iconos son vectoriales y los rótulos usan Inter, Segoe UI, Arial o la fuente disponible. El color distingue actores, aplicaciones, datos, controles, sistemas externos y excepciones; cada elemento tiene rótulo textual.
 
-**Convención:** azul = aplicaciones y componentes; verde azulado = datos; verde = controles; violeta = dependencias externas; gris = actores; naranja = riesgo/estado bloqueado. El color no es el único indicador: los rótulos indican responsabilidad y flujo.
+- [Escenarios](03_Escenarios_de_Atributos_de_Calidad/03_Escenarios_de_Atributos_de_Calidad.md) y [tácticas](04_Tacticas_y_Patrones/04_Tacticas_y_Patrones.md).
+- [C4, secuencia y despliegue](05_Diseno_de_Arquitectura_ADD/5.4_Arquitectura_Refinada_C4/5.4_Arquitectura_Refinada_C4.md).
+- [Estados](05_Diseno_de_Arquitectura_ADD/5.5_Estados_Interfaces_y_Datos.md), [riesgos](07_Analisis_de_Riesgos/Matriz_de_Riesgos.md) y [árbol de utilidad](08_Evaluacion_de_Arquitectura/08_Evaluacion_de_Arquitectura.md).
 
-Para revisar: abrir los Markdown en GitHub tras subir cambios o usar una extensión local de Markdown compatible con Mermaid. Si el motor de la vista ignora la configuración de tema, el diagrama mantiene los textos y relaciones. Las fuentes DOT y SVG previas se conservan como historial, no como respaldo actualizado ni fuente canónica. Las tablas descriptivas son el respaldo textual. El modelo Structurizr permanece como alternativa editable de C4 y debe validarse con su motor. No se afirma haber renderizado Mermaid en GitHub ni ejecutado Structurizr en esta revisión.
+Los archivos DOT son fuentes editables generadas para las vistas; Structurizr DSL describe la topología candidata con broker. El portal enlaza los SVG y permite abrirlos en tamaño completo. La presentación local usa los mismos diagramas.
 
-| Vista | Archivo |
-|---|---|
-| Escenarios principales y complementarios | [Punto 3](03_Escenarios_de_Atributos_de_Calidad/03_Escenarios_de_Atributos_de_Calidad.md) |
-| Tácticas | [Punto 4](04_Tacticas_y_Patrones/04_Tacticas_y_Patrones.md) |
-| C4, secuencia y despliegue | [Punto 5.4](05_Diseno_de_Arquitectura_ADD/5.4_Arquitectura_Refinada_C4/5.4_Arquitectura_Refinada_C4.md) |
-| Árbol de utilidad | [Punto 8](08_Evaluacion_de_Arquitectura/08_Evaluacion_de_Arquitectura.md) |
+---
+[Volver al índice general](README.md)

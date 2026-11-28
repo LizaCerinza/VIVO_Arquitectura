@@ -1,3 +1,3 @@
-# AGENTS.md · Reglas para agentes de desarrollo
+# Reglas del repositorio
 
-Leer README, TRAZABILIDAD, ADR y specs antes de cambios. No ejecutar operaciones reales ni usar datos personales o credenciales en pruebas; simuladores por defecto. Preservar invariantes: autorización vigente, expedición solo con confirmación oficial verificable, no repetir creaciones inciertas y no condicionar expedición al pago. Mantener documentación, C4 y pruebas coherentes. No afirmar que una prueba fue realizada si no existe evidencia.
+Leer README, trazabilidad, ADR y especificaciones. Preservar invariantes: autorización vigente, expedición solo con confirmación oficial verificable, no repetir creaciones inciertas, no condicionar expedición a pagos. Mantener documentación y C4 coherentes. Las pruebas usan simuladores y datos sintéticos; no usar credenciales ni efectuar trámites reales. No declarar pruebas sin evidencia.

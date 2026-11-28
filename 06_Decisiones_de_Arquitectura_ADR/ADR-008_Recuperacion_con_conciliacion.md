@@ -1,7 +1,7 @@
 # ADR-008 | Recuperación con conciliación previa al trámite
 
 ## Estado
-Propuesto para revisión académica. No implementado ni validado.
+Decisión del diseño objetivo académico. Su verificación corresponde a la implementación.
 
 ## Contexto
 D-01/D-03, EC-04, R-04/14. El RNDC puede conservar operaciones oficiales que no figuran en una copia restaurada de VIVO. Recuperar infraestructura no equivale a recuperar consistencia externa.
@@ -17,3 +17,6 @@ VAL-04/09/15: restaurar copia anterior a operación externa, comprobar cero recr
 
 ## Notas
 Complementa ADR-002/005/007. Ver [controles](../05_Diseno_de_Arquitectura_ADD/5.6_Controles_de_Arquitectura.md). Revisión obligatoria cuando se valide contrato y procedimiento oficial.
+
+---
+[Volver al índice general](../README.md)

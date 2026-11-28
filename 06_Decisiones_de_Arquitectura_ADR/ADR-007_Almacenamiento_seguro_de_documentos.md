@@ -1,21 +1,22 @@
 # ADR-007 · Almacenamiento seguro y ciclo de vida documental
 
 ## Estado
-Propuesto para el diseño objetivo académico (28 de noviembre de 2026). El replanteamiento general fue aprobado por el negocio en la conversación; la implementación, revisión del equipo y validación de controles quedan pendientes. No equivale a aceptación de riesgos ni autorización productiva.
+Decisión del diseño objetivo académico. Su verificación corresponde a la implementación y no autoriza por sí sola la puesta en servicio.
 
 ## Contexto
-D-02/D-04; RF-05/15/18; RT-03. Manejo de identificaciones, facturas, manifiestos y evidencias.
+D-02/D-04, RF-05/15/18, RT-03. Identificaciones, facturas, manifiestos y evidencias sensibles.
 
 ## Decisión
-Almacenar objetos privados cifrados con metadatos y referencia en BD, hash para integridad, validación de archivos, cuarentena y acceso autorizado temporal; auditar acceso y definir conservación/supresión con cumplimiento. Comparar binarios en BD (simplicidad inicial, mayor volumen/backup) y objetos privados (elegido por aislamiento documental y tamaño variable). Nunca usar enlaces públicos permanentes ni adjuntar documentos/secretos a la cola.
+Objetos privados cifrados, metadatos y referencia en BD, hash de integridad, validación, cuarentena, acceso temporal autorizado, auditoría y retención/supresión acordadas. Comparar binarios en BD vs objetos privados. Nunca enlaces públicos permanentes ni documentos/secretos en trabajos. Verificar consistencia BD/objetos al restaurar.
 
 ## Consecuencias
-Aísla almacenamiento y limita exposición; complica coordinación entre BD/objetos, limpieza de huérfanos y restauración. Hash no demuestra autoría; bitácora no garantiza no repudio.
+Aísla almacenamiento y limita exposición; coordinación de referencias, limpieza de huérfanos y recuperación. Hash no prueba autoría y bitácora no prueba no repudio.
 
 ## Cumplimiento
-VAL-03/04/07: comprobar acceso ajeno bloqueado, archivos hostiles aislados, integridad y restauración, retención aprobada y ausencia de datos sensibles en logs.
+VAL-03/04/07/13/15: acceso ajeno bloqueado, archivos hostiles aislados, integridad y recuperación, política de retención y logs sin datos sensibles.
 
 ## Notas
-R-04/07/11. El cifrado por sí solo no acredita cumplimiento integral de Ley 1581. Consultar [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+R-04/07/11; cifrado no acredita por sí solo Ley 1581. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 
-**Refinamiento:** verificar consistencia entre BD y objetos tras restauración; confirmar objetos antes de estado documental, conservar referencias y proteger evidencias. Ver ADR-008 y VAL-04/13/15.
+---
+[Volver al índice general](../README.md)

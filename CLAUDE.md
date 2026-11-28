@@ -1,3 +1,3 @@
-# CLAUDE.md · Contexto para Claude Code
+# Contexto de desarrollo
 
-Aplicar [AGENTS.md](AGENTS.md), leer los ADR propuestos y respetar alcance académico. No modificar `main` sin autorización del equipo. Validar referencias, contratos internos y pruebas antes de aceptar cambios.
+Aplicar [AGENTS.md](AGENTS.md), respetar las decisiones y el alcance del diseño. No modificar `main` sin autorización del equipo. Validar referencias, contratos y pruebas antes de cambios.

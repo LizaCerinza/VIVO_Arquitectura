@@ -1,6 +1,6 @@
 # Plan de validación de arquitectura
 
-**Estado:** propuesto. Ninguna prueba ejecutada. Todos los experimentos usan simuladores, datos sintéticos y credenciales ficticias. No se realizan trámites reales. Mantener registro de versión, configuración, carga, casos, evidencia, resultado, responsable y riesgo residual. El objetivo de diseño p95 <= 3 s para recepción interna, alerta <= 5 min, inicio de reanudación <= 15 min y asignación a conciliación <= 30 min provienen de los escenarios existentes; no son SLA. Los demás umbrales se acuerdan antes de producción.
+**Alcance:** plan experimental para verificar la arquitectura durante la implementación. Todos los experimentos usan simuladores, datos sintéticos y credenciales ficticias. No se realizan trámites reales. Mantener registro de versión, configuración, carga, casos, evidencia, resultado, responsable y riesgo residual. El objetivo de diseño p95 <= 3 s para recepción interna, alerta <= 5 min, inicio de reanudación <= 15 min y asignación a conciliación <= 30 min provienen de los escenarios existentes; no son SLA. Los demás umbrales se acuerdan antes de producción.
 
 | ID | Hipótesis / procedimiento | Criterio de aceptación propuesto | Responsable propuesto |
 |---|---|---|---|
@@ -15,7 +15,7 @@
 | VAL-09 | Despliegue con API/worker en versiones mixtas; migración compatible, rollback de código, contrato incompatible, restauración. | No ejecutar trabajos obsoletos ni perder historial; bloquear cambios incompatibles; no tratar rollback como reversión oficial. Medir duración, objetivo por acordar. | Desarrollo/operación |
 | VAL-10 | Revisar con responsables habilitación, privacidad, modelo comercial, obligaciones posteriores y procedimientos de contingencia. | Evidencia formal de condiciones y aprobación antes de producción. Expedición no condicionada a pagos; pruebas académicas no acreditan cumplimiento. | Negocio/cumplimiento |
 | VAL-11 | Crear solicitudes con UUID diferentes que representan una misma operación; variar datos, duplicar etapa y simular corrección autorizada. | 0 nuevas creaciones equivalentes; casos ambiguos pasan a revisión; no bloquear operaciones legítimas distintas en conjunto acordado. Regla de negocio aprobada. | Operación/QA |
-| VAL-12 | Saturar OCR con archivos lentos mientras se reciben eventos y se tramitan/concilián casos autorizados; repetir en ambas alternativas de trabajo. | p95 de ingreso <= 3 s y 0 pérdidas; comprobar capacidad reservada, ausencia de bloqueo indefinido por clase, medir p95/p99 y antigúedad. Metas por clase por acordar. | QA/arquitectura |
+| VAL-12 | Saturar OCR con archivos lentos mientras se reciben eventos y se tramitan/concilian casos autorizados; repetir en ambas alternativas de trabajo. | p95 de ingreso <= 3 s y 0 pérdidas; comprobar capacidad reservada, ausencia de bloqueo indefinido por clase, medir p95/p99 y antigüedad. Metas por clase por acordar. | QA/arquitectura |
 | VAL-13 | Reconstruir historia de casos con cambios, permisos, intentos, remesas, entrega y corrección desde consola autorizada. | 100% eventos requeridos del conjunto de prueba presentes, 0 datos ajenos expuestos; medir tiempo de reconstrucción, objetivo por acordar. | Cumplimiento/QA |
 | VAL-14 | Simular medio temporal vencido, descarga lenta, caída antes de guardar y reenvío por usuario. | Nunca confirmar documento no guardado; registrar falla, solicitar reenvío, preservar evento y correlación; medir edad de descarga. | QA/operación |
 | VAL-15 | Simular RNDC con efecto oficial, restaurar BD previa al efecto e intentar reactivar; repetir con evidencia faltante, revocación y ventana no acotada. | 0 recreaciones inciertas; 100% casos sembrados revisados; conservar bloqueo hasta conciliación y aprobación; RTO recepción/reactivación y RPO por medir. | Operación/cumplimiento/QA |
@@ -26,14 +26,10 @@
 3. VAL-01/04/08/12/14: disponibilidad, capacidad y costo.
 4. VAL-09/13: desplegabilidad y trazabilidad.
 
-## Registro de resultados (plantilla)
-| Campo | Valor |
-|---|---|
-| Prueba y fecha | Pendiente |
-| Commit / versión / ambiente | Pendiente |
-| Hipótesis, datos y configuración | Pendiente |
-| Evidencia de ejecución / métricas | Pendiente |
-| Resultado y desviaciones | No ejecutada |
-| Riesgo residual, acción y responsable | Pendiente |
+## Registro de evidencias
+Para cada experimento se registra: identificador, fecha, versión, ambiente, datos sintéticos y configuración, métricas obtenidas, evidencias, resultado frente al criterio, desviaciones, responsable y riesgo residual. El plan define procedimientos y criterios; no reporta resultados de ejecución.
 
-La disponibilidad mensual >=99,5% interna es un objetivo a acordar y medir en una ventana real; no se demuestra con 30 minutos de simulación. El éxito de una prueba sintética no acredita idempotencia externa universal, seguridad absoluta ni cumplimiento normativo. Revisar ADR y matriz si falla un criterio.
+La disponibilidad mensual ≥ 99,5% interna se mide en una ventana mensual, no se demuestra con 30 minutos de simulación. Las pruebas sintéticas no acreditan idempotencia externa universal, seguridad absoluta ni cumplimiento normativo. Revisar ADR y matriz si falla un criterio.
+
+---
+[Volver al índice general](../README.md)

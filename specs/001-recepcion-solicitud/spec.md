@@ -1,11 +1,12 @@
-# Spec · Recepción de solicitud
-
-**Estado:** propuesta, no implementada.
+# Especificación · Recepción de solicitud
 
 **Trazabilidad:** RF-04/05/07/16; EC-01; ADR-002.
 
 ## Objetivo
-Recibir evento firmado y deduplicarlo; conservar referencia de medio y solicitud; no confirmar soporte descargado antes de almacenamiento.
+Recibir evento firmado, deduplicar, persistir referencia de medio y solicitud antes del ACK; confirmar soporte solo tras almacenamiento durable.
 
 ## Criterio de aceptación
-Superar VAL-01/04/05 del [plan de validación](../../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md). No usar datos reales ni activar RNDC durante pruebas.
+Superar VAL-01/04/05/14 del [plan de validación](../../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md). Datos sintéticos, sin llamadas reales RNDC durante pruebas.
+
+---
+[Volver al índice general](../../README.md)

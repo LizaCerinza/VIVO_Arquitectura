@@ -1,7 +1,14 @@
 # Plan · Seguimiento y cierre
 
-Notificador, solicitudes, consola, auditoría, adaptador y monitor.
+**Secuencia de implementación:**
 
-Ver [contratos internos y estados](../../05_Diseno_de_Arquitectura_ADD/5.5_Estados_Interfaces_y_Datos.md). Tecnologías por seleccionar.
+1. Separar entrega de estado oficial.
+2. Verificar destinatario y acceso.
+3. Registrar novedades y cumplidos.
+4. Definir procedimiento manual autorizado.
+5. Probar reconstrucción y cierre.
 
-**Verificación:** VAL-06/10; resultados pendientes.
+**Verificación:** VAL-06/10/13. Revisar [especificación](spec.md) y [tareas](tasks.md).
+
+---
+[Volver al índice general](../../README.md)

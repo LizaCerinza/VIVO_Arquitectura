@@ -1,11 +1,14 @@
-# specs/ — Desarrollo guiado por especificaciones
+# Especificaciones de implementación
 
-Complemento para futura implementación, no exigido por la entrega académica. No contiene código funcional. Los trabajos y pruebas están pendientes.
+Complemento del diseño académico. Describe criterios y secuencia de construcción, no un sistema ejecutable. La implementación se realizará con simuladores y datos sintéticos antes de cualquier habilitación real.
 
-- [Recepción de solicitud](001-recepcion-solicitud/spec.md) · [plan](001-recepcion-solicitud/plan.md) · [tareas](001-recepcion-solicitud/tasks.md)
-- [Trámite ante el RNDC](002-tramite-rndc/spec.md) · [plan](002-tramite-rndc/plan.md) · [tareas](002-tramite-rndc/tasks.md)
-- [Autorización por persona, vehículo y operación](003-autorizacion-empresa/spec.md) · [plan](003-autorizacion-empresa/plan.md) · [tareas](003-autorizacion-empresa/tasks.md)
-- [Documentos y validación](004-documentos-validacion/spec.md) · [plan](004-documentos-validacion/plan.md) · [tareas](004-documentos-validacion/tasks.md)
-- [Seguimiento y cierre](005-seguimiento-cierre/spec.md) · [plan](005-seguimiento-cierre/plan.md) · [tareas](005-seguimiento-cierre/tasks.md)
+| Dominio | Especificación | Plan | Actividades |
+| --- | --- | --- | --- |
+| Recepción de solicitud | [Spec](001-recepcion-solicitud/spec.md) | [Plan](001-recepcion-solicitud/plan.md) | [Tareas](001-recepcion-solicitud/tasks.md) |
+| Trámite ante el RNDC | [Spec](002-tramite-rndc/spec.md) | [Plan](002-tramite-rndc/plan.md) | [Tareas](002-tramite-rndc/tasks.md) |
+| Autorización por persona, vehículo y operación | [Spec](003-autorizacion-empresa/spec.md) | [Plan](003-autorizacion-empresa/plan.md) | [Tareas](003-autorizacion-empresa/tasks.md) |
+| Documentos y validación | [Spec](004-documentos-validacion/spec.md) | [Plan](004-documentos-validacion/plan.md) | [Tareas](004-documentos-validacion/tasks.md) |
+| Seguimiento y cierre | [Spec](005-seguimiento-cierre/spec.md) | [Plan](005-seguimiento-cierre/plan.md) | [Tareas](005-seguimiento-cierre/tasks.md) |
 
-El nombre de la carpeta 003 se mantiene por compatibilidad; su modelo es por persona, vehículo y operación. Servicios adicionales y pagos no se implementan hasta revisión jurídica.
+---
+[Volver al índice general](../README.md)

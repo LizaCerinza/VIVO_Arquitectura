@@ -1,37 +1,38 @@
-digraph VIVO {
-graph [rankdir=LR, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="C4 · Nivel 3 · Procesador de fondo (objetivo)", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
-node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
-edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
-subgraph cluster_vivo { label="Procesador de fondo"; color="#6c91b6"; style="rounded,dashed";
-"vivo.worker.consumidor" [label="Consumidor y reserva\n[Componente]\nDeduplica y reserva atómicamente\nel trabajo.", fillcolor="#e2f1fa"];
-"vivo.worker.procesar_docs" [label="Procesamiento documental\n[Componente]\nDescarga, analiza y extrae\ncandidatos, nunca autoriza.", fillcolor="#e2f1fa"];
-"vivo.worker.orquestador" [label="Orquestador de trámite\n[Componente]\nValida permiso, habilitación y\nversión antes de cada paso.", fillcolor="#e2f1fa"];
-"vivo.worker.adaptador" [label="Adaptador RNDC\n[Componente]\nTraduce contrato; timeouts,\ncircuito y límites.", fillcolor="#e2f1fa"];
-"vivo.worker.conciliador" [label="Conciliador\n[Componente]\nConsulta segura y revisión de\nresultados inciertos.", fillcolor="#e2f1fa"];
-"vivo.worker.notificador" [label="Notificador\n[Componente]\nEntrega estado/documento al\ndestinatario verificado.", fillcolor="#e2f1fa"];
-}
-"whatsapp" [label="WhatsApp Business Platform\n[Sistema externo]\nCanal externo de mensajes y\nmedios.", fillcolor="#edf0f2"];
-"rndc" [label="RNDC\n[Sistema externo]\nSistema oficial de registro de\noperaciones.", fillcolor="#edf0f2"];
-"extractor" [label="Extracción documental (opcional)\n[Sistema externo]\nOCR/IA de candidatos; sin\nautoridad ni credenciales RNDC.", fillcolor="#edf0f2"];
-"vivo.bd" [label="Base de datos\n[Relacional ACID]\nEstados, versiones, permisos,\noutbox, intentos y evidencias.", fillcolor="#d7eafa"];
-"vivo.docs" [label="Almacén documental\n[Objetos privados]\nArchivos privados, cifrados y\ncontrolados.", fillcolor="#d7eafa"];
-"vivo.cola" [label="Cola durable\n[Broker]\nTrabajos persistentes y DLQ;\nentrega al menos una vez.", fillcolor="#d7eafa"];
-"vivo.worker.consumidor" -> "vivo.cola" [label="Consume y confirma tras persistir\n[Mensajería]"];
-"vivo.worker.consumidor" -> "vivo.bd" [label="Reserva y verifica versión\n[SQL]"];
-"vivo.worker.consumidor" -> "vivo.worker.procesar_docs" [label="Asigna trabajo documental\n[Interna]"];
-"vivo.worker.consumidor" -> "vivo.worker.orquestador" [label="Asigna trámite\n[Interna]"];
-"vivo.worker.consumidor" -> "vivo.worker.notificador" [label="Asigna notificación\n[Interna]"];
-"vivo.worker.procesar_docs" -> "whatsapp" [label="Descarga medio\n[HTTPS]"];
-"vivo.worker.procesar_docs" -> "vivo.docs" [label="Guarda archivo analizado\n[API privada]"];
-"vivo.worker.procesar_docs" -> "extractor" [label="Solicita candidatos\n[Adaptador]"];
-"vivo.worker.procesar_docs" -> "vivo.bd" [label="Guarda candidatos y estado documental\n[SQL]"];
-"vivo.worker.orquestador" -> "vivo.bd" [label="Revalida permiso y persiste intento/resultado\n[SQL]"];
-"vivo.worker.orquestador" -> "vivo.worker.adaptador" [label="Ejecuta comando autorizado\n[Interna]"];
-"vivo.worker.orquestador" -> "vivo.worker.conciliador" [label="Deriva resultado incierto\n[Interna]"];
-"vivo.worker.conciliador" -> "vivo.bd" [label="Consulta y registra evidencia\n[SQL]"];
-"vivo.worker.conciliador" -> "vivo.worker.adaptador" [label="Consulta oficial segura\n[Interna]"];
-"vivo.worker.adaptador" -> "rndc" [label="Registra o consulta según autorización\n[Servicio web]"];
-"vivo.worker.notificador" -> "vivo.bd" [label="Verifica destinatario y guarda entrega\n[SQL]"];
-"vivo.worker.notificador" -> "vivo.docs" [label="Lee documento autorizado\n[API privada]"];
-"vivo.worker.notificador" -> "whatsapp" [label="Entrega estado/documento\n[HTTPS]"];
+digraph G {
+graph [rankdir=TB, bgcolor="#ffffff", pad="0.22", nodesep="0.32", ranksep="0.52", splines=polyline, fontname="Inter", labelloc=t,labeljust=l, label=<<FONT POINT-SIZE="22" COLOR="#18354d"><B>C4 · Nivel 3 · Procesador de fondo</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="11" COLOR="#64748b">Módulos lógicos y dependencias; conexiones de persistencia discontinuas</FONT>>];
+node [shape=box,style="rounded,filled",fontname="Inter",margin="0.10,0.075",penwidth=1.25];
+edge [color="#64748b",fontcolor="#475569",fontname="Inter",fontsize=10,arrowsize=0.65,penwidth=1.15];
+consumidor [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Consumidor y reserva</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Deduplica, reserva<BR ALIGN="LEFT"/>atómicamente y asigna cupos.</FONT></TD></TR></TABLE>>];
+procesar_docs [fillcolor="#eaf1ff",color="#7198df",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Procesamiento documental</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Descarga, analiza, extrae<BR ALIGN="LEFT"/>candidatos; nunca autoriza.</FONT></TD></TR></TABLE>>];
+orquestador [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Orquestador de trámite</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Revalida identidad, permiso,<BR ALIGN="LEFT"/>versión y habilitación.</FONT></TD></TR></TABLE>>];
+adaptador [fillcolor="#eaf1ff",color="#7198df",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Adaptador RNDC</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Traduce contrato, timeout,<BR ALIGN="LEFT"/>circuito y límites.</FONT></TD></TR></TABLE>>];
+conciliador [fillcolor="#eaf7ef",color="#8dbb9b",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Conciliador</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Consulta segura y<BR ALIGN="LEFT"/>recuperación conciliada.</FONT></TD></TR></TABLE>>];
+notificador [fillcolor="#eaf1ff",color="#7198df",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Notificador</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Entrega a destinatario<BR ALIGN="LEFT"/>verificado.</FONT></TD></TR></TABLE>>];
+whatsapp [fillcolor="#f4edff",color="#b5a0e4",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>WhatsApp Business<BR ALIGN="LEFT"/>Platform</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Canal de mensajes y medios.</FONT></TD></TR></TABLE>>];
+rndc [fillcolor="#f4edff",color="#b5a0e4",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>RNDC</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Fuente oficial de resultados.</FONT></TD></TR></TABLE>>];
+extractor [fillcolor="#f4edff",color="#b5a0e4",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Extracción documental</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">OCR/IA de candidatos,<BR ALIGN="LEFT"/>opcional, sin autoridad.</FONT></TD></TR></TABLE>>];
+bd [fillcolor="#e8f7f5",color="#70b7b0",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Base de datos</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Relacional ACID; estado,<BR ALIGN="LEFT"/>intentos, versiones y<BR ALIGN="LEFT"/>trabajo.</FONT></TD></TR></TABLE>>];
+docs [fillcolor="#e8f7f5",color="#70b7b0",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Almacén documental</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Objetos privados, cifrados y<BR ALIGN="LEFT"/>verificados.</FONT></TD></TR></TABLE>>];
+cola [fillcolor="#e8f7f5",color="#70b7b0",label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" CELLPADDING="3"><TR><TD WIDTH="31" FIXEDSIZE="TRUE" HEIGHT="29"></TD><TD ALIGN="LEFT"><FONT POINT-SIZE="14" COLOR="#172e45"><B>Trabajos persistentes</B></FONT><BR ALIGN="LEFT"/><FONT POINT-SIZE="10" COLOR="#475569">Tabla BD o broker con outbox,<BR ALIGN="LEFT"/>según VAL-08/12.</FONT></TD></TR></TABLE>>];
+subgraph cluster_0 { label="Procesador · módulos lógicos"; labeljust=l; fontname="Inter"; fontsize=13; fontcolor="#475569"; style="rounded,filled"; fillcolor="#f8fafc"; color="#cbd5e1"; penwidth=1.2; margin=14; consumidor; procesar_docs; orquestador; adaptador; conciliador; notificador; }
+{ rank=same; bd; docs; cola; }
+consumidor -> cola [style="solid",color="#64748b",constraint="true"];
+consumidor -> bd [style="dashed",color="#a3b0bd",constraint="false"];
+consumidor -> procesar_docs [label="Asigna documentos",constraint="true"];
+consumidor -> orquestador [label="Asigna trámite",constraint="true"];
+consumidor -> notificador [label="Asigna aviso",constraint="true"];
+consumidor -> conciliador [label="Asigna conciliación",constraint="true"];
+procesar_docs -> whatsapp [style="solid",color="#64748b",constraint="true"];
+procesar_docs -> docs [style="dashed",color="#a3b0bd",constraint="true"];
+procesar_docs -> extractor [style="solid",color="#64748b",constraint="true"];
+procesar_docs -> bd [style="dashed",color="#a3b0bd",constraint="false"];
+orquestador -> bd [style="dashed",color="#a3b0bd",constraint="false"];
+orquestador -> adaptador [label="Comando autorizado",constraint="true"];
+orquestador -> conciliador [constraint="true"];
+conciliador -> bd [style="dashed",color="#a3b0bd",constraint="false"];
+conciliador -> adaptador [label="Consulta segura",constraint="true"];
+adaptador -> rndc [style="solid",color="#64748b",constraint="true"];
+notificador -> bd [style="dashed",color="#a3b0bd",constraint="false"];
+notificador -> docs [style="dashed",color="#a3b0bd",constraint="true"];
+notificador -> whatsapp [style="solid",color="#64748b",constraint="true"];
 }

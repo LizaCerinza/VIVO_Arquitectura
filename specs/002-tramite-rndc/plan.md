@@ -1,7 +1,14 @@
 # Plan · Trámite ante el RNDC
 
-Worker reserva, orquestador, adaptador, conciliador, BD y notificador.
+**Secuencia de implementación:**
 
-Ver [contratos internos y estados](../../05_Diseno_de_Arquitectura_ADD/5.5_Estados_Interfaces_y_Datos.md). Tecnologías por seleccionar.
+1. Modelar identidad estable de etapa y reserva.
+2. Construir adaptador y simulador.
+3. Registrar intento previo y clasificar respuesta.
+4. Conciliar incertidumbre y restauración.
+5. Probar respuesta perdida y concurrencia.
 
-**Verificación:** VAL-02/05/06; resultados pendientes.
+**Verificación:** VAL-02/05/06/11/15. Revisar [especificación](spec.md) y [tareas](tasks.md).
+
+---
+[Volver al índice general](../../README.md)

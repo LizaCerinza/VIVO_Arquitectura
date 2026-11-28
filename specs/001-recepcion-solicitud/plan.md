@@ -1,7 +1,14 @@
 # Plan · Recepción de solicitud
 
-Gateway, módulo recepción, BD/outbox, relay, cola y worker documental.
+**Secuencia de implementación:**
 
-Ver [contratos internos y estados](../../05_Diseno_de_Arquitectura_ADD/5.5_Estados_Interfaces_y_Datos.md). Tecnologías por seleccionar.
+1. Definir contrato de webhook y firma.
+2. Persistir evento y trabajo en una transacción.
+3. Deduplicar por proveedor/ID.
+4. Separar ACK, descarga y reenvío.
+5. Probar caída y expiración.
 
-**Verificación:** VAL-01/04/05; resultados pendientes.
+**Verificación:** VAL-01/04/05/14. Revisar [especificación](spec.md) y [tareas](tasks.md).
+
+---
+[Volver al índice general](../../README.md)

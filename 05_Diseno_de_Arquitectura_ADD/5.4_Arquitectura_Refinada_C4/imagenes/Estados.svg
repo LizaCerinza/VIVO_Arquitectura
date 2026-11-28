@@ -1,0 +1,214 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="595pt" height="782pt" viewBox="0.00 0.00 595.18 781.68" role="img" aria-label="Estados · solicitud y efectos oficiales">
+<title>Estados · solicitud y efectos oficiales</title><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 765.84)">
+<title>G</title>
+<polygon fill="#ffffff" stroke="transparent" points="-15.84,15.84 -15.84,-765.84 579.34,-765.84 579.34,15.84 -15.84,15.84"/>
+<text text-anchor="start" x="8" y="-729.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="22.00" fill="#18354d">Estados · solicitud y efectos oficiales</text>
+<text text-anchor="start" x="24.5" y="-716.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.00" fill="#64748b">Transiciones principales; reglas excepcionales completas en la tabla</text>
+<!-- r -->
+<g id="node1" class="node">
+<title>r</title>
+<path fill="#eaf1ff" stroke="#7198df" stroke-width="1.25" d="M387,-709C387,-709 300,-709 300,-709 294,-709 288,-703 288,-697 288,-697 288,-682 288,-682 288,-676 294,-670 300,-670 300,-670 387,-670 387,-670 393,-670 399,-676 399,-682 399,-682 399,-697 399,-697 399,-703 393,-709 387,-709"/>
+<text text-anchor="start" x="329.5" y="-686.3" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Recibida</text>
+<g transform="translate(303.00,-700.50) scale(.87)" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.2M10 6.5h.2M8 13l-2 2 2 2m8-4 2 2-2 2"/></g></g>
+<!-- d -->
+<g id="node2" class="node">
+<title>d</title>
+<path fill="#eaf1ff" stroke="#7198df" stroke-width="1.25" d="M421,-631C421,-631 266,-631 266,-631 260,-631 254,-625 254,-619 254,-619 254,-604 254,-604 254,-598 260,-592 266,-592 266,-592 421,-592 421,-592 427,-592 433,-598 433,-604 433,-604 433,-619 433,-619 433,-625 427,-631 421,-631"/>
+<text text-anchor="start" x="295.5" y="-608.3" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">En documentación</text>
+<g transform="translate(269.00,-622.50) scale(.87)" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.2M10 6.5h.2M8 13l-2 2 2 2m8-4 2 2-2 2"/></g></g>
+<!-- r&#45;&gt;d -->
+<g id="edge1" class="edge">
+<title>r-&gt;d</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M343.5,-669.71C343.5,-660.05 343.5,-648.14 343.5,-637.69"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="345.78,-637.57 343.5,-631.07 341.23,-637.57 345.78,-637.57"/>
+</g>
+<!-- v -->
+<g id="node3" class="node">
+<title>v</title>
+<path fill="#eaf7ef" stroke="#8dbb9b" stroke-width="1.25" d="M306.5,-542.5C306.5,-542.5 188.5,-542.5 188.5,-542.5 182.5,-542.5 176.5,-536.5 176.5,-530.5 176.5,-530.5 176.5,-515.5 176.5,-515.5 176.5,-509.5 182.5,-503.5 188.5,-503.5 188.5,-503.5 306.5,-503.5 306.5,-503.5 312.5,-503.5 318.5,-509.5 318.5,-515.5 318.5,-515.5 318.5,-530.5 318.5,-530.5 318.5,-536.5 312.5,-542.5 306.5,-542.5"/>
+<text text-anchor="start" x="217.5" y="-519.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">En validación</text>
+<g transform="translate(191.50,-534.00) scale(.87)" fill="none" stroke="#166534" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 6v6c0 4.5-3.8 8-9 10-5.2-2-9-5.5-9-10V6z"/><path d="m7.5 12 3 3 6-6"/></g></g>
+<!-- d&#45;&gt;v -->
+<g id="edge2" class="edge">
+<title>d-&gt;v</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M322.67,-591.73C308.2,-578.7 288.83,-561.24 273.37,-547.31"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="274.64,-545.39 268.29,-542.73 271.6,-548.77 274.64,-545.39"/>
+</g>
+<!-- ex -->
+<g id="node13" class="node">
+<title>ex</title>
+<path fill="#fff2e7" stroke="#e5a576" stroke-width="1.25" d="M523.5,-543C523.5,-543 353.5,-543 353.5,-543 347.5,-543 341.5,-537 341.5,-531 341.5,-531 341.5,-515 341.5,-515 341.5,-509 347.5,-503 353.5,-503 353.5,-503 523.5,-503 523.5,-503 529.5,-503 535.5,-509 535.5,-515 535.5,-515 535.5,-531 535.5,-531 535.5,-537 529.5,-543 523.5,-543"/>
+<text text-anchor="start" x="382.5" y="-524.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Expirada / cancelada</text>
+<text text-anchor="start" x="389" y="-514" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Solo antes de posible envío</text>
+<g transform="translate(356.50,-534.00) scale(.87)" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 18H2z"/><path d="M12 9v5m0 3v.5"/></g></g>
+<!-- d&#45;&gt;ex -->
+<g id="edge17" class="edge">
+<title>d-&gt;ex</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M364.11,-591.73C378.33,-578.78 397.34,-561.48 412.59,-547.6"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="414.32,-549.09 417.6,-543.03 411.26,-545.73 414.32,-549.09"/>
+<text text-anchor="middle" x="461" y="-565" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Vencimiento / cancelación</text>
+</g>
+<!-- rev -->
+<g id="node4" class="node">
+<title>rev</title>
+<path fill="#fff2e7" stroke="#e5a576" stroke-width="1.25" d="M237.5,-454C237.5,-454 81.5,-454 81.5,-454 75.5,-454 69.5,-448 69.5,-442 69.5,-442 69.5,-426 69.5,-426 69.5,-420 75.5,-414 81.5,-414 81.5,-414 237.5,-414 237.5,-414 243.5,-414 249.5,-420 249.5,-426 249.5,-426 249.5,-442 249.5,-442 249.5,-448 243.5,-454 237.5,-454"/>
+<text text-anchor="start" x="110.5" y="-435.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">En revisión</text>
+<text text-anchor="start" x="110.5" y="-425" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Inconsistencia o duplicidad</text>
+<g transform="translate(84.50,-445.00) scale(.87)" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 18H2z"/><path d="M12 9v5m0 3v.5"/></g></g>
+<!-- v&#45;&gt;rev -->
+<g id="edge3" class="edge">
+<title>v-&gt;rev</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M228.41,-503.12C215.23,-490.1 197.62,-472.69 183.5,-458.73"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="185.08,-457.09 178.86,-454.14 181.88,-460.33 185.08,-457.09"/>
+<text text-anchor="middle" x="222" y="-476" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Duda</text>
+</g>
+<!-- aut -->
+<g id="node5" class="node">
+<title>aut</title>
+<path fill="#eaf7ef" stroke="#8dbb9b" stroke-width="1.25" d="M388.5,-453.5C388.5,-453.5 284.5,-453.5 284.5,-453.5 278.5,-453.5 272.5,-447.5 272.5,-441.5 272.5,-441.5 272.5,-426.5 272.5,-426.5 272.5,-420.5 278.5,-414.5 284.5,-414.5 284.5,-414.5 388.5,-414.5 388.5,-414.5 394.5,-414.5 400.5,-420.5 400.5,-426.5 400.5,-426.5 400.5,-441.5 400.5,-441.5 400.5,-447.5 394.5,-453.5 388.5,-453.5"/>
+<text text-anchor="start" x="313.5" y="-430.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Autorizada</text>
+<g transform="translate(287.50,-445.00) scale(.87)" fill="none" stroke="#166534" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 6v6c0 4.5-3.8 8-9 10-5.2-2-9-5.5-9-10V6z"/><path d="m7.5 12 3 3 6-6"/></g></g>
+<!-- v&#45;&gt;aut -->
+<g id="edge5" class="edge">
+<title>v-&gt;aut</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M266.81,-503.12C280.32,-489.92 298.43,-472.21 312.81,-458.16"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="314.47,-459.71 317.53,-453.54 311.29,-456.46 314.47,-459.71"/>
+</g>
+<!-- rev&#45;&gt;v -->
+<g id="edge4" class="edge">
+<title>rev-&gt;v</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M199.97,-454.22C219.81,-463.65 239.5,-473 239.5,-473 239.5,-473 241.43,-484.82 243.39,-496.85"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="241.18,-497.43 244.48,-503.48 245.67,-496.69 241.18,-497.43"/>
+<text text-anchor="middle" x="268.5" y="-476" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Corrección</text>
+</g>
+<!-- p -->
+<g id="node6" class="node">
+<title>p</title>
+<path fill="#eaf1ff" stroke="#7198df" stroke-width="1.25" d="M415,-375C415,-375 258,-375 258,-375 252,-375 246,-369 246,-363 246,-363 246,-348 246,-348 246,-342 252,-336 258,-336 258,-336 415,-336 415,-336 421,-336 427,-342 427,-348 427,-348 427,-363 427,-363 427,-369 421,-375 415,-375"/>
+<text text-anchor="start" x="287.5" y="-352.3" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Pendiente de envío</text>
+<g transform="translate(261.00,-366.50) scale(.87)" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.2M10 6.5h.2M8 13l-2 2 2 2m8-4 2 2-2 2"/></g></g>
+<!-- aut&#45;&gt;p -->
+<g id="edge6" class="edge">
+<title>aut-&gt;p</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M336.5,-414.48C336.5,-404.69 336.5,-392.52 336.5,-381.86"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="338.78,-381.61 336.5,-375.11 334.23,-381.61 338.78,-381.61"/>
+</g>
+<!-- p&#45;&gt;v -->
+<g id="edge18" class="edge">
+<title>p-&gt;v</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M360.64,-375.01C382.57,-391.82 411.5,-414 411.5,-414 411.5,-414 411.5,-454 411.5,-454 411.5,-454 346.55,-480.93 298.39,-500.9"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="297.45,-498.83 292.31,-503.42 299.19,-503.03 297.45,-498.83"/>
+<text text-anchor="middle" x="439" y="-431.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Revocación</text>
+</g>
+<!-- t -->
+<g id="node7" class="node">
+<title>t</title>
+<path fill="#eaf1ff" stroke="#7198df" stroke-width="1.25" d="M409.5,-297C409.5,-297 263.5,-297 263.5,-297 257.5,-297 251.5,-291 251.5,-285 251.5,-285 251.5,-269 251.5,-269 251.5,-263 257.5,-257 263.5,-257 263.5,-257 409.5,-257 409.5,-257 415.5,-257 421.5,-263 421.5,-269 421.5,-269 421.5,-285 421.5,-285 421.5,-291 415.5,-297 409.5,-297"/>
+<text text-anchor="start" x="292.5" y="-278.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">En trámite</text>
+<text text-anchor="start" x="292.5" y="-268" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Intento posible persistido</text>
+<g transform="translate(266.50,-288.00) scale(.87)" fill="none" stroke="#1d4ed8" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.2M10 6.5h.2M8 13l-2 2 2 2m8-4 2 2-2 2"/></g></g>
+<!-- p&#45;&gt;t -->
+<g id="edge7" class="edge">
+<title>p-&gt;t</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M336.5,-335.98C336.5,-326.33 336.5,-314.38 336.5,-303.83"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="338.78,-303.65 336.5,-297.15 334.23,-303.65 338.78,-303.65"/>
+</g>
+<!-- i -->
+<g id="node8" class="node">
+<title>i</title>
+<path fill="#fff2e7" stroke="#e5a576" stroke-width="1.25" d="M278,-208C278,-208 95,-208 95,-208 89,-208 83,-202 83,-196 83,-196 83,-180 83,-180 83,-174 89,-168 95,-168 95,-168 278,-168 278,-168 284,-168 290,-174 290,-180 290,-180 290,-196 290,-196 290,-202 284,-208 278,-208"/>
+<text text-anchor="start" x="124.5" y="-189.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Pendiente conciliación</text>
+<text text-anchor="start" x="154" y="-179" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Bloquear recreación</text>
+<g transform="translate(98.00,-199.00) scale(.87)" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 18H2z"/><path d="M12 9v5m0 3v.5"/></g></g>
+<!-- t&#45;&gt;i -->
+<g id="edge10" class="edge">
+<title>t-&gt;i</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M303.58,-256.91C280.43,-243.48 249.36,-225.46 225.05,-211.36"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="226.11,-209.34 219.34,-208.05 223.82,-213.28 226.11,-209.34"/>
+<text text-anchor="middle" x="289" y="-230" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Incierto</text>
+</g>
+<!-- e -->
+<g id="node10" class="node">
+<title>e</title>
+<path fill="#e8f7f5" stroke="#70b7b0" stroke-width="1.25" d="M388,-119C388,-119 285,-119 285,-119 279,-119 273,-113 273,-107 273,-107 273,-91 273,-91 273,-85 279,-79 285,-79 285,-79 388,-79 388,-79 394,-79 400,-85 400,-91 400,-91 400,-107 400,-107 400,-113 394,-119 388,-119"/>
+<text text-anchor="start" x="314.5" y="-100.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Emitida</text>
+<text text-anchor="start" x="314.5" y="-90" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Evidencia oficial</text>
+<g transform="translate(288.00,-110.00) scale(.87)" fill="none" stroke="#0f766e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></g></g>
+<!-- t&#45;&gt;e -->
+<g id="edge8" class="edge">
+<title>t-&gt;e</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M336.5,-256.83C336.5,-225.09 336.5,-161.59 336.5,-125.9"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="338.78,-125.65 336.5,-119.15 334.23,-125.65 338.78,-125.65"/>
+<text text-anchor="middle" x="368.5" y="-185.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Confirmación</text>
+</g>
+<!-- x -->
+<g id="node11" class="node">
+<title>x</title>
+<path fill="#fff2e7" stroke="#e5a576" stroke-width="1.25" d="M549.5,-208C549.5,-208 435.5,-208 435.5,-208 429.5,-208 423.5,-202 423.5,-196 423.5,-196 423.5,-180 423.5,-180 423.5,-174 429.5,-168 435.5,-168 435.5,-168 549.5,-168 549.5,-168 555.5,-168 561.5,-174 561.5,-180 561.5,-180 561.5,-196 561.5,-196 561.5,-202 555.5,-208 549.5,-208"/>
+<text text-anchor="start" x="464.5" y="-189.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Rechazada</text>
+<text text-anchor="start" x="464.5" y="-179" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Rechazo definitivo</text>
+<g transform="translate(438.50,-199.00) scale(.87)" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 18H2z"/><path d="M12 9v5m0 3v.5"/></g></g>
+<!-- t&#45;&gt;x -->
+<g id="edge9" class="edge">
+<title>t-&gt;x</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M370.73,-256.91C394.81,-243.48 427.12,-225.46 452.41,-211.36"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="453.78,-213.2 458.34,-208.05 451.56,-209.23 453.78,-213.2"/>
+<text text-anchor="middle" x="445" y="-230" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Rechazo</text>
+</g>
+<!-- i&#45;&gt;p -->
+<g id="edge12" class="edge">
+<title>i-&gt;p</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M290.24,-202.88C371.36,-213.74 470.5,-227 470.5,-227 470.5,-227 470.5,-238 470.5,-238 470.5,-238 432.5,-297 432.5,-297 432.5,-297 400.22,-316.33 373.1,-332.58"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="371.81,-330.7 367.4,-335.99 374.15,-334.6 371.81,-330.7"/>
+<text text-anchor="middle" x="511" y="-274.5" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">No ejecución probada</text>
+</g>
+<!-- ir -->
+<g id="node9" class="node">
+<title>ir</title>
+<path fill="#fff2e7" stroke="#e5a576" stroke-width="1.25" d="M183,-118.5C183,-118.5 12,-118.5 12,-118.5 6,-118.5 0,-112.5 0,-106.5 0,-106.5 0,-91.5 0,-91.5 0,-85.5 6,-79.5 12,-79.5 12,-79.5 183,-79.5 183,-79.5 189,-79.5 195,-85.5 195,-91.5 195,-91.5 195,-106.5 195,-106.5 195,-112.5 189,-118.5 183,-118.5"/>
+<text text-anchor="start" x="41.5" y="-95.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Revisión conciliación</text>
+<g transform="translate(15.00,-110.00) scale(.87)" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 10 18H2z"/><path d="M12 9v5m0 3v.5"/></g></g>
+<!-- i&#45;&gt;ir -->
+<g id="edge13" class="edge">
+<title>i-&gt;ir</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M166.75,-167.69C153.31,-154.56 135.47,-137.11 121.25,-123.22"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="122.82,-121.57 116.59,-118.66 119.64,-124.83 122.82,-121.57"/>
+<text text-anchor="middle" x="174.5" y="-141" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Sin certeza</text>
+</g>
+<!-- i&#45;&gt;e -->
+<g id="edge11" class="edge">
+<title>i-&gt;e</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M219.42,-167.91C242.57,-154.48 273.64,-136.46 297.95,-122.36"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="299.18,-124.28 303.66,-119.05 296.89,-120.34 299.18,-124.28"/>
+<text text-anchor="middle" x="293.5" y="-141" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Evidencia</text>
+</g>
+<!-- ir&#45;&gt;e -->
+<g id="edge14" class="edge">
+<title>ir-&gt;e</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M195.06,-99C218.9,-99 243.96,-99 266.24,-99"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="266.26,-101.28 272.76,-99 266.26,-96.73 266.26,-101.28"/>
+<text text-anchor="middle" x="234" y="-105" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Confirmada</text>
+</g>
+<!-- ir&#45;&gt;x -->
+<g id="edge15" class="edge">
+<title>ir-&gt;x</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M195.1,-116.56C255.46,-126.8 321.5,-138 321.5,-138 321.5,-138 372.93,-152.74 419.38,-166.05"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="419.02,-168.31 425.9,-167.92 420.28,-163.94 419.02,-168.31"/>
+<text text-anchor="middle" x="379" y="-141" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Rechazo</text>
+</g>
+<!-- c -->
+<g id="node12" class="node">
+<title>c</title>
+<path fill="#eaf7ef" stroke="#8dbb9b" stroke-width="1.25" d="M407.5,-40C407.5,-40 265.5,-40 265.5,-40 259.5,-40 253.5,-34 253.5,-28 253.5,-28 253.5,-12 253.5,-12 253.5,-6 259.5,0 265.5,0 265.5,0 407.5,0 407.5,0 413.5,0 419.5,-6 419.5,-12 419.5,-12 419.5,-28 419.5,-28 419.5,-34 413.5,-40 407.5,-40"/>
+<text text-anchor="start" x="294.5" y="-21.8" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="14.00" fill="#172e45">Cerrada</text>
+<text text-anchor="start" x="294.5" y="-11" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.00" fill="#475569">Obligaciones verificadas</text>
+<g transform="translate(268.50,-31.00) scale(.87)" fill="none" stroke="#166534" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 21 6v6c0 4.5-3.8 8-9 10-5.2-2-9-5.5-9-10V6z"/><path d="m7.5 12 3 3 6-6"/></g></g>
+<!-- e&#45;&gt;c -->
+<g id="edge16" class="edge">
+<title>e-&gt;c</title>
+<path fill="none" stroke="#64748b" stroke-width="1.15" d="M336.5,-78.97C336.5,-69.25 336.5,-57.29 336.5,-46.76"/>
+<polygon fill="#64748b" stroke="#64748b" stroke-width="1.15" points="338.78,-46.58 336.5,-40.08 334.23,-46.58 338.78,-46.58"/>
+</g>
+</g>
+</svg>

@@ -1,25 +1,18 @@
-# Trazabilidad de la arquitectura
+# Trazabilidad de arquitectura
 
-| Meta | Requisitos / restricción | Driver | Escenario | Mecanismo y vista | ADR | Riesgo | Validación |
-|---|---|---|---|---|---|---|---|
-| MN-01 | RF-04/05/22 | D-03 | EC-01 | Outbox, cola y circuito; C2/C3 | ADR-001/002/003 | R-04/05 | VAL-01/04/08 |
-| MN-02 | RF-05–10 | D-01/D-05 | EC-02 (integridad) | Extracción asistida y reglas, C3 | ADR-006/007 | R-09/11 | VAL-07/08 |
-| MN-03 | RF-01–03/08/10/18; RT-01/03/07 | D-02 | EC-03 | Autorización por recurso y protección de archivos, C3 | ADR-004/006/007 | R-01/03/06/07/11 | VAL-03/07/10 |
-| MN-04 | RF-11–15 | D-01 | EC-02 | Estados, reserva, conciliación y adaptador, C3 y secuencia | ADR-003/005 | R-02/08/10 | VAL-02/05/06 |
-| MN-05 | RF-11/19; RT-04 | D-05 | EC-01/02 | Adaptadores y reglas versionadas, C3 | ADR-003/006 | R-10 | VAL-06/09 |
-| MN-06 | RF-16–18/22 | D-04 | EC-02/03 | Bitácora, consola y monitor, C2/C3 | ADR-004/005/007 | R-07/13 | VAL-03/06/10 |
-| Restricción comercial | RF-20/21 fuera de alcance; RT-06 | D-02 | EC-03 (autorización) | No condicionar trámite a pago | ADR-004 | R-12 | VAL-10 |
+Relación entre metas, requisitos, drivers, escenarios, decisiones, riesgos y validaciones. Los mecanismos se desarrollan en C2/C3, estados y controles del [diseño ADD](05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md).
 
-La trazabilidad documenta intención y verificaciones previstas, no evidencia de implementación. Los IDs se interpretan en esta versión; consultar historial Git para comparaciones con el modelo anterior.
+| Meta | Requisitos | Driver | Escenario | Mecanismo | ADR | Riesgo | VAL |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| MN-01 | RF-04/05/22 | D-03 | EC-01/04/07 | ACK, trabajo persistente, circuito, cupos y restauración | 001/002/003/008/009 | 04/05/14/16/17 | 01/04/08/12/14/15 |
+| MN-02 | RF-05–10 | D-01/D-03/D-05 | EC-07 | Extracción asistida, reglas, revisión y aislamiento | 006/007/009 | 09/11/16 | 07/08/12 |
+| MN-03 | RF-01–03/08/10/18; RT-01/03/07 | D-02 | EC-03 | Identidad, autorización por recurso, revocación y objetos privados | 004/006/007 | 01/03/06/07/11/18/19 | 03/07/09/10 |
+| MN-04 | RF-11–15 | D-01 | EC-02/04 | Etapa estable, reserva, estados, intento y conciliación | 003/005/008 | 02/08/10/14/15 | 02/05/06/11/15 |
+| MN-05 | RF-11/19; RT-04 | D-05 | EC-06 | Adaptadores, pruebas de contrato y reglas compartidas | 003/004/006 | 10/18 | 06/09 |
+| MN-06 | RF-16–18/22 | D-04 | EC-05 | Correlación, versiones, auditoría, evidencias y consola | 004/005/007 | 07/13 | 03/06/10/13 |
+| Restricción comercial | RF-20/21 excluidos; RT-06 | D-02 | EC-03 | No condicionar expedición a pago | 004 | 12 | 10 |
 
-## Trazabilidad complementaria de la revisión
-| Meta / requisito | Driver | Escenario | Mecanismo / vista | ADR | Riesgo | Validación |
-|---|---|---|---|---|---|---|
-| MN-04; RF-13/14 | D-01 | EC-02 | Identidad de negocio y etapa estable; 5.5/5.6 | 005 | R-15 | VAL-11 |
-| MN-01/04; RF-14/18 | D-01/D-03 | EC-04 | Modo recuperación y conciliación; despliegue | 008 | R-04/14 | VAL-04/15 |
-| MN-06; RF-16/18 | D-04 | EC-05 | Correlación, evidencias, auditoría | 005/007 | R-07/13 | VAL-13 |
-| MN-05; RF-11/19 | D-05 | EC-06 | Contrato, reglas versionadas y simulador | 003/004 | R-10/18 | VAL-06/09 |
-| MN-01/02; RF-05/06/22 | D-03/D-05 | EC-07 | Clases, cuotas, antigúedad y referencia temporal; C3 worker | 009/002 | R-16/17 | VAL-08/12/14 |
-| MN-03; RF-01/03/08/10 | D-02 | EC-03 | Identidad, recuperación de cuenta y políticas compartidas | 004 | R-18/19 | VAL-03/07 |
+Consultar [escenarios](03_Escenarios_de_Atributos_de_Calidad/03_Escenarios_de_Atributos_de_Calidad.md), [ADR](06_Decisiones_de_Arquitectura_ADR/06_Decisiones_de_Arquitectura_ADR.md), [riesgos](07_Analisis_de_Riesgos/Matriz_de_Riesgos.md) y [validaciones](08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md). Los números de las últimas tres columnas corresponden a los identificadores ADR, R y VAL.
 
-Los IDs originales VAL-01 a VAL-10 quedan materializados en el plan de validación; VAL-11 a VAL-15 complementan la cobertura. Ningún resultado se presenta como ejecutado.
+---
+[Volver al índice general](README.md)
