@@ -9,22 +9,22 @@ workspace "VIVO" "Arquitectura objetivo; no implementada ni habilitada para prod
     extractor = softwareSystem "Extracción documental (opcional)" "OCR/IA de candidatos; sin autoridad ni credenciales RNDC." "Externo"
     vivo = softwareSystem "VIVO" "Gestiona operaciones reales de una futura empresa transportadora habilitada." {
       gateway = container "Gateway" "Valida firma, entrada, TLS y límites." "Gateway / proxy"
-      api = container "API de recepción y gestión" "Monolito modular: identidad, vinculación, solicitud, validación y auditoría." "Aplicación web" {
+      api = container "API de recepción y gestión" "Monolito modular: identidad, vinculación, operación de transporte, solicitud, reglas compartidas y auditoría." "Aplicación web" {
         webhook = component "Recepción y conversación" "Verifica eventos únicos; conserva progreso." "Componente lógico"
         identidad = component "Identidad y vinculación" "Personas, vehículos, relaciones y vigencia." "Componente lógico"
         documental = component "Gestión documental" "Metadatos, solicitudes de descarga y candidatos." "Componente lógico"
-        validacion = component "Validación y autorización" "Reglas versionadas, permiso por operación y confirmación." "Componente lógico"
+        validacion = component "Validación y autorización" "Reglas versionadas compartidas con el worker, permiso por operación y confirmación." "Componente lógico"
         solicitudes = component "Gestión de solicitudes" "Máquina de estados y seguimiento." "Componente lógico"
         auditoria = component "Auditoría" "Registra decisiones y cambios protegidos." "Componente lógico"
         relay = component "Relay de outbox" "Publica trabajo confirmado y tolera duplicados." "Componente lógico"
       }
       consola = container "Consola operativa" "Revisión, seguimiento y configuración autorizada." "SPA web"
       worker = container "Procesador de fondo" "Descarga/extracción, trámites, conciliación y notificaciones." "Worker separado" {
-        consumidor = component "Consumidor y reserva" "Deduplica y reserva atómicamente el trabajo." "Componente lógico"
+        consumidor = component "Consumidor y reserva" "Deduplica, reserva atómicamente y distribuye cupos por clase de trabajo." "Componente lógico"
         procesar_docs = component "Procesamiento documental" "Descarga, analiza y extrae candidatos, nunca autoriza." "Componente lógico"
-        orquestador = component "Orquestador de trámite" "Valida permiso, habilitación y versión antes de cada paso." "Componente lógico"
+        orquestador = component "Orquestador de trámite" "Valida permiso, habilitación, identidad de operación y versión usando reglas compartidas." "Componente lógico"
         adaptador = component "Adaptador RNDC" "Traduce contrato; timeouts, circuito y límites." "Componente lógico"
-        conciliador = component "Conciliador" "Consulta segura y revisión de resultados inciertos." "Componente lógico"
+        conciliador = component "Conciliador" "Consulta segura, resultados inciertos y conciliación de recuperación." "Componente lógico"
         notificador = component "Notificador" "Entrega estado/documento al destinatario verificado." "Componente lógico"
       }
       bd = container "Base de datos" "Estados, versiones, permisos, outbox, intentos y evidencias." "Relacional ACID"
@@ -40,7 +40,7 @@ workspace "VIVO" "Arquitectura objetivo; no implementada ni habilitada para prod
     vivo.gateway -> vivo.api "Enruta entrada verificada" "HTTPS/JSON"
     vivo.api -> vivo.bd "Persiste estado, evidencia y outbox" "SQL"
     vivo.api -> vivo.docs "Consulta soportes autorizados" "API privada"
-    vivo.api -> vivo.cola "Publica trabajos del outbox" "Mensajería"
+    vivo.api -> vivo.cola "Publica trabajos del outbox si se elige broker" "Mensajería"
     vivo.api -> whatsapp "Responde estado de conversación" "HTTPS"
     vivo.worker -> vivo.cola "Consume trabajos" "Mensajería"
     vivo.worker -> vivo.bd "Reserva, revalida y actualiza estado" "SQL"
@@ -71,6 +71,7 @@ workspace "VIVO" "Arquitectura objetivo; no implementada ni habilitada para prod
     vivo.worker.consumidor -> vivo.worker.procesar_docs "Asigna trabajo documental" "Interna"
     vivo.worker.consumidor -> vivo.worker.orquestador "Asigna trámite" "Interna"
     vivo.worker.consumidor -> vivo.worker.notificador "Asigna notificación" "Interna"
+    vivo.worker.consumidor -> vivo.worker.conciliador "Asigna trabajo de conciliación" "Interna"
     vivo.worker.procesar_docs -> whatsapp "Descarga medio" "HTTPS"
     vivo.worker.procesar_docs -> vivo.docs "Guarda archivo analizado" "API privada"
     vivo.worker.procesar_docs -> extractor "Solicita candidatos" "Adaptador"

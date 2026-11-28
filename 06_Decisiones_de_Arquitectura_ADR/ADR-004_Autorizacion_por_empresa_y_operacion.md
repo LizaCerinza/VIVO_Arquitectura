@@ -17,3 +17,5 @@ VAL-03/07: matriz de permisos; negar lectura/descarga/trámite de recurso ajeno 
 
 ## Notas
 Se mantiene el nombre histórico del archivo por compatibilidad; el contenido reemplaza el modelo anterior. R-01/03/07. Consultar [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+
+**Refinamiento:** API y worker usan una librería compartida de reglas versionadas, con datos vigentes. Definir alta verificada, recuperación/cambio de número, revocación y reautenticación según riesgo; si ya pudo salir una llamada, conciliar y gestionar por procedimiento oficial. Ver [controles](../05_Diseno_de_Arquitectura_ADD/5.6_Controles_de_Arquitectura.md) y VAL-03/07.

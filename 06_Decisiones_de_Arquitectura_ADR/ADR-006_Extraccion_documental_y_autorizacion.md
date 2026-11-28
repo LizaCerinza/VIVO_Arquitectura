@@ -17,3 +17,5 @@ VAL-07: documentos sintéticos legibles/ilegibles, inconsistentes y entradas adv
 
 ## Notas
 R-03/07/09/11; selección de proveedor, transferencia de datos y reglas pendientes. Consultar [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+
+**Refinamiento:** limitar concurrencia de extracción, separar descarga con expiración, no incluir credenciales ni datos innecesarios en el proveedor; VAL-07/12/14. La exactitud no demuestra autenticidad.

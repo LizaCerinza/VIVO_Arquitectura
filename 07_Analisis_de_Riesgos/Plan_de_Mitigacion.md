@@ -18,5 +18,12 @@ Responsables por rol, propuestos; se asignarán personas reales en revisión. To
 | R-12 | Excluir cobro de núcleo, expedición gratuita no condicionada; revisión jurídica antes de diseñar suscripciones. | Negocio / asesoría jurídica | VAL-10 | 1×3=3 si se mantiene fuera y se aprueba modelo futuro. | ADR-004 |
 | R-13 | Registrar tareas posteriores y evidencias; procedimiento manual autorizado hasta automatizar; alertas de vencimiento. | Operación / cumplimiento | VAL-06/10 | 1×3=3 tras procedimiento y verificación. | ADR-003/005 |
 | R-14 | Versionar contratos internos, migraciones compatibles, pruebas smoke, restauración y conciliación antes de reactivar. | Desarrollo / operación | VAL-09 | 1×3=3 tras ensayo. | ADR-001/005 |
+| R-15 | Identidad de negocio, detección y revisión de duplicados, unicidad por etapa estable. | Operación / desarrollo | VAL-11 | 1x3=3 tras criterios de negocio aprobados y prueba. | ADR-005 |
+| R-16 | Cupos y prioridades por clase, capacidad de trámite/conciliación, métricas de atraso. | Desarrollo / operación | VAL-08/12 | 1x3=3 tras prueba de carga. | ADR-009 |
+| R-17 | Priorizar descarga, validar referencia, alertar vencimiento y pedir reenvío sin confirmar archivo inexistente. | Operación / desarrollo | VAL-14 | 1x3=3 tras prueba de expiración y recuperación. | ADR-002/009 |
+| R-18 | Reglas compartidas versionadas, pruebas de compatibilidad y revalidación en ejecución. | Seguridad / desarrollo | VAL-03/09 | 1x3=3 tras pruebas negativas y despliegue mixto. | ADR-004 |
+| R-19 | Verificación de identidad, recuperación independiente, reautenticación sensible y revocación. | Seguridad / cumplimiento | VAL-03/07 | 1x3=3 tras prueba de escenarios comprometidos. | ADR-004 |
 
 **Seguimiento:** revisar antes de diseño detallado, piloto y activación productiva, y ante cambios del RNDC, incidentes o métricas fuera de objetivo. Si una prueba no reduce el riesgo, conservar la calificación inicial y decidir mitigación adicional o bloqueo. No se ha realizado taller ni aceptación formal.
+
+R-04/R-14 se complementan con ADR-008 y VAL-15; la restauración no autoriza nuevas creaciones. R-05/R-09 incorporan ADR-009 y VAL-12/14. No se cambia ninguna calificación inicial por haber definido mitigaciones. Aceptación de riesgo residual corresponde a responsables del negocio.

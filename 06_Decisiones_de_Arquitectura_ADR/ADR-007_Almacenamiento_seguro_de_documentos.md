@@ -17,3 +17,5 @@ VAL-03/04/07: comprobar acceso ajeno bloqueado, archivos hostiles aislados, inte
 
 ## Notas
 R-04/07/11. El cifrado por sí solo no acredita cumplimiento integral de Ley 1581. Consultar [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+
+**Refinamiento:** verificar consistencia entre BD y objetos tras restauración; confirmar objetos antes de estado documental, conservar referencias y proteger evidencias. Ver ADR-008 y VAL-04/13/15.

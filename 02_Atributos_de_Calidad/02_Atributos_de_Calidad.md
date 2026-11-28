@@ -30,3 +30,6 @@ Se distinguen los explícitos (derivados de la necesidad y metas) y los implíci
 | 5 | D-05 | Interoperabilidad | WhatsApp y RNDC tienen contratos propios; exige adaptadores y pruebas sin efectos oficiales. |
 
 Integridad (consistencia y veracidad del proceso) se analiza por separado de seguridad (acceso y autorización), aunque ambas se relacionan. Los demás atributos se conservan como preocupaciones, no se descartan. El desempeño requiere prueba propia de recepción y extracción; separar trabajo no garantiza latencia. La selección corresponde al criterio de las autoras a partir del caso; se propone un mini-QAW con operación, cumplimiento y conductores para confirmar prioridades y umbrales. No se afirma haber realizado taller ni votación.
+
+## Refinamiento de la priorización
+Se conservan los cinco drivers para respetar el alcance académico. Recuperabilidad es una preocupación crítica de D-01/D-03: un respaldo antiguo no puede generar una nueva expedición. Trazabilidad e interoperabilidad mantienen su prioridad y cuentan con escenarios complementarios propios; desempeño se valida como restricción transversal, especialmente por la extracción documental. El orden es propuesto por el equipo de diseño; falta validación con participantes. No se agregan drivers artificialmente.

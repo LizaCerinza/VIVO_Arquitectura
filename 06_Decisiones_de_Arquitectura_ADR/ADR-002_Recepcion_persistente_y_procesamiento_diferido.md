@@ -17,3 +17,5 @@ VAL-01/04/05/08: fallar antes/después de commit y publicar, recuperar, verifica
 
 ## Notas
 EC-01/02; R-04/05/08. No equivale a transacción distribuida. Consultar [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+
+**Refinamiento:** priorizar descarga de medios con expiración y controlar antigúedad por clase; confirmar al proveedor solo evento persistido, no archivo. Si se elige tabla BD, el registro transaccional de trabajo reemplaza publicación a broker, manteniendo reservas y recuperación. VAL-08/12/14.

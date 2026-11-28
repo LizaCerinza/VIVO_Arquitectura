@@ -24,5 +24,12 @@
 | R-12 | Cobro contrario a restricciones de transporte | Modelo comercial, reglas | RT-06; D-02 | 2 | 3 | 6 | Alto | Suscripción prevista sin revisión jurídica; impacto legal. |
 | R-13 | Incumplimiento de novedades/cumplidos/cierre | Consola, worker, BD | D-04; RF-17 | 2 | 3 | 6 | Alto | La expedición no agota las obligaciones de la transportadora. |
 | R-14 | Despliegue incompatible o restauración con estado antiguo | API, worker, BD | D-01/D-03 | 2 | 3 | 6 | Alto | Dos ejecutables y migraciones pueden descoordinarse; rollback no revierte RNDC. |
+| R-15 | Solicitudes distintas de una misma operación | Solicitudes, BD, worker | D-01; EC-02 | 2 | 3 | 6 | Alto | Identificador técnico no acredita identidad de negocio. |
+| R-16 | Saturación de extracción y bloqueo de trabajos | Worker, cola/BD | D-03; EC-07 | 2 | 3 | 6 | Alto | Tipos de trabajo compiten por recursos; carga sin medir. |
+| R-17 | Expiración de medios antes de descargarlos | Worker, WhatsApp | D-03/D-01; EC-01/07 | 2 | 3 | 6 | Alto | Referencias temporales y acumulación; contrato por validar. |
+| R-18 | Divergencia de reglas API/worker | Validación, orquestador | D-02/D-04; EC-03/05 | 2 | 3 | 6 | Alto | Dos ejecutables pueden evaluar versiones distintas. |
+| R-19 | Cuenta WhatsApp verificada comprometida | Identidad, permisos, canal | D-02; EC-03 | 2 | 3 | 6 | Alto | Alta previa no garantiza control actual de identidad. |
 
 Ver [plan de mitigación](Plan_de_Mitigacion.md). Prioridad de salida: R-01/02/03/06/07/11/12/13 no pueden aceptarse por simple conveniencia técnica. Validar P/I con responsables antes de aprobar la matriz.
+
+**Revisión:** 19 riesgos (18 altos, 1 medio), con valores cualitativos propuestos. Se conserva R-14 para restauración antigua; R-15 a R-19 son exposiciones adicionales, no incidentes observados. R-01 es una condición de salida: la habilitación pendiente no es un evento probabilístico en sí mismo. La valoración se refiere al riesgo de intentar operar sin ella.

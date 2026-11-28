@@ -103,3 +103,10 @@ No hay históricos ni demanda contratada. Para diseñar pruebas se propone una c
 | Línea base pendiente | Tiempo manual/automático, tasas de corrección, porcentaje de revisión, antigüedad de cola, tiempo de expedición, entrega y cierre. |
 
 Los objetivos se revisarán antes de compromiso contractual y no prueban funcionamiento real. Ver [referencias](../REFERENCIAS.md).
+
+## 1.10 Precisiones operativas de la revisión
+- La unidad de negocio es la operación real de transporte, no el mensaje ni el identificador de solicitud. RF-13/14 requieren detectar solicitudes distintas potencialmente referidas al mismo viaje, con regla de identidad de operación aprobada por operación y cumplimiento.
+- La alta de una identidad requiere verificación y vinculación por un procedimiento autorizado. El cambio de número, la recuperación de cuenta y la revocación deben invalidar sesiones/permisos según riesgo; un WhatsApp verificado no reemplaza el control de autorización.
+- Los datos restaurados de VIVO pueden ser anteriores al estado oficial del RNDC. RF-14/18 exigen bloquear creaciones hasta conciliar la ventana afectada.
+- Los trabajos de documentos, notificaciones y trámites se controlan por tipo y prioridad; la recepción no depende de su finalización.
+- Los procedimientos de anulación, corrección, cierre y contingencia oficial requieren contrato y reglas reales; no se inventan capacidades del RNDC. Los objetivos RTO/RPO y límites de antigúedad de cada trabajo se acuerdan con negocio. Ver [controles refinados](../05_Diseno_de_Arquitectura_ADD/5.6_Controles_de_Arquitectura.md).

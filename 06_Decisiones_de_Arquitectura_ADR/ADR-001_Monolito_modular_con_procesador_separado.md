@@ -17,3 +17,5 @@ VAL-01/08/09: ingreso no llama al RNDC; pruebas de dependencias de módulos, car
 
 ## Notas
 I1/I5, R-04/05/09; los módulos no son servicios. Ver 5.3 y C2. Consultar [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+
+**Refinamiento:** la selección de broker no es irrevocable. Si tabla BD cumple criterios y reduce costo/complejidad, adoptarla en el MVP. Separar cupos por tipo de trabajo sin dividir dominios en servicios (ADR-009, VAL-08/12).

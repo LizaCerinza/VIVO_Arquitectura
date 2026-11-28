@@ -17,3 +17,5 @@ VAL-01/02/06: simular caída, recuperación, respuesta tardía y contrato; verif
 
 ## Notas
 R-01/02/06/10. No se asegura disponibilidad de RNDC ni se asume un protocolo oficial específico. Consultar [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+
+**Refinamiento:** circuitos, límites y sondas se configuran por operación segura; reservar capacidad de conciliación sin asumir que RNDC permite consultar durante una falla. Activación tras restauración condicionada a ADR-008. No usar creaciones como sondas.

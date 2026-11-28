@@ -1,9 +1,13 @@
-# Validación documental local
+# Estado de validación documental
 
-- Ocho documentos principales presentes y enlazados en README.
-- Tres escenarios, seis partes por escenario, cinco drivers, cinco iteraciones ADD, siete ADR con siete secciones principales (título más seis encabezados), 14 riesgos y plan de mitigación; 10 validaciones propuestas.
-- Cuatro diagramas C4 y seis diagramas de escenarios/tácticas generados con Graphviz; 10 SVG analizados como XML sin error.
-- Enlaces Markdown locales y referencias a imágenes HTML comprobados; 13 diapositivas y tiempos del guion suman 20 minutos.
-- Sintaxis de scripts JavaScript de generación comprobada con `node --check`.
-- Pendiente: ejecución del motor Structurizr para `workspace.dsl`, revisión visual en navegador y aprobación por el equipo; no se ha verificado el estado remoto actual.
-- No se ejecutaron pruebas funcionales, cargas, restauración, pruebas de seguridad o trámites reales. No se acredita cumplimiento normativo ni disponibilidad real.
+## Alcance de esta revisión
+Se prepara una actualización basada en el commit remoto `151c5cf174de053fd46670204106d8fe377e5259`. Incluye los ocho entregables, 5 drivers, 3 escenarios principales y 4 complementarios, 5 iteraciones ADD refinadas, 4 vistas C4 hasta componentes, 9 ADR, 19 riesgos y 15 validaciones propuestas. El punto 8 y los archivos de sustentación se incorporan porque no estaban en el commit base.
+
+## Verificaciones pendientes en la copia local
+- Aplicar la actualización sin sobrescribir cambios incompatibles y revisar `git diff` y `git status`.
+- Verificar que enlaces internos, referencias de escenarios, ADR y validaciones apuntan a archivos existentes.
+- Abrir los bloques Mermaid con un visor compatible; comprobar visualmente los diagramas y ejecutar Structurizr para `workspace.dsl`. Las fuentes DOT/SVG anteriores son históricas.
+- Abrir la presentación HTML local; comprobar navegación y tiempos (13 diapositivas, guion de 20 minutos).
+- Ejecutar pruebas funcionales, de seguridad, carga, recuperación y contratos según el plan; todas pendientes.
+
+No se afirma que las comprobaciones visuales, pruebas ni validación jurídica se hayan ejecutado. Ninguna prueba oficial o trámite real está autorizado por este documento.
