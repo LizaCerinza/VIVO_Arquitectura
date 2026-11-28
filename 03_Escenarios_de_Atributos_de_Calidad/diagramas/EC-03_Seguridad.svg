@@ -1,5 +1,108 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='694' viewBox='0 0 1600 694'><rect width='100%' height='100%' fill='#FFFFFF'/><rect x='0' y='0' width='1600' height='96' fill='#0F2A44'/><rect x='0' y='96' width='1600' height='5' fill='#E0A526'/><rect x='30' y='26' width='96' height='44' rx='22' fill='#E0A526'/><text x='78' y='56' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='20' font-weight='700' fill='#FFFFFF'>EC-03</text><text x='146' y='50' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='25' font-weight='700' fill='#FFFFFF'>Seguridad: acceso cruzado entre empresas</text><text x='146' y='79' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='15.5' fill='#B9C7D6'>Driver 3 · MN-03, RF-01, RT-03 (Ley 1581 de 2012) · Varias empresas comparten VIVO</text><circle cx='125' cy='220' r='62' fill='#EEF2F6' stroke='#4A5D73' stroke-width='2.5'/>
-  <g transform='translate(121,226)' stroke='#1E2A36' stroke-width='3.5' stroke-linejoin='round' stroke-linecap='round'>
-  <circle cx='22' cy='-30' r='22' fill='#FFFFFF' stroke='#4A5D73'/><circle cx='22' cy='-30' r='12' fill='#4A5D73' stroke='none'/>
-  <path d='M14,-22 L-22,14 M-22,14 C-40,-2 -58,8 -44,24 L-28,40 C-20,52 -6,60 8,54 L30,32 C38,24 34,14 26,14 C30,6 24,-2 16,0 C18,-8 10,-14 2,-10 L22,-30' fill='#FFFFFF'/>
-  </g><circle cx='60' cy='148' r='15' fill='#4A5D73'/><text x='60' y='154' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>1</text><text x='125' y='312' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#4A5D73'>Fuente</text><circle cx='330' cy='186' r='15' fill='#D9731A'/><text x='330' y='192' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>2</text><text x='408' y='192' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#D9731A'>Estímulo</text><rect x='604' y='108' width='416' height='236' rx='18' fill='#F3F5F7' stroke='#6B7B8C' stroke-width='2' stroke-dasharray='9 6'/><rect x='630' y='132' width='364' height='160' rx='14' fill='#FFFFFF' stroke='#1F6FB8' stroke-width='3.5'/><rect x='630' y='132' width='364' height='40' rx='14' fill='#1F6FB8'/><rect x='630' y='158' width='364' height='14' fill='#1F6FB8'/><circle cx='658' cy='152' r='15' fill='#0F4A80'/><text x='658' y='158' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>3</text><text x='812' y='159' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#FFFFFF'>Artefacto</text><text x='812' text-anchor='middle' y='202' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Identidad y autorización, consulta</text><text x='812' text-anchor='middle' y='224' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>de solicitudes y datos de las</text><text x='812' text-anchor='middle' y='246' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>empresas</text><circle cx='742' cy='320' r='15' fill='#6B7B8C'/><text x='742' y='326' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>4</text><text x='812' y='326' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#6B7B8C'>Ambiente</text><line x1='195' y1='220' x2='614' y2='220' stroke='#D9731A' stroke-width='4' stroke-linecap='round'/><path d='M610,209 L630,220 L610,231 z' fill='#D9731A'/><line x1='994' y1='220' x2='1334' y2='220' stroke='#2E8B57' stroke-width='4' stroke-linecap='round'/><path d='M1330,209 L1350,220 L1330,231 z' fill='#2E8B57'/><circle cx='1110' cy='186' r='15' fill='#2E8B57'/><text x='1110' y='192' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>5</text><text x='1190' y='192' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#2E8B57'>Respuesta</text><circle cx='1440' cy='220' r='62' fill='#F2ECF9' stroke='#7A4FB0' stroke-width='3'/><g fill='none' stroke='#7A4FB0' stroke-width='3'><path d='M1432,159 Q1408,220 1432,281'/><line x1='1436' y1='200' x2='1496' y2='200' stroke-width='1.8'/><polyline points='1440,188 1449,176 1456,192 1465,174 1474,191 1483,178 1492,189' stroke-width='2.4'/><line x1='1452' y1='214' x2='1484' y2='214' stroke-width='2.4'/><path d='M1476,209 L1486,214 L1476,219' stroke-width='2.4'/><line x1='1452' y1='227' x2='1484' y2='227' stroke-width='2.4'/><path d='M1460,222 L1450,227 L1460,232' stroke-width='2.4'/><line x1='1436' y1='240' x2='1496' y2='240' stroke-width='1.8'/><line x1='1446' y1='246' x2='1446' y2='262' stroke-width='3'/><line x1='1452' y1='246' x2='1452' y2='255' stroke-width='3'/><line x1='1458' y1='246' x2='1458' y2='266' stroke-width='3'/><line x1='1464' y1='246' x2='1464' y2='258' stroke-width='3'/><line x1='1470' y1='246' x2='1470' y2='268' stroke-width='3'/><line x1='1476' y1='246' x2='1476' y2='256' stroke-width='3'/><line x1='1482' y1='246' x2='1482' y2='264' stroke-width='3'/><line x1='1488' y1='246' x2='1488' y2='260' stroke-width='3'/></g><text x='1398' y='198' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' font-weight='700' fill='#7A4FB0'>1</text><text x='1394' y='217' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' font-weight='700' fill='#7A4FB0'>2</text><text x='1394' y='236' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' font-weight='700' fill='#7A4FB0'>3</text><text x='1398' y='255' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' font-weight='700' fill='#7A4FB0'>4</text><circle cx='1520' cy='160' r='15' fill='#7A4FB0'/><text x='1520' y='166' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>6</text><text x='1440' y='312' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#7A4FB0'>Medida de la respuesta</text><rect x='30' y='356' width='220' height='290' rx='12' fill='#EEF2F6' stroke='#4A5D73' stroke-opacity='0.35' stroke-width='1.5'/><rect x='30' y='356' width='220' height='6' rx='3' fill='#4A5D73'/><circle cx='58' cy='390' r='15' fill='#4A5D73'/><text x='58' y='396' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>1</text><text x='82' y='396' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#4A5D73'>Fuente</text><text x='46' y='422' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Interna: operador</text><text x='46' y='444' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>autenticado de la</text><text x='46' y='466' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>empresa A</text><rect x='266' y='356' width='300' height='290' rx='12' fill='#FDF1E5' stroke='#D9731A' stroke-opacity='0.35' stroke-width='1.5'/><rect x='266' y='356' width='300' height='6' rx='3' fill='#D9731A'/><circle cx='294' cy='390' r='15' fill='#D9731A'/><text x='294' y='396' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>2</text><text x='318' y='396' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#D9731A'>Estímulo</text><text x='282' y='422' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Intento de acceso no</text><text x='282' y='444' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>autorizado: consultar o</text><text x='282' y='466' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>tramitar una solicitud de la</text><text x='282' y='488' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>empresa B</text><rect x='582' y='356' width='300' height='290' rx='12' fill='#F3F5F7' stroke='#6B7B8C' stroke-opacity='0.35' stroke-width='1.5'/><rect x='582' y='356' width='300' height='6' rx='3' fill='#6B7B8C'/><circle cx='610' cy='390' r='15' fill='#6B7B8C'/><text x='610' y='396' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>4</text><text x='634' y='396' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#6B7B8C'>Ambiente</text><text x='598' y='422' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Operación normal, en línea,</text><text x='598' y='444' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>con varias empresas activas</text><rect x='898' y='356' width='380' height='290' rx='12' fill='#E9F6EE' stroke='#2E8B57' stroke-opacity='0.35' stroke-width='1.5'/><rect x='898' y='356' width='380' height='6' rx='3' fill='#2E8B57'/><circle cx='926' cy='390' r='15' fill='#2E8B57'/><text x='926' y='396' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>5</text><text x='950' y='396' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#2E8B57'>Respuesta</text><circle cx='919' cy='417' r='4' fill='#2E8B57'/><text x='930' y='422' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Verificar usuario-empresa en la</text><text x='930' y='444' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>operación misma</text><circle cx='919' cy='469' r='4' fill='#2E8B57'/><text x='930' y='474' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Rechazar con mensaje genérico, sin</text><text x='930' y='496' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>confirmar si la solicitud existe</text><circle cx='919' cy='521' r='4' fill='#2E8B57'/><text x='930' y='526' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Registrar el intento en auditoría</text><circle cx='919' cy='551' r='4' fill='#2E8B57'/><text x='930' y='556' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Si se repite: alertar y bloquear</text><text x='930' y='578' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>temporalmente</text><rect x='1294' y='356' width='276' height='290' rx='12' fill='#F2ECF9' stroke='#7A4FB0' stroke-opacity='0.35' stroke-width='1.5'/><rect x='1294' y='356' width='276' height='6' rx='3' fill='#7A4FB0'/><circle cx='1322' cy='390' r='15' fill='#7A4FB0'/><text x='1322' y='396' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>6</text><text x='1346' y='396' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#7A4FB0'>Medida de la respuesta</text><circle cx='1315' cy='417' r='4' fill='#7A4FB0'/><text x='1326' y='422' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>100 % de accesos cruzados</text><text x='1326' y='444' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>bloqueados</text><circle cx='1315' cy='469' r='4' fill='#7A4FB0'/><text x='1326' y='474' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>0 datos de la empresa B</text><text x='1326' y='496' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>expuestos</text><circle cx='1315' cy='521' r='4' fill='#7A4FB0'/><text x='1326' y='526' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>100 % de intentos</text><text x='1326' y='548' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>registrados</text><circle cx='1315' cy='573' r='4' fill='#7A4FB0'/><text x='1326' y='578' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Alerta ≤ 5 min tras 3</text><text x='1326' y='600' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>intentos</text><text x='30' y='676' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='13.5' fill='#7A8794'>VIVO · Punto 3 · Estructura de escenario de atributo de calidad (Bass, Clements &amp; Kazman)</text></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 2.42.4 (0)
+ -->
+<!-- Title: VIVO Pages: 1 -->
+<svg width="535pt" height="855pt"
+ viewBox="0.00 0.00 535.20 855.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 833.6)">
+<title>VIVO</title>
+<polygon fill="white" stroke="transparent" points="-21.6,21.6 -21.6,-833.6 513.6,-833.6 513.6,21.6 -21.6,21.6"/>
+<text text-anchor="middle" x="246" y="-792" font-family="DejaVu Sans" font-size="20.00">EC&#45;03 · Seguridad ante operación no autorizada</text>
+<!-- 0 -->
+<g id="node1" class="node">
+<title>0</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M334,-782C334,-782 158,-782 158,-782 152,-782 146,-776 146,-770 146,-770 146,-744 146,-744 146,-738 152,-732 158,-732 158,-732 334,-732 334,-732 340,-732 346,-738 346,-744 346,-744 346,-770 346,-770 346,-776 340,-782 334,-782"/>
+<text text-anchor="middle" x="246" y="-766.2" font-family="DejaVu Sans" font-size="11.00">Fuente</text>
+<text text-anchor="middle" x="246" y="-754.2" font-family="DejaVu Sans" font-size="11.00">Usuario registrado con una</text>
+<text text-anchor="middle" x="246" y="-742.2" font-family="DejaVu Sans" font-size="11.00">cuenta legítima o comprometida</text>
+</g>
+<!-- 1 -->
+<g id="node2" class="node">
+<title>1</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M328.5,-674C328.5,-674 163.5,-674 163.5,-674 157.5,-674 151.5,-668 151.5,-662 151.5,-662 151.5,-600 151.5,-600 151.5,-594 157.5,-588 163.5,-588 163.5,-588 328.5,-588 328.5,-588 334.5,-588 340.5,-594 340.5,-600 340.5,-600 340.5,-662 340.5,-662 340.5,-668 334.5,-674 328.5,-674"/>
+<text text-anchor="middle" x="246" y="-658.2" font-family="DejaVu Sans" font-size="11.00">Estímulo</text>
+<text text-anchor="middle" x="246" y="-646.2" font-family="DejaVu Sans" font-size="11.00">Solicita, consulta o intenta</text>
+<text text-anchor="middle" x="246" y="-634.2" font-family="DejaVu Sans" font-size="11.00">expedir usando identidad,</text>
+<text text-anchor="middle" x="246" y="-622.2" font-family="DejaVu Sans" font-size="11.00">vehículo o solicitud de otro sin</text>
+<text text-anchor="middle" x="246" y="-610.2" font-family="DejaVu Sans" font-size="11.00">permiso; o la vinculación fue</text>
+<text text-anchor="middle" x="246" y="-598.2" font-family="DejaVu Sans" font-size="11.00">revocada.</text>
+</g>
+<!-- 0&#45;&gt;1 -->
+<g id="edge1" class="edge">
+<title>0&#45;&gt;1</title>
+<path fill="none" stroke="#52677d" d="M246,-731.8C246,-717.49 246,-698.84 246,-681.54"/>
+<polygon fill="#52677d" stroke="#52677d" points="248.45,-681.22 246,-674.22 243.55,-681.22 248.45,-681.22"/>
+</g>
+<!-- 2 -->
+<g id="node3" class="node">
+<title>2</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M326,-530C326,-530 166,-530 166,-530 160,-530 154,-524 154,-518 154,-518 154,-480 154,-480 154,-474 160,-468 166,-468 166,-468 326,-468 326,-468 332,-468 338,-474 338,-480 338,-480 338,-518 338,-518 338,-524 332,-530 326,-530"/>
+<text text-anchor="middle" x="246" y="-514.2" font-family="DejaVu Sans" font-size="11.00">Artefacto</text>
+<text text-anchor="middle" x="246" y="-502.2" font-family="DejaVu Sans" font-size="11.00">Identidad, autorización,</text>
+<text text-anchor="middle" x="246" y="-490.2" font-family="DejaVu Sans" font-size="11.00">consola, procesador y</text>
+<text text-anchor="middle" x="246" y="-478.2" font-family="DejaVu Sans" font-size="11.00">almacenamiento documental.</text>
+</g>
+<!-- 1&#45;&gt;2 -->
+<g id="edge2" class="edge">
+<title>1&#45;&gt;2</title>
+<path fill="none" stroke="#52677d" d="M246,-587.79C246,-571.46 246,-552.93 246,-537.12"/>
+<polygon fill="#52677d" stroke="#52677d" points="248.45,-537.07 246,-530.07 243.55,-537.07 248.45,-537.07"/>
+</g>
+<!-- 3 -->
+<g id="node4" class="node">
+<title>3</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M324,-410C324,-410 168,-410 168,-410 162,-410 156,-404 156,-398 156,-398 156,-348 156,-348 156,-342 162,-336 168,-336 168,-336 324,-336 324,-336 330,-336 336,-342 336,-348 336,-348 336,-398 336,-398 336,-404 330,-410 324,-410"/>
+<text text-anchor="middle" x="246" y="-394.2" font-family="DejaVu Sans" font-size="11.00">Ambiente</text>
+<text text-anchor="middle" x="246" y="-382.2" font-family="DejaVu Sans" font-size="11.00">Operación normal; varios</text>
+<text text-anchor="middle" x="246" y="-370.2" font-family="DejaVu Sans" font-size="11.00">transportadores y permisos</text>
+<text text-anchor="middle" x="246" y="-358.2" font-family="DejaVu Sans" font-size="11.00">distintos, incluso trabajos en</text>
+<text text-anchor="middle" x="246" y="-346.2" font-family="DejaVu Sans" font-size="11.00">cola.</text>
+</g>
+<!-- 2&#45;&gt;3 -->
+<g id="edge3" class="edge">
+<title>2&#45;&gt;3</title>
+<path fill="none" stroke="#52677d" d="M246,-467.98C246,-452.81 246,-434.11 246,-417.4"/>
+<polygon fill="#52677d" stroke="#52677d" points="248.45,-417.37 246,-410.37 243.55,-417.37 248.45,-417.37"/>
+</g>
+<!-- 4 -->
+<g id="node5" class="node">
+<title>4</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M332.5,-278C332.5,-278 159.5,-278 159.5,-278 153.5,-278 147.5,-272 147.5,-266 147.5,-266 147.5,-180 147.5,-180 147.5,-174 153.5,-168 159.5,-168 159.5,-168 332.5,-168 332.5,-168 338.5,-168 344.5,-174 344.5,-180 344.5,-180 344.5,-266 344.5,-266 344.5,-272 338.5,-278 332.5,-278"/>
+<text text-anchor="middle" x="246" y="-262.2" font-family="DejaVu Sans" font-size="11.00">Respuesta</text>
+<text text-anchor="middle" x="246" y="-250.2" font-family="DejaVu Sans" font-size="11.00">Rechazar sin revelar existencia</text>
+<text text-anchor="middle" x="246" y="-238.2" font-family="DejaVu Sans" font-size="11.00">ni datos, registrar intento,</text>
+<text text-anchor="middle" x="246" y="-226.2" font-family="DejaVu Sans" font-size="11.00">revalidar permiso y vigencia</text>
+<text text-anchor="middle" x="246" y="-214.2" font-family="DejaVu Sans" font-size="11.00">antes de ejecutar; alertar ante</text>
+<text text-anchor="middle" x="246" y="-202.2" font-family="DejaVu Sans" font-size="11.00">abuso repetido. Nunca llamar al</text>
+<text text-anchor="middle" x="246" y="-190.2" font-family="DejaVu Sans" font-size="11.00">RNDC si no hay autorización</text>
+<text text-anchor="middle" x="246" y="-178.2" font-family="DejaVu Sans" font-size="11.00">válida.</text>
+</g>
+<!-- 3&#45;&gt;4 -->
+<g id="edge4" class="edge">
+<title>3&#45;&gt;4</title>
+<path fill="none" stroke="#52677d" d="M246,-335.8C246,-320.59 246,-302.49 246,-285.32"/>
+<polygon fill="#52677d" stroke="#52677d" points="248.45,-285.03 246,-278.03 243.55,-285.03 248.45,-285.03"/>
+</g>
+<!-- 5 -->
+<g id="node6" class="node">
+<title>5</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M339,-110C339,-110 153,-110 153,-110 147,-110 141,-104 141,-98 141,-98 141,-12 141,-12 141,-6 147,0 153,0 153,0 339,0 339,0 345,0 351,-6 351,-12 351,-12 351,-98 351,-98 351,-104 345,-110 339,-110"/>
+<text text-anchor="middle" x="246" y="-94.2" font-family="DejaVu Sans" font-size="11.00">Medida</text>
+<text text-anchor="middle" x="246" y="-82.2" font-family="DejaVu Sans" font-size="11.00">100% de casos negativos del</text>
+<text text-anchor="middle" x="246" y="-70.2" font-family="DejaVu Sans" font-size="11.00">conjunto de pruebas rechazados y</text>
+<text text-anchor="middle" x="246" y="-58.2" font-family="DejaVu Sans" font-size="11.00">auditados, 0 datos ajenos</text>
+<text text-anchor="middle" x="246" y="-46.2" font-family="DejaVu Sans" font-size="11.00">expuestos, 0 llamadas oficiales</text>
+<text text-anchor="middle" x="246" y="-34.2" font-family="DejaVu Sans" font-size="11.00">no autorizadas; alerta ≤ 5 min</text>
+<text text-anchor="middle" x="246" y="-22.2" font-family="DejaVu Sans" font-size="11.00">después de 3 intentos (umbral</text>
+<text text-anchor="middle" x="246" y="-10.2" font-family="DejaVu Sans" font-size="11.00">propuesto).</text>
+</g>
+<!-- 4&#45;&gt;5 -->
+<g id="edge5" class="edge">
+<title>4&#45;&gt;5</title>
+<path fill="none" stroke="#52677d" d="M246,-167.65C246,-151.51 246,-133.73 246,-117.2"/>
+<polygon fill="#52677d" stroke="#52677d" points="248.45,-117.19 246,-110.19 243.55,-117.19 248.45,-117.19"/>
+</g>
+</g>
+</svg>

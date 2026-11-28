@@ -1,0 +1,16 @@
+digraph VIVO {
+graph [rankdir=TB, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="EC-03 · Seguridad ante operación no autorizada", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
+edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
+"0" [label="Fuente\nUsuario registrado con una\ncuenta legítima o comprometida", fillcolor="#e8f0fa"];
+"1" [label="Estímulo\nSolicita, consulta o intenta\nexpedir usando identidad,\nvehículo o solicitud de otro sin\npermiso; o la vinculación fue\nrevocada.", fillcolor="#e8f0fa"];
+"2" [label="Artefacto\nIdentidad, autorización,\nconsola, procesador y\nalmacenamiento documental.", fillcolor="#e8f0fa"];
+"3" [label="Ambiente\nOperación normal; varios\ntransportadores y permisos\ndistintos, incluso trabajos en\ncola.", fillcolor="#e8f0fa"];
+"4" [label="Respuesta\nRechazar sin revelar existencia\nni datos, registrar intento,\nrevalidar permiso y vigencia\nantes de ejecutar; alertar ante\nabuso repetido. Nunca llamar al\nRNDC si no hay autorización\nválida.", fillcolor="#e8f0fa"];
+"5" [label="Medida\n100% de casos negativos del\nconjunto de pruebas rechazados y\nauditados, 0 datos ajenos\nexpuestos, 0 llamadas oficiales\nno autorizadas; alerta ≤ 5 min\ndespués de 3 intentos (umbral\npropuesto).", fillcolor="#e8f0fa"];
+"0" -> "1" [label=""];
+"1" -> "2" [label=""];
+"2" -> "3" [label=""];
+"3" -> "4" [label=""];
+"4" -> "5" [label=""];
+}

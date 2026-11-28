@@ -1,35 +1,298 @@
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="6590" height="3720" viewBox="0 100 6590 3720"><!-- Exportado de Structurizr (playground.structurizr.com) a partir de workspace.dsl · vista C2_Contenedores --><style>text{font-family:Tahoma, Verdana, Helvetica, Arial}</style><rect x="0" y="100" width="6590" height="3720" fill="#ffffff"></rect><defs><marker id="flecha" orient="auto" overflow="visible" markerUnits="userSpaceOnUse"><path stroke="#5a6b7d" fill="#5a6b7d" transform="rotate(180)" d="M 20 -10 0 0 20 10 Z"></path></marker></defs><g>
-<!-- Límite del sistema VIVO -->
-<g transform="translate(199,786)"><rect width="6190" height="2041" stroke-width="2" stroke="#0b4884" fill="#ffffff"></rect><text font-size="33.5px" y="2002" font-weight="bold" fill="#0b4884" transform="matrix(1,0,0,1,15,0)">VIVO</text><text font-size="16.7px" y="2026" fill="#0b4884" transform="matrix(1,0,0,1,15,0)">[Software System]</text></g>
-<!-- Personas -->
-<g transform="translate(274,143)"><rect x="0" y="160" width="400" height="240" rx="70" stroke-width="2" fill="#08427b" stroke="#0b4884"></rect><circle cx="200" cy="88.8" r="88.8" stroke-width="2" fill="#08427b" stroke="#0b4884"></circle><line x1="80" y1="266.6" x2="80" y2="400" stroke="#0b4884" stroke-width="1"></line><line x1="320" y1="266.6" x2="320" y2="400" stroke="#0b4884" stroke-width="1"></line><text font-size="30.7px" y="194.8" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,200,0)"><tspan dy="0">Operador autorizado</tspan></text><text font-size="15.3px" y="233.6" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,200,0)"><tspan dy="0">[Person]</tspan></text><text font-size="22px" y="264" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,200,0)"><tspan dy="0">Empleado de una empresa de</tspan><tspan dy="1.2em" x="0">transporte. Solicita y consulta</tspan><tspan dy="1.2em" x="0">manifiestos de carga por</tspan><tspan dy="1.2em" x="0">WhatsApp.</tspan></text></g>
-<g transform="translate(4974,2919)"><rect x="0" y="160" width="400" height="240" rx="70" stroke-width="2" fill="#08427b" stroke="#0b4884"></rect><circle cx="200" cy="88.8" r="88.8" stroke-width="2" fill="#08427b" stroke="#0b4884"></circle><line x1="80" y1="266.6" x2="80" y2="400" stroke="#0b4884" stroke-width="1"></line><line x1="320" y1="266.6" x2="320" y2="400" stroke="#0b4884" stroke-width="1"></line><text font-size="30.7px" y="221.2" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,200,0)"><tspan dy="0">Administrador VIVO</tspan></text><text font-size="15.3px" y="260" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,200,0)"><tspan dy="0">[Person]</tspan></text><text font-size="22px" y="290.4" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,200,0)"><tspan dy="0">Atiende incidencias, conciliaciones</tspan><tspan dy="1.2em" x="0">y casos de revisión manual.</tspan></text></g>
-<!-- Sistemas externos -->
-<g transform="translate(1189,193)"><rect rx="1" ry="1" stroke-width="2" fill="#8c8c8c" stroke="#6b6b6b" width="450" height="300"></rect><text font-size="30.7px" y="78" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">WhatsApp Business Platform</tspan></text><text font-size="15.3px" y="116.8" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">[Software System]</tspan></text><text font-size="22px" y="147.2" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Canal de mensajería. Entrega los</tspan><tspan dy="1.2em" x="0">mensajes entrantes por webhook y</tspan><tspan dy="1.2em" x="0">envía las respuestas y notificaciones.</tspan></text></g>
-<g transform="translate(4949,3469)"><rect rx="1" ry="1" stroke-width="2" fill="#8c8c8c" stroke="#6b6b6b" width="450" height="300"></rect><text font-size="30.7px" y="64.8" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">RNDC</tspan></text><text font-size="15.3px" y="103.6" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">[Software System]</tspan></text><text font-size="22px" y="134" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Registro Nacional de Despachos de</tspan><tspan dy="1.2em" x="0">Carga (Ministerio de Transporte).</tspan><tspan dy="1.2em" x="0">Expide, valida y registra el manifiesto</tspan><tspan dy="1.2em" x="0">oficial.</tspan></text></g>
-<!-- Contenedores -->
-<g transform="translate(2129,894)"><polygon stroke-width="2" fill="#438dd5" stroke="#0b4884" points="112.5,0 337.5,0 450,194.5 337.5,389 112.5,389 0,194.5"></polygon><text font-size="30.7px" y="109.3" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">API Gateway</tspan></text><text font-size="15.3px" y="148.1" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">[Container: Gateway de API gestionado o proxy inverso]</tspan></text><text font-size="22px" y="178.5" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Único punto de entrada. Valida la firma</tspan><tspan dy="1.2em" x="0">del webhook y la entrada, aplica TLS y</tspan><tspan dy="1.2em" x="0">limita el tráfico (Security Gateway +</tspan><tspan dy="1.2em" x="0">Intercepting Validator).</tspan></text></g>
-<g transform="translate(3069,1447)"><rect rx="1" ry="1" stroke-width="2" fill="#438dd5" stroke="#0b4884" width="450" height="300"></rect><text font-size="30.7px" y="38.4" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">API de Recepción y Gestión</tspan></text><text font-size="15.3px" y="77.2" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">[Container: Aplicación web · monolito modular]</tspan></text><text font-size="22px" y="107.6" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Monolito modular. Identifica y autoriza</tspan><tspan dy="1.2em" x="0">al operador, guía la captura de datos,</tspan><tspan dy="1.2em" x="0">asigna el id interno, aplica la máquina</tspan><tspan dy="1.2em" x="0">de estados y guarda la solicitud con su</tspan><tspan dy="1.2em" x="0">tarea (outbox). Descarta mensajes</tspan><tspan dy="1.2em" x="0">repetidos. Desplegada en 2 instancias.</tspan></text></g>
-<g transform="translate(5889,836)"><rect rx="10" ry="10" stroke-width="2" fill="#0b4884" stroke="#0b4884" width="450" height="302"></rect><rect rx="10" ry="10" stroke-width="0" fill="#438dd5" width="446" height="260" x="2" y="40"></rect><ellipse fill="#438dd5" cx="20" cy="20" rx="10" ry="10"></ellipse><ellipse fill="#438dd5" cx="50" cy="20" rx="10" ry="10"></ellipse><ellipse fill="#438dd5" cx="80" cy="20" rx="10" ry="10"></ellipse><rect rx="10" ry="10" stroke-width="0" fill="#438dd5" width="340" height="20" x="100" y="10"></rect><text font-size="30.7px" y="98" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Consola de Administración</tspan></text><text font-size="15.3px" y="136.8" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">[Container: Aplicación web (SPA)]</tspan></text><text font-size="22px" y="167.2" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Seguimiento de solicitudes, casos de</tspan><tspan dy="1.2em" x="0">revisión manual, conciliaciones y</tspan><tspan dy="1.2em" x="0">auditoría.</tspan></text></g>
-<g transform="translate(249,2398)"><rect rx="1" ry="1" stroke-width="2" fill="#438dd5" stroke="#0b4884" width="450" height="300"></rect><text font-size="30.7px" y="38.4" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Procesador RNDC</tspan></text><text font-size="15.3px" y="77.2" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">[Container: Proceso de fondo (worker)]</tspan></text><text font-size="22px" y="107.6" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Proceso de fondo. Consume tareas,</tspan><tspan dy="1.2em" x="0">tramita ante el RNDC mediante su</tspan><tspan dy="1.2em" x="0">adaptador (timeout, Circuit Breaker,</tspan><tspan dy="1.2em" x="0">reintentos, throttling), concilia</tspan><tspan dy="1.2em" x="0">resultados inciertos y notifica por</tspan><tspan dy="1.2em" x="0">WhatsApp.</tspan></text></g>
-<g transform="translate(4009,2122)"><path d="M 0,30 a 225,30 0,0,0 450 0 a 225,30 0,0,0 -450 0 l 0,240 a 225,30 0,0,0 450 0 l 0,-240" stroke-width="2" fill="#438dd5" stroke="#0b4884"></path><text font-size="30.7px" y="66.6" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Base de Datos Transaccional</tspan></text><text font-size="15.3px" y="105.4" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">[Container: Base de datos relacional (ACID)]</tspan></text><text font-size="22px" y="135.8" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Empresas, usuarios y permisos,</tspan><tspan dy="1.2em" x="0">solicitudes y estados, bitácora</tspan><tspan dy="1.2em" x="0">inmutable de estados e intentos,</tspan><tspan dy="1.2em" x="0">outbox y auditoría. Filtro obligatorio por</tspan><tspan dy="1.2em" x="0">empresa.</tspan></text></g>
-<g transform="translate(4009,1672)"><path d="M 30,0 a 30,150 0,0,1 0 300 a 30,150 0,0,1 0 -300 l 390,0 a 30,150 0,0,1 0 300 l -390,0" stroke-width="2" fill="#438dd5" stroke="#0b4884"></path><text font-size="30.7px" y="42.3" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,240,0)"><tspan dy="0">Cola Durable</tspan></text><text font-size="15.3px" y="81.1" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,240,0)"><tspan dy="0">[Container: Broker de mensajes con</tspan><tspan dy="1.2em" x="0">persistencia]</tspan></text><text font-size="22px" y="130.0" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,240,0)"><tspan dy="0">Tareas de trámite y</tspan><tspan dy="1.2em" x="0">notificación pendientes.</tspan><tspan dy="1.2em" x="0">Entrega al menos una vez y</tspan><tspan dy="1.2em" x="0">cola de mensajes fallidos</tspan><tspan dy="1.2em" x="0">(DLQ).</tspan></text></g>
-<g transform="translate(4009,1222)"><rect rx="20" ry="20" stroke-width="2" fill="#5b8cc0" stroke="#0b4884" width="450" height="300"></rect><text font-size="30.7px" y="78" font-weight="bold" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Monitor y Alertas</tspan></text><text font-size="15.3px" y="116.8" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">[Container: Plataforma de observabilidad]</tspan></text><text font-size="22px" y="147.2" text-anchor="middle" fill="#ffffff" dominant-baseline="hanging" transform="matrix(1,0,0,1,225,0)"><tspan dy="0">Métricas, logs, estado del circuito, edad</tspan><tspan dy="1.2em" x="0">de pendientes y sonda de salud del</tspan><tspan dy="1.2em" x="0">RNDC. Alerta al administrador.</tspan></text></g>
-<!-- Relaciones -->
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 674 343 L 1181.6 343" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,940.1,331)"><rect fill="#ffffff" rx="3" ry="3" x="-107.0" y="-25.6" width="206.7" height="53.5"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.3em">Envía solicitudes y</tspan><tspan dy="1.2em" x="0">consulta el estado por</tspan></text></g><g transform="matrix(1,0,0,1,940.1,370)"><rect fill="#ffffff" rx="3" ry="3" x="-62.7" y="-5.6" width="119.9" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[Chat WhatsApp]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 5245.4 2919 L 5641 1813 C 5643 1806.6 5645.6 1800.6 5649 1795 L 6027.0 1138" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,5644.0,1792.6)"><rect fill="#ffffff" rx="3" ry="3" x="-77.8" y="-37.6" width="155.5" height="67.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.8em">Revisa casos,</tspan><tspan dy="1.2em" x="0">conciliaciones y</tspan><tspan dy="1.2em" x="0">auditoría con</tspan></text></g><g transform="matrix(1,0,0,1,5644.0,1843.6)"><rect fill="#ffffff" rx="3" ry="3" x="-35.5" y="-5.6" width="65.5" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[HTTPS]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 1505.5 493 L 1879 1080 C 1882.3 1085.8 1887.3 1088.8 1894 1089 L 2129 1088.6" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,1884.5,1074.1)"><rect fill="#ffffff" rx="3" ry="3" x="-97.8" y="-37.6" width="195.4" height="77.5"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.8em">Entrega mensajes</tspan><tspan dy="1.2em" x="0">entrantes (webhook</tspan><tspan dy="1.2em" x="0">firmado) a</tspan></text></g><g transform="matrix(1,0,0,1,1884.5,1125.1)"><rect fill="#ffffff" rx="3" ry="3" x="-35.5" y="-5.6" width="65.5" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[HTTPS]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 5889 961.7 L 5654 935 C 5647.3 934.4 5640.6 934.1 5634 934 L 2834 934 C 2827.3 934.1 2820.6 935.1 2814 937 L 2579 1014.6" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,4234.0,922)"><rect fill="#ffffff" rx="3" ry="3" x="-94.4" y="-25.6" width="188.1" height="43.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.3em">Envía peticiones de</tspan><tspan dy="1.2em" x="0">administración a</tspan></text></g><g transform="matrix(1,0,0,1,4234.0,961)"><rect fill="#ffffff" rx="3" ry="3" x="-54.5" y="-5.6" width="103.7" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[JSON/HTTPS]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 2533.5 1283 L 2817 1590 C 2821.6 1595.1 2827.3 1597.8 2834 1598 L 3069 1597.3" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,2824.6,1583.8)"><rect fill="#ffffff" rx="3" ry="3" x="-100.9" y="-25.6" width="202.8" height="43.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.3em">Enruta las peticiones</tspan><tspan dy="1.2em" x="0">validadas a</tspan></text></g><g transform="matrix(1,0,0,1,2824.6,1622.8)"><rect fill="#ffffff" rx="3" ry="3" x="-54.5" y="-5.6" width="103.7" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[JSON/HTTPS]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 3441.9 1747 L 3757 2066 C 3761.6 2071 3766.9 2074.6 3773 2077 L 4004.3 2175.5" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,3761.8,2058.5)"><rect fill="#ffffff" rx="3" ry="3" x="-83.6" y="-49.6" width="166.7" height="91.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-1.4em">Guarda solicitud,</tspan><tspan dy="1.2em" x="0">estado, outbox y</tspan><tspan dy="1.2em" x="0">auditoría en una</tspan><tspan dy="1.2em" x="0">transacción en</tspan></text></g><g transform="matrix(1,0,0,1,3761.8,2121.5)"><rect fill="#ffffff" rx="3" ry="3" x="-27.5" y="-5.6" width="49.6" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[SQL]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 3519 1609.6 L 3754 1623 C 3760.6 1623.3 3766.9 1624.6 3773 1627 L 4009 1726.9" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,3763.7,1612.2)"><rect fill="#ffffff" rx="3" ry="3" x="-85.6" y="-37.6" width="169.8" height="77.5"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.8em">Publica tareas de</tspan><tspan dy="1.2em" x="0">trámite (relay del</tspan><tspan dy="1.2em" x="0">outbox) en</tspan></text></g><g transform="matrix(1,0,0,1,3763.7,1663.2)"><rect fill="#ffffff" rx="3" ry="3" x="-33.5" y="-5.6" width="61.7" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[AMQP]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 3211.8 1447 L 2829 748 C 2825.6 742 2820.6 739 2814 739 L 1894 739 C 1887.3 739 1881.3 737 1876 733 L 1589.7 493" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,2352.3,727)"><rect fill="#ffffff" rx="3" ry="3" x="-85.4" y="-37.6" width="169.4" height="67.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.8em">Responde los</tspan><tspan dy="1.2em" x="0">mensajes de la</tspan><tspan dy="1.2em" x="0">conversación con</tspan></text></g><g transform="matrix(1,0,0,1,2352.3,778)"><rect fill="#ffffff" rx="3" ry="3" x="-48.3" y="-5.6" width="91.2" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[API HTTPS]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 699 2643.3 L 935 2743 C 940.9 2745.7 947.3 2747.1 954 2747 L 3754 2747 C 3760.6 2747.1 3765.6 2744.1 3769 2738 L 4157.8 1972" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,2353.5,2735)"><rect fill="#ffffff" rx="3" ry="3" x="-94.5" y="-13.6" width="188.4" height="19.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">Consume tareas de</tspan></text></g><g transform="matrix(1,0,0,1,2353.5,2762)"><rect fill="#ffffff" rx="3" ry="3" x="-33.5" y="-5.6" width="61.7" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[AMQP]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 699 2592.5 L 934 2639 C 940.6 2640.4 947.3 2641.1 954 2641 L 3754 2641 C 3760.6 2641.1 3766.6 2639.1 3772 2635 L 4041.6 2422" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,2353.4,2629)"><rect fill="#ffffff" rx="3" ry="3" x="-105.3" y="-25.6" width="209.3" height="53.5"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.3em">Actualiza estados,</tspan><tspan dy="1.2em" x="0">intentos y bitácora en</tspan></text></g><g transform="matrix(1,0,0,1,2353.4,2668)"><rect fill="#ffffff" rx="3" ry="3" x="-27.5" y="-5.6" width="49.6" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[SQL]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 699 2548.0 L 4694 2549 C 4700.6 2548.8 4705.3 2551.8 4708 2558 L 5108.1 3469" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,2822.9,2528.1)"><rect fill="#ffffff" rx="3" ry="3" x="-109.4" y="-25.6" width="218.6" height="43.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.3em">Solicita la expedición y</tspan><tspan dy="1.2em" x="0">consulta el estado en</tspan></text></g><g transform="matrix(1,0,0,1,2822.9,2575.5)"><rect fill="#ffffff" rx="3" ry="3" x="-90.2" y="-14.0" width="175.5" height="36.4"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.3em">[Servicio web autorizado ·</tspan><tspan dy="1.2em" x="0">HTTPS]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 699 2465.5 L 935 2379 C 940.9 2376.8 944.6 2372.5 946 2366 L 1375.8 493" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,942.6,2361.6)"><rect fill="#ffffff" rx="3" ry="3" x="-96.0" y="-25.6" width="193.0" height="43.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.3em">Envía notificaciones</tspan><tspan dy="1.2em" x="0">de estado con</tspan></text></g><g transform="matrix(1,0,0,1,942.6,2400.6)"><rect fill="#ffffff" rx="3" ry="3" x="-48.3" y="-5.6" width="91.2" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[API HTTPS]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 3460.4 1447 L 3757 1180 C 3761.6 1175.6 3766.9 1174.6 3773 1177 L 4009 1276.9" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,3764.4,1176.0)"><rect fill="#ffffff" rx="3" ry="3" x="-102.5" y="-25.6" width="206.0" height="43.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.3em">Envía métricas y logs</tspan><tspan dy="1.2em" x="0">a</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 699 2425.3 L 935 2297 C 940.9 2293.5 947.3 2291.8 954 2292 L 3754 2292 C 3760.6 2291.8 3765.6 2288.8 3769 2283 L 4157.3 1522" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,2353.9,2292)"><rect fill="#ffffff" rx="3" ry="3" x="-103.1" y="-37.6" width="199.6" height="77.5"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="-0.8em">Envía métricas</tspan><tspan dy="1.2em" x="0">(circuito, pendientes)</tspan><tspan dy="1.2em" x="0">y logs a</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 4358.6 1522 L 4698 1930 C 4702 1935.1 4705 1940.8 4707 1947 L 5132.0 3469" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,4703.0,1925.6)"><rect fill="#ffffff" rx="3" ry="3" x="-93.2" y="-13.6" width="185.5" height="19.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">Sondea la salud de</tspan></text></g><g transform="matrix(1,0,0,1,4703.0,1952.6)"><rect fill="#ffffff" rx="3" ry="3" x="-35.5" y="-5.6" width="65.5" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[HTTPS]</tspan></text></g></g>
-<g><path fill="none" stroke="#5a6b7d" stroke-width="2" stroke-dasharray="8 8" d="M 4459 1247.6 L 4695 1117 C 4701 1113.8 4704.6 1115.5 4706 1122 L 5127.1 2919" marker-end="url(#flecha)"></path><g transform="matrix(1,0,0,1,4703.8,1105.1)"><rect fill="#ffffff" rx="3" ry="3" x="-74.3" y="-13.6" width="147.9" height="19.6"></rect><text font-size="20px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">Envía alertas a</tspan></text></g><g transform="matrix(1,0,0,1,4703.8,1132.1)"><rect fill="#ffffff" rx="3" ry="3" x="-76.3" y="-5.6" width="147.2" height="19.6"></rect><text font-size="14px" fill="#5a6b7d" text-anchor="middle"><tspan dy="0.3em">[Correo / mensajería]</tspan></text></g></g>
-</g></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 2.42.4 (0)
+ -->
+<!-- Title: VIVO Pages: 1 -->
+<svg width="2128pt" height="1119pt"
+ viewBox="0.00 0.00 2128.20 1119.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 1097.6)">
+<title>VIVO</title>
+<polygon fill="white" stroke="transparent" points="-21.6,21.6 -21.6,-1097.6 2106.6,-1097.6 2106.6,21.6 -21.6,21.6"/>
+<text text-anchor="middle" x="1042.5" y="-1056" font-family="DejaVu Sans" font-size="20.00">C4 · Nivel 2 · Contenedores (objetivo)</text>
+<g id="clust1" class="cluster">
+<title>cluster_vivo</title>
+<path fill="white" stroke="#6c91b6" stroke-dasharray="5,2" d="M466,-313C466,-313 1795.5,-313 1795.5,-313 1801.5,-313 1807.5,-319 1807.5,-325 1807.5,-325 1807.5,-862 1807.5,-862 1807.5,-868 1801.5,-874 1795.5,-874 1795.5,-874 466,-874 466,-874 460,-874 454,-868 454,-862 454,-862 454,-325 454,-325 454,-319 460,-313 466,-313"/>
+<text text-anchor="middle" x="1130.75" y="-854" font-family="DejaVu Sans" font-size="20.00">VIVO · Sistema de software</text>
+</g>
+<!-- vivo.gateway -->
+<g id="node1" class="node">
+<title>vivo.gateway</title>
+<path fill="#d7eafa" stroke="#28557a" stroke-width="1.3" d="M1002,-392C1002,-392 852,-392 852,-392 846,-392 840,-386 840,-380 840,-380 840,-342 840,-342 840,-336 846,-330 852,-330 852,-330 1002,-330 1002,-330 1008,-330 1014,-336 1014,-342 1014,-342 1014,-380 1014,-380 1014,-386 1008,-392 1002,-392"/>
+<text text-anchor="middle" x="927" y="-376.2" font-family="DejaVu Sans" font-size="11.00">Gateway</text>
+<text text-anchor="middle" x="927" y="-364.2" font-family="DejaVu Sans" font-size="11.00">[Gateway / proxy]</text>
+<text text-anchor="middle" x="927" y="-352.2" font-family="DejaVu Sans" font-size="11.00">Valida firma, entrada, TLS y</text>
+<text text-anchor="middle" x="927" y="-340.2" font-family="DejaVu Sans" font-size="11.00">límites.</text>
+</g>
+<!-- vivo.api -->
+<g id="node2" class="node">
+<title>vivo.api</title>
+<path fill="#d7eafa" stroke="#28557a" stroke-width="1.3" d="M1362.5,-431C1362.5,-431 1207.5,-431 1207.5,-431 1201.5,-431 1195.5,-425 1195.5,-419 1195.5,-419 1195.5,-369 1195.5,-369 1195.5,-363 1201.5,-357 1207.5,-357 1207.5,-357 1362.5,-357 1362.5,-357 1368.5,-357 1374.5,-363 1374.5,-369 1374.5,-369 1374.5,-419 1374.5,-419 1374.5,-425 1368.5,-431 1362.5,-431"/>
+<text text-anchor="middle" x="1285" y="-415.2" font-family="DejaVu Sans" font-size="11.00">API de recepción y gestión</text>
+<text text-anchor="middle" x="1285" y="-403.2" font-family="DejaVu Sans" font-size="11.00">[Aplicación web]</text>
+<text text-anchor="middle" x="1285" y="-391.2" font-family="DejaVu Sans" font-size="11.00">Monolito modular: identidad,</text>
+<text text-anchor="middle" x="1285" y="-379.2" font-family="DejaVu Sans" font-size="11.00">vinculación, solicitud,</text>
+<text text-anchor="middle" x="1285" y="-367.2" font-family="DejaVu Sans" font-size="11.00">validación y auditoría.</text>
+</g>
+<!-- vivo.gateway&#45;&gt;vivo.api -->
+<g id="edge6" class="edge">
+<title>vivo.gateway&#45;&gt;vivo.api</title>
+<path fill="none" stroke="#52677d" d="M1014.18,-368.99C1066.66,-373.85 1133.81,-380.08 1187.99,-385.1"/>
+<polygon fill="#52677d" stroke="#52677d" points="1188.01,-387.56 1195.21,-385.77 1188.47,-382.68 1188.01,-387.56"/>
+<text text-anchor="middle" x="1101.5" y="-394.8" font-family="DejaVu Sans" font-size="9.00">Enruta entrada verificada</text>
+<text text-anchor="middle" x="1101.5" y="-384.8" font-family="DejaVu Sans" font-size="9.00">[HTTPS/JSON]</text>
+</g>
+<!-- vivo.bd -->
+<g id="node5" class="node">
+<title>vivo.bd</title>
+<path fill="#d7eafa" stroke="#28557a" stroke-width="1.3" d="M1787.5,-392C1787.5,-392 1623.5,-392 1623.5,-392 1617.5,-392 1611.5,-386 1611.5,-380 1611.5,-380 1611.5,-342 1611.5,-342 1611.5,-336 1617.5,-330 1623.5,-330 1623.5,-330 1787.5,-330 1787.5,-330 1793.5,-330 1799.5,-336 1799.5,-342 1799.5,-342 1799.5,-380 1799.5,-380 1799.5,-386 1793.5,-392 1787.5,-392"/>
+<text text-anchor="middle" x="1705.5" y="-376.2" font-family="DejaVu Sans" font-size="11.00">Base de datos</text>
+<text text-anchor="middle" x="1705.5" y="-364.2" font-family="DejaVu Sans" font-size="11.00">[Relacional ACID]</text>
+<text text-anchor="middle" x="1705.5" y="-352.2" font-family="DejaVu Sans" font-size="11.00">Estados, versiones, permisos,</text>
+<text text-anchor="middle" x="1705.5" y="-340.2" font-family="DejaVu Sans" font-size="11.00">outbox, intentos y evidencias.</text>
+</g>
+<!-- vivo.api&#45;&gt;vivo.bd -->
+<g id="edge7" class="edge">
+<title>vivo.api&#45;&gt;vivo.bd</title>
+<path fill="none" stroke="#52677d" d="M1374.8,-366.79C1394.67,-360.7 1410,-356 1410,-356 1410,-356 1574,-356 1574,-356 1574,-356 1586.71,-356.49 1604.2,-357.16"/>
+<polygon fill="#52677d" stroke="#52677d" points="1604.31,-359.61 1611.4,-357.43 1604.5,-354.72 1604.31,-359.61"/>
+<text text-anchor="middle" x="1492" y="-368.8" font-family="DejaVu Sans" font-size="9.00">Persiste estado, evidencia y outbox</text>
+<text text-anchor="middle" x="1492" y="-358.8" font-family="DejaVu Sans" font-size="9.00">[SQL]</text>
+</g>
+<!-- vivo.docs -->
+<g id="node6" class="node">
+<title>vivo.docs</title>
+<path fill="#d7eafa" stroke="#28557a" stroke-width="1.3" d="M1783.5,-665C1783.5,-665 1627.5,-665 1627.5,-665 1621.5,-665 1615.5,-659 1615.5,-653 1615.5,-653 1615.5,-615 1615.5,-615 1615.5,-609 1621.5,-603 1627.5,-603 1627.5,-603 1783.5,-603 1783.5,-603 1789.5,-603 1795.5,-609 1795.5,-615 1795.5,-615 1795.5,-653 1795.5,-653 1795.5,-659 1789.5,-665 1783.5,-665"/>
+<text text-anchor="middle" x="1705.5" y="-649.2" font-family="DejaVu Sans" font-size="11.00">Almacén documental</text>
+<text text-anchor="middle" x="1705.5" y="-637.2" font-family="DejaVu Sans" font-size="11.00">[Objetos privados]</text>
+<text text-anchor="middle" x="1705.5" y="-625.2" font-family="DejaVu Sans" font-size="11.00">Archivos privados, cifrados y</text>
+<text text-anchor="middle" x="1705.5" y="-613.2" font-family="DejaVu Sans" font-size="11.00">controlados.</text>
+</g>
+<!-- vivo.api&#45;&gt;vivo.docs -->
+<g id="edge8" class="edge">
+<title>vivo.api&#45;&gt;vivo.docs</title>
+<path fill="none" stroke="#52677d" d="M1372.8,-431.1C1393.64,-440.01 1410,-447 1410,-447 1410,-447 1574,-486 1574,-486 1574,-486 1633.66,-553.66 1672.31,-597.49"/>
+<polygon fill="#52677d" stroke="#52677d" points="1670.68,-599.34 1677.14,-602.97 1674.35,-596.1 1670.68,-599.34"/>
+<text text-anchor="middle" x="1492" y="-498.8" font-family="DejaVu Sans" font-size="9.00">Consulta soportes autorizados</text>
+<text text-anchor="middle" x="1492" y="-488.8" font-family="DejaVu Sans" font-size="9.00">[API privada]</text>
+</g>
+<!-- vivo.cola -->
+<g id="node7" class="node">
+<title>vivo.cola</title>
+<path fill="#d7eafa" stroke="#28557a" stroke-width="1.3" d="M1783.5,-801C1783.5,-801 1627.5,-801 1627.5,-801 1621.5,-801 1615.5,-795 1615.5,-789 1615.5,-789 1615.5,-751 1615.5,-751 1615.5,-745 1621.5,-739 1627.5,-739 1627.5,-739 1783.5,-739 1783.5,-739 1789.5,-739 1795.5,-745 1795.5,-751 1795.5,-751 1795.5,-789 1795.5,-789 1795.5,-795 1789.5,-801 1783.5,-801"/>
+<text text-anchor="middle" x="1705.5" y="-785.2" font-family="DejaVu Sans" font-size="11.00">Cola durable</text>
+<text text-anchor="middle" x="1705.5" y="-773.2" font-family="DejaVu Sans" font-size="11.00">[Broker]</text>
+<text text-anchor="middle" x="1705.5" y="-761.2" font-family="DejaVu Sans" font-size="11.00">Trabajos persistentes y DLQ;</text>
+<text text-anchor="middle" x="1705.5" y="-749.2" font-family="DejaVu Sans" font-size="11.00">entrega al menos una vez.</text>
+</g>
+<!-- vivo.api&#45;&gt;vivo.cola -->
+<g id="edge9" class="edge">
+<title>vivo.api&#45;&gt;vivo.cola</title>
+<path fill="none" stroke="#52677d" d="M1324.89,-431.01C1361.26,-465.62 1410,-512 1410,-512 1410,-512 1574,-551 1574,-551 1574,-551 1603,-685 1603,-685 1603,-685 1634.04,-710.99 1661.79,-734.23"/>
+<polygon fill="#52677d" stroke="#52677d" points="1660.34,-736.22 1667.28,-738.83 1663.49,-732.46 1660.34,-736.22"/>
+<text text-anchor="middle" x="1492" y="-563.8" font-family="DejaVu Sans" font-size="9.00">Publica trabajos del outbox</text>
+<text text-anchor="middle" x="1492" y="-553.8" font-family="DejaVu Sans" font-size="9.00">[Mensajería]</text>
+</g>
+<!-- vivo.monitor -->
+<g id="node8" class="node">
+<title>vivo.monitor</title>
+<path fill="#d7eafa" stroke="#28557a" stroke-width="1.3" d="M1786,-494C1786,-494 1625,-494 1625,-494 1619,-494 1613,-488 1613,-482 1613,-482 1613,-444 1613,-444 1613,-438 1619,-432 1625,-432 1625,-432 1786,-432 1786,-432 1792,-432 1798,-438 1798,-444 1798,-444 1798,-482 1798,-482 1798,-488 1792,-494 1786,-494"/>
+<text text-anchor="middle" x="1705.5" y="-478.2" font-family="DejaVu Sans" font-size="11.00">Monitor y alertas</text>
+<text text-anchor="middle" x="1705.5" y="-466.2" font-family="DejaVu Sans" font-size="11.00">[Observabilidad]</text>
+<text text-anchor="middle" x="1705.5" y="-454.2" font-family="DejaVu Sans" font-size="11.00">Métricas, circuitos, trabajos y</text>
+<text text-anchor="middle" x="1705.5" y="-442.2" font-family="DejaVu Sans" font-size="11.00">alertas sin datos personales.</text>
+</g>
+<!-- vivo.api&#45;&gt;vivo.monitor -->
+<g id="edge17" class="edge">
+<title>vivo.api&#45;&gt;vivo.monitor</title>
+<path fill="none" stroke="#52677d" d="M1374.76,-402.32C1459.38,-410.25 1574,-421 1574,-421 1574,-421 1587.51,-425.35 1605.85,-431.25"/>
+<polygon fill="#52677d" stroke="#52677d" points="1605.39,-433.68 1612.8,-433.49 1606.89,-429.01 1605.39,-433.68"/>
+<text text-anchor="middle" x="1492" y="-433.8" font-family="DejaVu Sans" font-size="9.00">Envía métricas y alertas</text>
+<text text-anchor="middle" x="1492" y="-423.8" font-family="DejaVu Sans" font-size="9.00">[Telemetría]</text>
+</g>
+<!-- whatsapp -->
+<g id="node12" class="node">
+<title>whatsapp</title>
+<path fill="#edf0f2" stroke="#28557a" stroke-width="1.3" d="M1784.5,-229C1784.5,-229 1626.5,-229 1626.5,-229 1620.5,-229 1614.5,-223 1614.5,-217 1614.5,-217 1614.5,-179 1614.5,-179 1614.5,-173 1620.5,-167 1626.5,-167 1626.5,-167 1784.5,-167 1784.5,-167 1790.5,-167 1796.5,-173 1796.5,-179 1796.5,-179 1796.5,-217 1796.5,-217 1796.5,-223 1790.5,-229 1784.5,-229"/>
+<text text-anchor="middle" x="1705.5" y="-213.2" font-family="DejaVu Sans" font-size="11.00">WhatsApp Business Platform</text>
+<text text-anchor="middle" x="1705.5" y="-201.2" font-family="DejaVu Sans" font-size="11.00">[Sistema externo]</text>
+<text text-anchor="middle" x="1705.5" y="-189.2" font-family="DejaVu Sans" font-size="11.00">Canal externo de mensajes y</text>
+<text text-anchor="middle" x="1705.5" y="-177.2" font-family="DejaVu Sans" font-size="11.00">medios.</text>
+</g>
+<!-- vivo.api&#45;&gt;whatsapp -->
+<g id="edge10" class="edge">
+<title>vivo.api&#45;&gt;whatsapp</title>
+<path fill="none" stroke="#52677d" d="M1313.52,-356.72C1350.05,-307.22 1410,-226 1410,-226 1410,-226 1521.23,-215.42 1606.97,-207.27"/>
+<polygon fill="#52677d" stroke="#52677d" points="1607.4,-209.69 1614.14,-206.59 1606.94,-204.81 1607.4,-209.69"/>
+<text text-anchor="middle" x="1492" y="-238.8" font-family="DejaVu Sans" font-size="9.00">Responde estado de conversación</text>
+<text text-anchor="middle" x="1492" y="-228.8" font-family="DejaVu Sans" font-size="9.00">[HTTPS]</text>
+</g>
+<!-- vivo.consola -->
+<g id="node3" class="node">
+<title>vivo.consola</title>
+<path fill="#d7eafa" stroke="#28557a" stroke-width="1.3" d="M610,-387C610,-387 474,-387 474,-387 468,-387 462,-381 462,-375 462,-375 462,-337 462,-337 462,-331 468,-325 474,-325 474,-325 610,-325 610,-325 616,-325 622,-331 622,-337 622,-337 622,-375 622,-375 622,-381 616,-387 610,-387"/>
+<text text-anchor="middle" x="542" y="-371.2" font-family="DejaVu Sans" font-size="11.00">Consola operativa</text>
+<text text-anchor="middle" x="542" y="-359.2" font-family="DejaVu Sans" font-size="11.00">[SPA web]</text>
+<text text-anchor="middle" x="542" y="-347.2" font-family="DejaVu Sans" font-size="11.00">Revisión, seguimiento y</text>
+<text text-anchor="middle" x="542" y="-335.2" font-family="DejaVu Sans" font-size="11.00">configuración autorizada.</text>
+</g>
+<!-- vivo.consola&#45;&gt;vivo.gateway -->
+<g id="edge5" class="edge">
+<title>vivo.consola&#45;&gt;vivo.gateway</title>
+<path fill="none" stroke="#52677d" d="M622.36,-357.04C683.44,-357.83 768.01,-358.94 832.4,-359.78"/>
+<polygon fill="#52677d" stroke="#52677d" points="832.72,-362.23 839.75,-359.87 832.78,-357.33 832.72,-362.23"/>
+<text text-anchor="middle" x="731" y="-371.8" font-family="DejaVu Sans" font-size="9.00">Consulta y modifica según permiso</text>
+<text text-anchor="middle" x="731" y="-361.8" font-family="DejaVu Sans" font-size="9.00">[HTTPS/JSON]</text>
+</g>
+<!-- vivo.worker -->
+<g id="node4" class="node">
+<title>vivo.worker</title>
+<path fill="#d7eafa" stroke="#28557a" stroke-width="1.3" d="M1369,-782C1369,-782 1201,-782 1201,-782 1195,-782 1189,-776 1189,-770 1189,-770 1189,-732 1189,-732 1189,-726 1195,-720 1201,-720 1201,-720 1369,-720 1369,-720 1375,-720 1381,-726 1381,-732 1381,-732 1381,-770 1381,-770 1381,-776 1375,-782 1369,-782"/>
+<text text-anchor="middle" x="1285" y="-766.2" font-family="DejaVu Sans" font-size="11.00">Procesador de fondo</text>
+<text text-anchor="middle" x="1285" y="-754.2" font-family="DejaVu Sans" font-size="11.00">[Worker separado]</text>
+<text text-anchor="middle" x="1285" y="-742.2" font-family="DejaVu Sans" font-size="11.00">Descarga/extracción, trámites,</text>
+<text text-anchor="middle" x="1285" y="-730.2" font-family="DejaVu Sans" font-size="11.00">conciliación y notificaciones.</text>
+</g>
+<!-- vivo.worker&#45;&gt;vivo.bd -->
+<g id="edge12" class="edge">
+<title>vivo.worker&#45;&gt;vivo.bd</title>
+<path fill="none" stroke="#52677d" d="M1313.83,-719.81C1350.39,-678.82 1410,-612 1410,-612 1410,-612 1574,-577 1574,-577 1574,-577 1603,-412 1603,-412 1603,-412 1617.85,-404.54 1636.2,-395.32"/>
+<polygon fill="#52677d" stroke="#52677d" points="1637.38,-397.47 1642.53,-392.14 1635.18,-393.09 1637.38,-397.47"/>
+<text text-anchor="middle" x="1492" y="-624.8" font-family="DejaVu Sans" font-size="9.00">Reserva, revalida y actualiza estado</text>
+<text text-anchor="middle" x="1492" y="-614.8" font-family="DejaVu Sans" font-size="9.00">[SQL]</text>
+</g>
+<!-- vivo.worker&#45;&gt;vivo.docs -->
+<g id="edge13" class="edge">
+<title>vivo.worker&#45;&gt;vivo.docs</title>
+<path fill="none" stroke="#52677d" d="M1381.1,-736.47C1464.99,-723.65 1574,-707 1574,-707 1574,-707 1608.84,-687.51 1642.51,-668.68"/>
+<polygon fill="#52677d" stroke="#52677d" points="1643.86,-670.73 1648.78,-665.17 1641.47,-666.45 1643.86,-670.73"/>
+<text text-anchor="middle" x="1492" y="-743.8" font-family="DejaVu Sans" font-size="9.00">Guarda y obtiene soportes</text>
+<text text-anchor="middle" x="1492" y="-733.8" font-family="DejaVu Sans" font-size="9.00">[API privada]</text>
+</g>
+<!-- vivo.worker&#45;&gt;vivo.cola -->
+<g id="edge11" class="edge">
+<title>vivo.worker&#45;&gt;vivo.cola</title>
+<path fill="none" stroke="#52677d" d="M1381.24,-767.13C1397.89,-769.95 1410,-772 1410,-772 1410,-772 1574,-772 1574,-772 1574,-772 1588.68,-771.77 1608.2,-771.48"/>
+<polygon fill="#52677d" stroke="#52677d" points="1608.33,-773.92 1615.29,-771.37 1608.25,-769.02 1608.33,-773.92"/>
+<text text-anchor="middle" x="1492" y="-784.8" font-family="DejaVu Sans" font-size="9.00">Consume trabajos</text>
+<text text-anchor="middle" x="1492" y="-774.8" font-family="DejaVu Sans" font-size="9.00">[Mensajería]</text>
+</g>
+<!-- vivo.worker&#45;&gt;vivo.monitor -->
+<g id="edge18" class="edge">
+<title>vivo.worker&#45;&gt;vivo.monitor</title>
+<path fill="none" stroke="#52677d" d="M1338.23,-719.83C1372.12,-699.61 1410,-677 1410,-677 1410,-677 1574,-642 1574,-642 1574,-642 1603,-583 1603,-583 1603,-583 1643.57,-535.04 1673.41,-499.76"/>
+<polygon fill="#52677d" stroke="#52677d" points="1675.45,-501.14 1678.1,-494.22 1671.71,-497.98 1675.45,-501.14"/>
+<text text-anchor="middle" x="1492" y="-689.8" font-family="DejaVu Sans" font-size="9.00">Reporta errores y pendientes</text>
+<text text-anchor="middle" x="1492" y="-679.8" font-family="DejaVu Sans" font-size="9.00">[Telemetría]</text>
+</g>
+<!-- vivo.worker&#45;&gt;whatsapp -->
+<g id="edge16" class="edge">
+<title>vivo.worker&#45;&gt;whatsapp</title>
+<path fill="none" stroke="#52677d" d="M1295.9,-719.74C1320.23,-642.91 1381,-451 1381,-451 1381,-451 1410,-326 1410,-326 1410,-326 1539.12,-269.88 1626.37,-231.96"/>
+<polygon fill="#52677d" stroke="#52677d" points="1627.39,-234.19 1632.83,-229.15 1625.44,-229.69 1627.39,-234.19"/>
+<text text-anchor="middle" x="1492" y="-338.8" font-family="DejaVu Sans" font-size="9.00">Descarga medios y notifica</text>
+<text text-anchor="middle" x="1492" y="-328.8" font-family="DejaVu Sans" font-size="9.00">[HTTPS]</text>
+</g>
+<!-- rndc -->
+<g id="node13" class="node">
+<title>rndc</title>
+<path fill="#edf0f2" stroke="#28557a" stroke-width="1.3" d="M1784.5,-944C1784.5,-944 1626.5,-944 1626.5,-944 1620.5,-944 1614.5,-938 1614.5,-932 1614.5,-932 1614.5,-894 1614.5,-894 1614.5,-888 1620.5,-882 1626.5,-882 1626.5,-882 1784.5,-882 1784.5,-882 1790.5,-882 1796.5,-888 1796.5,-894 1796.5,-894 1796.5,-932 1796.5,-932 1796.5,-938 1790.5,-944 1784.5,-944"/>
+<text text-anchor="middle" x="1705.5" y="-928.2" font-family="DejaVu Sans" font-size="11.00">RNDC</text>
+<text text-anchor="middle" x="1705.5" y="-916.2" font-family="DejaVu Sans" font-size="11.00">[Sistema externo]</text>
+<text text-anchor="middle" x="1705.5" y="-904.2" font-family="DejaVu Sans" font-size="11.00">Sistema oficial de registro de</text>
+<text text-anchor="middle" x="1705.5" y="-892.2" font-family="DejaVu Sans" font-size="11.00">operaciones.</text>
+</g>
+<!-- vivo.worker&#45;&gt;rndc -->
+<g id="edge15" class="edge">
+<title>vivo.worker&#45;&gt;rndc</title>
+<path fill="none" stroke="#52677d" d="M1361.7,-782.14C1387.52,-792.75 1410,-802 1410,-802 1410,-802 1603,-878 1603,-878 1603,-878 1604.53,-878.53 1607.22,-879.46"/>
+<polygon fill="#52677d" stroke="#52677d" points="1606.83,-881.91 1614.25,-881.88 1608.43,-877.28 1606.83,-881.91"/>
+<text text-anchor="middle" x="1492" y="-877.8" font-family="DejaVu Sans" font-size="9.00">Tramita y consulta solo con permiso</text>
+<text text-anchor="middle" x="1492" y="-867.8" font-family="DejaVu Sans" font-size="9.00">[Servicio web autorizado]</text>
+</g>
+<!-- extractor -->
+<g id="node14" class="node">
+<title>extractor</title>
+<path fill="#edf0f2" stroke="#28557a" stroke-width="1.3" d="M1796,-1046C1796,-1046 1615,-1046 1615,-1046 1609,-1046 1603,-1040 1603,-1034 1603,-1034 1603,-996 1603,-996 1603,-990 1609,-984 1615,-984 1615,-984 1796,-984 1796,-984 1802,-984 1808,-990 1808,-996 1808,-996 1808,-1034 1808,-1034 1808,-1040 1802,-1046 1796,-1046"/>
+<text text-anchor="middle" x="1705.5" y="-1030.2" font-family="DejaVu Sans" font-size="11.00">Extracción documental (opcional)</text>
+<text text-anchor="middle" x="1705.5" y="-1018.2" font-family="DejaVu Sans" font-size="11.00">[Sistema externo]</text>
+<text text-anchor="middle" x="1705.5" y="-1006.2" font-family="DejaVu Sans" font-size="11.00">OCR/IA de candidatos; sin</text>
+<text text-anchor="middle" x="1705.5" y="-994.2" font-family="DejaVu Sans" font-size="11.00">autoridad ni credenciales RNDC.</text>
+</g>
+<!-- vivo.worker&#45;&gt;extractor -->
+<g id="edge14" class="edge">
+<title>vivo.worker&#45;&gt;extractor</title>
+<path fill="none" stroke="#52677d" d="M1312.91,-782.25C1349.38,-824.6 1410,-895 1410,-895 1410,-895 1534.45,-945.71 1621.55,-981.2"/>
+<polygon fill="#52677d" stroke="#52677d" points="1620.87,-983.57 1628.28,-983.94 1622.72,-979.03 1620.87,-983.57"/>
+<text text-anchor="middle" x="1492" y="-970.8" font-family="DejaVu Sans" font-size="9.00">Extrae candidatos si está autorizado</text>
+<text text-anchor="middle" x="1492" y="-960.8" font-family="DejaVu Sans" font-size="9.00">[Adaptador]</text>
+</g>
+<!-- operador -->
+<g id="node10" class="node">
+<title>operador</title>
+<path fill="#e6edf5" stroke="#28557a" stroke-width="1.3" d="M2073,-64C2073,-64 1958,-64 1958,-64 1952,-64 1946,-58 1946,-52 1946,-52 1946,-14 1946,-14 1946,-8 1952,-2 1958,-2 1958,-2 2073,-2 2073,-2 2079,-2 2085,-8 2085,-14 2085,-14 2085,-52 2085,-52 2085,-58 2079,-64 2073,-64"/>
+<text text-anchor="middle" x="2015.5" y="-48.2" font-family="DejaVu Sans" font-size="11.00">Operador VIVO</text>
+<text text-anchor="middle" x="2015.5" y="-36.2" font-family="DejaVu Sans" font-size="11.00">[Persona]</text>
+<text text-anchor="middle" x="2015.5" y="-24.2" font-family="DejaVu Sans" font-size="11.00">Revisa excepciones y</text>
+<text text-anchor="middle" x="2015.5" y="-12.2" font-family="DejaVu Sans" font-size="11.00">seguimiento.</text>
+</g>
+<!-- vivo.monitor&#45;&gt;operador -->
+<g id="edge19" class="edge">
+<title>vivo.monitor&#45;&gt;operador</title>
+<path fill="none" stroke="#52677d" d="M1768.47,-431.86C1789.6,-421.25 1808,-412 1808,-412 1808,-412 1942.05,-165.97 1994.14,-70.36"/>
+<polygon fill="#52677d" stroke="#52677d" points="1996.4,-71.33 1997.6,-64.02 1992.1,-68.99 1996.4,-71.33"/>
+<text text-anchor="middle" x="1877" y="-368.8" font-family="DejaVu Sans" font-size="9.00">Alerta incidencias</text>
+<text text-anchor="middle" x="1877" y="-358.8" font-family="DejaVu Sans" font-size="9.00">[Canal operativo]</text>
+</g>
+<!-- conductor -->
+<g id="node9" class="node">
+<title>conductor</title>
+<path fill="#e6edf5" stroke="#28557a" stroke-width="1.3" d="M1361.5,-222C1361.5,-222 1208.5,-222 1208.5,-222 1202.5,-222 1196.5,-216 1196.5,-210 1196.5,-210 1196.5,-172 1196.5,-172 1196.5,-166 1202.5,-160 1208.5,-160 1208.5,-160 1361.5,-160 1361.5,-160 1367.5,-160 1373.5,-166 1373.5,-172 1373.5,-172 1373.5,-210 1373.5,-210 1373.5,-216 1367.5,-222 1361.5,-222"/>
+<text text-anchor="middle" x="1285" y="-206.2" font-family="DejaVu Sans" font-size="11.00">Conductor / propietario</text>
+<text text-anchor="middle" x="1285" y="-194.2" font-family="DejaVu Sans" font-size="11.00">[Persona]</text>
+<text text-anchor="middle" x="1285" y="-182.2" font-family="DejaVu Sans" font-size="11.00">Solicita, confirma y consulta</text>
+<text text-anchor="middle" x="1285" y="-170.2" font-family="DejaVu Sans" font-size="11.00">operaciones autorizadas.</text>
+</g>
+<!-- conductor&#45;&gt;whatsapp -->
+<g id="edge1" class="edge">
+<title>conductor&#45;&gt;whatsapp</title>
+<path fill="none" stroke="#52677d" d="M1373.8,-169.76C1394.16,-164.83 1410,-161 1410,-161 1410,-161 1574,-161 1574,-161 1574,-161 1588.11,-165 1607.04,-170.37"/>
+<polygon fill="#52677d" stroke="#52677d" points="1606.82,-172.85 1614.22,-172.4 1608.15,-168.14 1606.82,-172.85"/>
+<text text-anchor="middle" x="1492" y="-173.8" font-family="DejaVu Sans" font-size="9.00">Solicita y confirma</text>
+<text text-anchor="middle" x="1492" y="-163.8" font-family="DejaVu Sans" font-size="9.00">[Chat]</text>
+</g>
+<!-- operador&#45;&gt;vivo.consola -->
+<g id="edge2" class="edge">
+<title>operador&#45;&gt;vivo.consola</title>
+<path fill="none" stroke="#52677d" d="M1945.76,-25.64C1854.99,-15.91 1706.5,0 1706.5,0 926,0 926,0 926,0 926,0 679.52,-229.1 582.02,-319.73"/>
+<polygon fill="#52677d" stroke="#52677d" points="580.11,-318.16 576.65,-324.72 583.45,-321.75 580.11,-318.16"/>
+<text text-anchor="middle" x="1285" y="-12.8" font-family="DejaVu Sans" font-size="9.00">Revisa excepciones</text>
+<text text-anchor="middle" x="1285" y="-2.8" font-family="DejaVu Sans" font-size="9.00">[HTTPS]</text>
+</g>
+<!-- cumplimiento -->
+<g id="node11" class="node">
+<title>cumplimiento</title>
+<path fill="#e6edf5" stroke="#28557a" stroke-width="1.3" d="M261,-387C261,-387 12,-387 12,-387 6,-387 0,-381 0,-375 0,-375 0,-337 0,-337 0,-331 6,-325 12,-325 12,-325 261,-325 261,-325 267,-325 273,-331 273,-337 273,-337 273,-375 273,-375 273,-381 267,-387 261,-387"/>
+<text text-anchor="middle" x="136.5" y="-371.2" font-family="DejaVu Sans" font-size="11.00">Responsable de cumplimiento / administrador</text>
+<text text-anchor="middle" x="136.5" y="-359.2" font-family="DejaVu Sans" font-size="11.00">[Persona]</text>
+<text text-anchor="middle" x="136.5" y="-347.2" font-family="DejaVu Sans" font-size="11.00">Configura reglas y permisos;</text>
+<text text-anchor="middle" x="136.5" y="-335.2" font-family="DejaVu Sans" font-size="11.00">controla habilitación.</text>
+</g>
+<!-- cumplimiento&#45;&gt;vivo.consola -->
+<g id="edge3" class="edge">
+<title>cumplimiento&#45;&gt;vivo.consola</title>
+<path fill="none" stroke="#52677d" d="M273.26,-356C333.28,-356 402.05,-356 454.86,-356"/>
+<polygon fill="#52677d" stroke="#52677d" points="454.88,-358.45 461.88,-356 454.88,-353.55 454.88,-358.45"/>
+<text text-anchor="middle" x="367.5" y="-368.8" font-family="DejaVu Sans" font-size="9.00">Administra reglas y permisos</text>
+<text text-anchor="middle" x="367.5" y="-358.8" font-family="DejaVu Sans" font-size="9.00">[HTTPS]</text>
+</g>
+<!-- whatsapp&#45;&gt;vivo.gateway -->
+<g id="edge4" class="edge">
+<title>whatsapp&#45;&gt;vivo.gateway</title>
+<path fill="none" stroke="#52677d" d="M1618.18,-166.91C1593.91,-158.17 1574,-151 1574,-151 1574,-151 1381,-120 1381,-120 1381,-120 1189,-120 1189,-120 1189,-120 1039.95,-257.63 967.12,-324.88"/>
+<polygon fill="#52677d" stroke="#52677d" points="965.07,-323.44 961.59,-329.99 968.39,-327.04 965.07,-323.44"/>
+<text text-anchor="middle" x="1285" y="-132.8" font-family="DejaVu Sans" font-size="9.00">Envía eventos firmados</text>
+<text text-anchor="middle" x="1285" y="-122.8" font-family="DejaVu Sans" font-size="9.00">[HTTPS]</text>
+</g>
+</g>
+</svg>

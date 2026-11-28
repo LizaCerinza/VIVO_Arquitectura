@@ -1,5 +1,107 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='724' viewBox='0 0 1600 724'><rect width='100%' height='100%' fill='#FFFFFF'/><rect x='0' y='0' width='1600' height='96' fill='#0F2A44'/><rect x='0' y='96' width='1600' height='5' fill='#E0A526'/><rect x='30' y='26' width='96' height='44' rx='22' fill='#E0A526'/><text x='78' y='56' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='20' font-weight='700' fill='#FFFFFF'>EC-01</text><text x='146' y='50' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='25' font-weight='700' fill='#FFFFFF'>Disponibilidad ante falla del RNDC</text><text x='146' y='79' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='15.5' fill='#B9C7D6'>Driver 1 · MN-01 (recepción 24/7), RF-07 · Intermitencias del RNDC en 2026 [F3, F4]</text><circle cx='125' cy='220' r='62' fill='#EEF2F6' stroke='#4A5D73' stroke-width='2.5'/>
-  <g transform='translate(121,226)' stroke='#1E2A36' stroke-width='3.5' stroke-linejoin='round' stroke-linecap='round'>
-  <circle cx='22' cy='-30' r='22' fill='#FFFFFF' stroke='#4A5D73'/><circle cx='22' cy='-30' r='12' fill='#4A5D73' stroke='none'/>
-  <path d='M14,-22 L-22,14 M-22,14 C-40,-2 -58,8 -44,24 L-28,40 C-20,52 -6,60 8,54 L30,32 C38,24 34,14 26,14 C30,6 24,-2 16,0 C18,-8 10,-14 2,-10 L22,-30' fill='#FFFFFF'/>
-  </g><circle cx='60' cy='148' r='15' fill='#4A5D73'/><text x='60' y='154' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>1</text><text x='125' y='312' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#4A5D73'>Fuente</text><circle cx='330' cy='186' r='15' fill='#D9731A'/><text x='330' y='192' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>2</text><text x='408' y='192' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#D9731A'>Estímulo</text><rect x='604' y='108' width='416' height='236' rx='18' fill='#F3F5F7' stroke='#6B7B8C' stroke-width='2' stroke-dasharray='9 6'/><rect x='630' y='132' width='364' height='160' rx='14' fill='#FFFFFF' stroke='#1F6FB8' stroke-width='3.5'/><rect x='630' y='132' width='364' height='40' rx='14' fill='#1F6FB8'/><rect x='630' y='158' width='364' height='14' fill='#1F6FB8'/><circle cx='658' cy='152' r='15' fill='#0F4A80'/><text x='658' y='158' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>3</text><text x='812' y='159' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#FFFFFF'>Artefacto</text><text x='812' text-anchor='middle' y='202' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Procesamiento de trámites: proceso</text><text x='812' text-anchor='middle' y='224' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>que envía las solicitudes al RNDC y</text><text x='812' text-anchor='middle' y='246' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>su conexión</text><circle cx='742' cy='320' r='15' fill='#6B7B8C'/><text x='742' y='326' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>4</text><text x='812' y='326' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#6B7B8C'>Ambiente</text><line x1='195' y1='220' x2='614' y2='220' stroke='#D9731A' stroke-width='4' stroke-linecap='round'/><path d='M610,209 L630,220 L610,231 z' fill='#D9731A'/><line x1='994' y1='220' x2='1334' y2='220' stroke='#2E8B57' stroke-width='4' stroke-linecap='round'/><path d='M1330,209 L1350,220 L1330,231 z' fill='#2E8B57'/><circle cx='1110' cy='186' r='15' fill='#2E8B57'/><text x='1110' y='192' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>5</text><text x='1190' y='192' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#2E8B57'>Respuesta</text><circle cx='1440' cy='220' r='62' fill='#F2ECF9' stroke='#7A4FB0' stroke-width='3'/><g fill='none' stroke='#7A4FB0' stroke-width='3'><path d='M1432,159 Q1408,220 1432,281'/><line x1='1436' y1='200' x2='1496' y2='200' stroke-width='1.8'/><polyline points='1440,188 1449,176 1456,192 1465,174 1474,191 1483,178 1492,189' stroke-width='2.4'/><line x1='1452' y1='214' x2='1484' y2='214' stroke-width='2.4'/><path d='M1476,209 L1486,214 L1476,219' stroke-width='2.4'/><line x1='1452' y1='227' x2='1484' y2='227' stroke-width='2.4'/><path d='M1460,222 L1450,227 L1460,232' stroke-width='2.4'/><line x1='1436' y1='240' x2='1496' y2='240' stroke-width='1.8'/><line x1='1446' y1='246' x2='1446' y2='262' stroke-width='3'/><line x1='1452' y1='246' x2='1452' y2='255' stroke-width='3'/><line x1='1458' y1='246' x2='1458' y2='266' stroke-width='3'/><line x1='1464' y1='246' x2='1464' y2='258' stroke-width='3'/><line x1='1470' y1='246' x2='1470' y2='268' stroke-width='3'/><line x1='1476' y1='246' x2='1476' y2='256' stroke-width='3'/><line x1='1482' y1='246' x2='1482' y2='264' stroke-width='3'/><line x1='1488' y1='246' x2='1488' y2='260' stroke-width='3'/></g><text x='1398' y='198' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' font-weight='700' fill='#7A4FB0'>1</text><text x='1394' y='217' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' font-weight='700' fill='#7A4FB0'>2</text><text x='1394' y='236' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' font-weight='700' fill='#7A4FB0'>3</text><text x='1398' y='255' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' font-weight='700' fill='#7A4FB0'>4</text><circle cx='1520' cy='160' r='15' fill='#7A4FB0'/><text x='1520' y='166' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>6</text><text x='1440' y='312' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='19' font-weight='700' fill='#7A4FB0'>Medida de la respuesta</text><rect x='30' y='356' width='220' height='320' rx='12' fill='#EEF2F6' stroke='#4A5D73' stroke-opacity='0.35' stroke-width='1.5'/><rect x='30' y='356' width='220' height='6' rx='3' fill='#4A5D73'/><circle cx='58' cy='390' r='15' fill='#4A5D73'/><text x='58' y='396' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>1</text><text x='82' y='396' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#4A5D73'>Fuente</text><text x='46' y='422' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Externa: RNDC,</text><text x='46' y='444' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>servicio web oficial</text><text x='46' y='466' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>del Ministerio de</text><text x='46' y='488' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Transporte</text><rect x='266' y='356' width='300' height='320' rx='12' fill='#FDF1E5' stroke='#D9731A' stroke-opacity='0.35' stroke-width='1.5'/><rect x='266' y='356' width='300' height='6' rx='3' fill='#D9731A'/><circle cx='294' cy='390' r='15' fill='#D9731A'/><text x='294' y='396' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>2</text><text x='318' y='396' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#D9731A'>Estímulo</text><text x='282' y='422' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Falla por omisión: el RNDC no</text><text x='282' y='444' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>responde (tiempo límite</text><text x='282' y='466' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>agotado o errores</text><text x='282' y='488' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>consecutivos) durante 30</text><text x='282' y='510' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>minutos</text><rect x='582' y='356' width='300' height='320' rx='12' fill='#F3F5F7' stroke='#6B7B8C' stroke-opacity='0.35' stroke-width='1.5'/><rect x='582' y='356' width='300' height='6' rx='3' fill='#6B7B8C'/><circle cx='610' cy='390' r='15' fill='#6B7B8C'/><text x='610' y='396' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>4</text><text x='634' y='396' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#6B7B8C'>Ambiente</text><text x='598' y='422' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Operación normal en hora pico</text><text x='598' y='444' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>(5:00–9:00 a. m.), con</text><text x='598' y='466' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>operadores enviando</text><text x='598' y='488' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>solicitudes por WhatsApp</text><rect x='898' y='356' width='380' height='320' rx='12' fill='#E9F6EE' stroke='#2E8B57' stroke-opacity='0.35' stroke-width='1.5'/><rect x='898' y='356' width='380' height='6' rx='3' fill='#2E8B57'/><circle cx='926' cy='390' r='15' fill='#2E8B57'/><text x='926' y='396' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>5</text><text x='950' y='396' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#2E8B57'>Respuesta</text><circle cx='919' cy='417' r='4' fill='#2E8B57'/><text x='930' y='422' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Seguir recibiendo y guardando</text><text x='930' y='444' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>solicitudes sin esperar al RNDC</text><circle cx='919' cy='469' r='4' fill='#2E8B57'/><text x='930' y='474' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Dejarlas «Pendiente de envío» y</text><text x='930' y='496' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>avisar al operador</text><circle cx='919' cy='521' r='4' fill='#2E8B57'/><text x='930' y='526' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Dejar de llamar temporalmente al</text><text x='930' y='548' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>RNDC y alertar al administrador</text><circle cx='919' cy='573' r='4' fill='#2E8B57'/><text x='930' y='578' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Reanudar solo cuando el RNDC vuelve,</text><text x='930' y='600' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>sin repetir lo ya procesado</text><rect x='1294' y='356' width='276' height='320' rx='12' fill='#F2ECF9' stroke='#7A4FB0' stroke-opacity='0.35' stroke-width='1.5'/><rect x='1294' y='356' width='276' height='6' rx='3' fill='#7A4FB0'/><circle cx='1322' cy='390' r='15' fill='#7A4FB0'/><text x='1322' y='396' text-anchor='middle' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#FFFFFF'>6</text><text x='1346' y='396' text-anchor='start' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='17' font-weight='700' fill='#7A4FB0'>Medida de la respuesta</text><circle cx='1315' cy='417' r='4' fill='#7A4FB0'/><text x='1326' y='422' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>0 solicitudes perdidas</text><circle cx='1315' cy='447' r='4' fill='#7A4FB0'/><text x='1326' y='452' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Recepción ≤ 3 s (p95)</text><text x='1326' y='474' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>durante la falla</text><circle cx='1315' cy='499' r='4' fill='#7A4FB0'/><text x='1326' y='504' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Recepción disponible ≥</text><text x='1326' y='526' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>99,5 % mensual</text><circle cx='1315' cy='551' r='4' fill='#7A4FB0'/><text x='1326' y='556' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Pendientes reanudados ≤</text><text x='1326' y='578' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>15 min tras la</text><text x='1326' y='600' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>recuperación</text><circle cx='1315' cy='625' r='4' fill='#7A4FB0'/><text x='1326' y='630' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='16' fill='#1E2A36'>Alerta ≤ 5 min</text><text x='30' y='706' font-family='Segoe UI, Arial, Helvetica, sans-serif' font-size='13.5' fill='#7A8794'>VIVO · Punto 3 · Estructura de escenario de atributo de calidad (Bass, Clements &amp; Kazman)</text></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+ "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generated by graphviz version 2.42.4 (0)
+ -->
+<!-- Title: VIVO Pages: 1 -->
+<svg width="489pt" height="843pt"
+ viewBox="0.00 0.00 489.20 843.20" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 821.6)">
+<title>VIVO</title>
+<polygon fill="white" stroke="transparent" points="-21.6,21.6 -21.6,-821.6 467.6,-821.6 467.6,21.6 -21.6,21.6"/>
+<text text-anchor="middle" x="223" y="-780" font-family="DejaVu Sans" font-size="20.00">EC&#45;01 · Disponibilidad ante caída del RNDC</text>
+<!-- 0 -->
+<g id="node1" class="node">
+<title>0</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M240,-770C240,-770 206,-770 206,-770 200,-770 194,-764 194,-758 194,-758 194,-744 194,-744 194,-738 200,-732 206,-732 206,-732 240,-732 240,-732 246,-732 252,-738 252,-744 252,-744 252,-758 252,-758 252,-764 246,-770 240,-770"/>
+<text text-anchor="middle" x="223" y="-754.2" font-family="DejaVu Sans" font-size="11.00">Fuente</text>
+<text text-anchor="middle" x="223" y="-742.2" font-family="DejaVu Sans" font-size="11.00">RNDC</text>
+</g>
+<!-- 1 -->
+<g id="node2" class="node">
+<title>1</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M308.5,-674C308.5,-674 137.5,-674 137.5,-674 131.5,-674 125.5,-668 125.5,-662 125.5,-662 125.5,-636 125.5,-636 125.5,-630 131.5,-624 137.5,-624 137.5,-624 308.5,-624 308.5,-624 314.5,-624 320.5,-630 320.5,-636 320.5,-636 320.5,-662 320.5,-662 320.5,-668 314.5,-674 308.5,-674"/>
+<text text-anchor="middle" x="223" y="-658.2" font-family="DejaVu Sans" font-size="11.00">Estímulo</text>
+<text text-anchor="middle" x="223" y="-646.2" font-family="DejaVu Sans" font-size="11.00">El servicio no responde durante</text>
+<text text-anchor="middle" x="223" y="-634.2" font-family="DejaVu Sans" font-size="11.00">30 minutos.</text>
+</g>
+<!-- 0&#45;&gt;1 -->
+<g id="edge1" class="edge">
+<title>0&#45;&gt;1</title>
+<path fill="none" stroke="#52677d" d="M223,-731.66C223,-717.67 223,-698.08 223,-681.59"/>
+<polygon fill="#52677d" stroke="#52677d" points="225.45,-681.26 223,-674.26 220.55,-681.26 225.45,-681.26"/>
+</g>
+<!-- 2 -->
+<g id="node3" class="node">
+<title>2</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M292,-566C292,-566 154,-566 154,-566 148,-566 142,-560 142,-554 142,-554 142,-528 142,-528 142,-522 148,-516 154,-516 154,-516 292,-516 292,-516 298,-516 304,-522 304,-528 304,-528 304,-554 304,-554 304,-560 298,-566 292,-566"/>
+<text text-anchor="middle" x="223" y="-550.2" font-family="DejaVu Sans" font-size="11.00">Artefacto</text>
+<text text-anchor="middle" x="223" y="-538.2" font-family="DejaVu Sans" font-size="11.00">Recepción, persistencia y</text>
+<text text-anchor="middle" x="223" y="-526.2" font-family="DejaVu Sans" font-size="11.00">procesador de trámites.</text>
+</g>
+<!-- 1&#45;&gt;2 -->
+<g id="edge2" class="edge">
+<title>1&#45;&gt;2</title>
+<path fill="none" stroke="#52677d" d="M223,-623.95C223,-609.01 223,-589.65 223,-573.49"/>
+<polygon fill="#52677d" stroke="#52677d" points="225.45,-573.32 223,-566.32 220.55,-573.32 225.45,-573.32"/>
+</g>
+<!-- 3 -->
+<g id="node4" class="node">
+<title>3</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M298,-458C298,-458 148,-458 148,-458 142,-458 136,-452 136,-446 136,-446 136,-408 136,-408 136,-402 142,-396 148,-396 148,-396 298,-396 298,-396 304,-396 310,-402 310,-408 310,-408 310,-446 310,-446 310,-452 304,-458 298,-458"/>
+<text text-anchor="middle" x="223" y="-442.2" font-family="DejaVu Sans" font-size="11.00">Ambiente</text>
+<text text-anchor="middle" x="223" y="-430.2" font-family="DejaVu Sans" font-size="11.00">Pico de diseño; WhatsApp y</text>
+<text text-anchor="middle" x="223" y="-418.2" font-family="DejaVu Sans" font-size="11.00">almacenamiento interno</text>
+<text text-anchor="middle" x="223" y="-406.2" font-family="DejaVu Sans" font-size="11.00">disponibles.</text>
+</g>
+<!-- 2&#45;&gt;3 -->
+<g id="edge3" class="edge">
+<title>2&#45;&gt;3</title>
+<path fill="none" stroke="#52677d" d="M223,-515.97C223,-501.37 223,-482.4 223,-465.82"/>
+<polygon fill="#52677d" stroke="#52677d" points="225.45,-465.4 223,-458.4 220.55,-465.4 225.45,-465.4"/>
+</g>
+<!-- 4 -->
+<g id="node5" class="node">
+<title>4</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M308.5,-338C308.5,-338 137.5,-338 137.5,-338 131.5,-338 125.5,-332 125.5,-326 125.5,-326 125.5,-204 125.5,-204 125.5,-198 131.5,-192 137.5,-192 137.5,-192 308.5,-192 308.5,-192 314.5,-192 320.5,-198 320.5,-204 320.5,-204 320.5,-326 320.5,-326 320.5,-332 314.5,-338 308.5,-338"/>
+<text text-anchor="middle" x="223" y="-322.2" font-family="DejaVu Sans" font-size="11.00">Respuesta</text>
+<text text-anchor="middle" x="223" y="-310.2" font-family="DejaVu Sans" font-size="11.00">Persistir eventos aceptados,</text>
+<text text-anchor="middle" x="223" y="-298.2" font-family="DejaVu Sans" font-size="11.00">descargar soportes de forma</text>
+<text text-anchor="middle" x="223" y="-286.2" font-family="DejaVu Sans" font-size="11.00">diferida y no confirmar</text>
+<text text-anchor="middle" x="223" y="-274.2" font-family="DejaVu Sans" font-size="11.00">documento recibido hasta</text>
+<text text-anchor="middle" x="223" y="-262.2" font-family="DejaVu Sans" font-size="11.00">guardarlo. Mantener solicitudes</text>
+<text text-anchor="middle" x="223" y="-250.2" font-family="DejaVu Sans" font-size="11.00">pendientes, abrir circuito y</text>
+<text text-anchor="middle" x="223" y="-238.2" font-family="DejaVu Sans" font-size="11.00">alertar. Al recuperarse,</text>
+<text text-anchor="middle" x="223" y="-226.2" font-family="DejaVu Sans" font-size="11.00">reanudar solo trabajos</text>
+<text text-anchor="middle" x="223" y="-214.2" font-family="DejaVu Sans" font-size="11.00">elegibles; no repetir creaciones</text>
+<text text-anchor="middle" x="223" y="-202.2" font-family="DejaVu Sans" font-size="11.00">inciertas.</text>
+</g>
+<!-- 3&#45;&gt;4 -->
+<g id="edge4" class="edge">
+<title>3&#45;&gt;4</title>
+<path fill="none" stroke="#52677d" d="M223,-395.91C223,-381.44 223,-363.35 223,-345.31"/>
+<polygon fill="#52677d" stroke="#52677d" points="225.45,-345.14 223,-338.14 220.55,-345.14 225.45,-345.14"/>
+</g>
+<!-- 5 -->
+<g id="node6" class="node">
+<title>5</title>
+<path fill="#e8f0fa" stroke="#28557a" stroke-width="1.3" d="M314.5,-134C314.5,-134 131.5,-134 131.5,-134 125.5,-134 119.5,-128 119.5,-122 119.5,-122 119.5,-12 119.5,-12 119.5,-6 125.5,0 131.5,0 131.5,0 314.5,0 314.5,0 320.5,0 326.5,-6 326.5,-12 326.5,-12 326.5,-122 326.5,-122 326.5,-128 320.5,-134 314.5,-134"/>
+<text text-anchor="middle" x="223" y="-118.2" font-family="DejaVu Sans" font-size="11.00">Medida</text>
+<text text-anchor="middle" x="223" y="-106.2" font-family="DejaVu Sans" font-size="11.00">0 eventos aceptados perdidos en</text>
+<text text-anchor="middle" x="223" y="-94.2" font-family="DejaVu Sans" font-size="11.00">la prueba; p95 de recepción</text>
+<text text-anchor="middle" x="223" y="-82.2" font-family="DejaVu Sans" font-size="11.00">interna ≤ 3 s; alerta ≤ 5 min;</text>
+<text text-anchor="middle" x="223" y="-70.2" font-family="DejaVu Sans" font-size="11.00">iniciar reanudación de trabajos</text>
+<text text-anchor="middle" x="223" y="-58.2" font-family="DejaVu Sans" font-size="11.00">elegibles ≤ 15 min desde</text>
+<text text-anchor="middle" x="223" y="-46.2" font-family="DejaVu Sans" font-size="11.00">recuperación confirmada;</text>
+<text text-anchor="middle" x="223" y="-34.2" font-family="DejaVu Sans" font-size="11.00">objetivo mensual interno ≥</text>
+<text text-anchor="middle" x="223" y="-22.2" font-family="DejaVu Sans" font-size="11.00">99,5%, no medible en una prueba</text>
+<text text-anchor="middle" x="223" y="-10.2" font-family="DejaVu Sans" font-size="11.00">de 30 min.</text>
+</g>
+<!-- 4&#45;&gt;5 -->
+<g id="edge5" class="edge">
+<title>4&#45;&gt;5</title>
+<path fill="none" stroke="#52677d" d="M223,-191.85C223,-175.33 223,-157.75 223,-141.18"/>
+<polygon fill="#52677d" stroke="#52677d" points="225.45,-141.15 223,-134.15 220.55,-141.15 225.45,-141.15"/>
+</g>
+</g>
+</svg>

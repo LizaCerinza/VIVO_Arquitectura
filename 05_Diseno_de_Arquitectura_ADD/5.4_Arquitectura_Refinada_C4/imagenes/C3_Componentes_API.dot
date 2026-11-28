@@ -1,0 +1,33 @@
+digraph VIVO {
+graph [rankdir=LR, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="C4 · Nivel 3 · API de recepción y gestión (objetivo)", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
+edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
+subgraph cluster_vivo { label="API de recepción y gestión"; color="#6c91b6"; style="rounded,dashed";
+"vivo.api.webhook" [label="Recepción y conversación\n[Componente]\nVerifica eventos únicos;\nconserva progreso.", fillcolor="#e2f1fa"];
+"vivo.api.identidad" [label="Identidad y vinculación\n[Componente]\nPersonas, vehículos, relaciones\ny vigencia.", fillcolor="#e2f1fa"];
+"vivo.api.documental" [label="Gestión documental\n[Componente]\nMetadatos, solicitudes de\ndescarga y candidatos.", fillcolor="#e2f1fa"];
+"vivo.api.validacion" [label="Validación y autorización\n[Componente]\nReglas versionadas, permiso por\noperación y confirmación.", fillcolor="#e2f1fa"];
+"vivo.api.solicitudes" [label="Gestión de solicitudes\n[Componente]\nMáquina de estados y\nseguimiento.", fillcolor="#e2f1fa"];
+"vivo.api.auditoria" [label="Auditoría\n[Componente]\nRegistra decisiones y cambios\nprotegidos.", fillcolor="#e2f1fa"];
+"vivo.api.relay" [label="Relay de outbox\n[Componente]\nPublica trabajo confirmado y\ntolera duplicados.", fillcolor="#e2f1fa"];
+}
+"vivo.gateway" [label="Gateway\n[Gateway / proxy]\nValida firma, entrada, TLS y\nlímites.", fillcolor="#d7eafa"];
+"vivo.bd" [label="Base de datos\n[Relacional ACID]\nEstados, versiones, permisos,\noutbox, intentos y evidencias.", fillcolor="#d7eafa"];
+"vivo.docs" [label="Almacén documental\n[Objetos privados]\nArchivos privados, cifrados y\ncontrolados.", fillcolor="#d7eafa"];
+"vivo.cola" [label="Cola durable\n[Broker]\nTrabajos persistentes y DLQ;\nentrega al menos una vez.", fillcolor="#d7eafa"];
+"vivo.gateway" -> "vivo.api.webhook" [label="Enruta eventos y solicitudes\n[HTTPS]"];
+"vivo.api.webhook" -> "vivo.api.identidad" [label="Identifica solicitante\n[Llamada interna]"];
+"vivo.api.webhook" -> "vivo.api.solicitudes" [label="Registra evento y captura\n[Llamada interna]"];
+"vivo.api.solicitudes" -> "vivo.api.documental" [label="Gestiona soportes\n[Llamada interna]"];
+"vivo.api.solicitudes" -> "vivo.api.validacion" [label="Evalúa versión y reglas\n[Llamada interna]"];
+"vivo.api.validacion" -> "vivo.api.identidad" [label="Comprueba vigencia y permiso\n[Llamada interna]"];
+"vivo.api.solicitudes" -> "vivo.api.auditoria" [label="Registra cambios\n[Llamada interna]"];
+"vivo.api.solicitudes" -> "vivo.bd" [label="Persiste estado y outbox\n[SQL]"];
+"vivo.api.identidad" -> "vivo.bd" [label="Consulta identidades y vínculos\n[SQL]"];
+"vivo.api.documental" -> "vivo.bd" [label="Registra metadatos\n[SQL]"];
+"vivo.api.documental" -> "vivo.docs" [label="Consulta archivos autorizados\n[API privada]"];
+"vivo.api.validacion" -> "vivo.bd" [label="Consulta reglas y guarda decisión\n[SQL]"];
+"vivo.api.auditoria" -> "vivo.bd" [label="Agrega evidencia\n[SQL]"];
+"vivo.api.relay" -> "vivo.bd" [label="Lee pendientes y marca confirmación\n[SQL]"];
+"vivo.api.relay" -> "vivo.cola" [label="Publica trabajo\n[Mensajería]"];
+}

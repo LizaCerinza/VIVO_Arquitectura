@@ -1,0 +1,16 @@
+digraph VIVO {
+graph [rankdir=TB, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="EC-01 · Disponibilidad ante caída del RNDC", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
+edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
+"0" [label="Fuente\nRNDC", fillcolor="#e8f0fa"];
+"1" [label="Estímulo\nEl servicio no responde durante\n30 minutos.", fillcolor="#e8f0fa"];
+"2" [label="Artefacto\nRecepción, persistencia y\nprocesador de trámites.", fillcolor="#e8f0fa"];
+"3" [label="Ambiente\nPico de diseño; WhatsApp y\nalmacenamiento interno\ndisponibles.", fillcolor="#e8f0fa"];
+"4" [label="Respuesta\nPersistir eventos aceptados,\ndescargar soportes de forma\ndiferida y no confirmar\ndocumento recibido hasta\nguardarlo. Mantener solicitudes\npendientes, abrir circuito y\nalertar. Al recuperarse,\nreanudar solo trabajos\nelegibles; no repetir creaciones\ninciertas.", fillcolor="#e8f0fa"];
+"5" [label="Medida\n0 eventos aceptados perdidos en\nla prueba; p95 de recepción\ninterna ≤ 3 s; alerta ≤ 5 min;\niniciar reanudación de trabajos\nelegibles ≤ 15 min desde\nrecuperación confirmada;\nobjetivo mensual interno ≥\n99,5%, no medible en una prueba\nde 30 min.", fillcolor="#e8f0fa"];
+"0" -> "1" [label=""];
+"1" -> "2" [label=""];
+"2" -> "3" [label=""];
+"3" -> "4" [label=""];
+"4" -> "5" [label=""];
+}

@@ -1,0 +1,22 @@
+digraph VIVO {
+graph [rankdir=LR, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="EC-01 · Disponibilidad · Mecanismos de diseño", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
+edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
+"T1" [label="T1 · Detección de excepciones y tiempo límite\n[Detectar]\nAdaptadores — Clasifica falla y\nresultado incierto; no confunde\ntimeout con no ejecución.", fillcolor="#e8f0fa"];
+"T2" [label="T2 · Monitoreo y ping/eco\n[Detectar]\nMonitor y adaptador — Mide\nerrores, latencia y antigüedad;\nprueba de salud solo si RNDC la\nautoriza.", fillcolor="#e8f0fa"];
+"T3" [label="T3 · Degradación controlada\n[Recuperar]\nAPI y procesador — Acepta\neventos persistidos aunque RNDC\nfalle; informa pendiente.", fillcolor="#e8f0fa"];
+"T4" [label="T4 · Reintento acotado con espera creciente\n[Recuperar]\nProcesador — Solo lectura,\nentrega interna idempotente o\ncreación demostrablemente no\nejecutada/externamente\nidempotente.", fillcolor="#e8f0fa"];
+"T5" [label="T5 · Transacciones\n[Prevenir]\nBD — Guarda ingreso y trabajo\npendiente antes de confirmar.", fillcolor="#e8f0fa"];
+"T6" [label="T6 · Repuesto redundante\n[Recuperar]\nAPI, gateway y BD — Instancias\nsin estado y persistencia\nrecuperable; dimensionar según\nSLO.", fillcolor="#e8f0fa"];
+"P1" [label="P1 · Circuit Breaker\n[Patrón]\nAdaptador RNDC — Corta llamadas\nante fallas; half-open solo con\noperación segura; reapertura\ncontrolada.", fillcolor="#e8f0fa"];
+"P2" [label="P2 · Cola de nivelación de carga\n[Patrón]\nCola/worker — Absorbe ráfagas y\nsepara extracción de trámite\noficial.", fillcolor="#e8f0fa"];
+"objetivo" [label="EC-01\n[Objetivo]\nRespuesta y medida del\nescenario.", fillcolor="#d3e5fa"];
+"T1" -> "objetivo" [label="Apoya"];
+"T2" -> "objetivo" [label="Apoya"];
+"T3" -> "objetivo" [label="Apoya"];
+"T4" -> "objetivo" [label="Apoya"];
+"T5" -> "objetivo" [label="Apoya"];
+"T6" -> "objetivo" [label="Apoya"];
+"P1" -> "objetivo" [label="Apoya"];
+"P2" -> "objetivo" [label="Apoya"];
+}

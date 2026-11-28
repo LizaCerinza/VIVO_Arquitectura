@@ -1,30 +1,27 @@
 # C4 · Nivel 1 · Contexto
 
-**Vista en Structurizr:** `C1_Contexto` (archivo [workspace.dsl](workspace.dsl)).
+VIVO es el software de la futura transportadora, no un intermediario para empresas ajenas. La extracción externa es opcional y solo se activa después de validar privacidad y condiciones del proveedor.
 
-El diagrama de contexto muestra a VIVO como una caja negra: quién lo usa y con qué sistemas externos se comunica. VIVO es un **puente** entre el operador (por WhatsApp) y el RNDC. No controla a ninguno de los dos sistemas externos.
-
-![C4 · Nivel 1 · Contexto de VIVO](imagenes/C1_Contexto.svg)
-
-*Imagen exportada desde Structurizr a partir de [workspace.dsl](workspace.dsl). Si se cambia el DSL, hay que volver a exportarla.*
+![C4 · Nivel 1 · Contexto](imagenes/C1_Contexto.svg)
 
 ## Elementos
-
-| Elemento | Tipo | Descripción |
+| Nombre | Tipo | Responsabilidad |
 |---|---|---|
-| Operador autorizado | Persona | Empleado de una empresa de transporte. Solicita y consulta manifiestos por WhatsApp. |
-| Administrador VIVO | Persona | Atiende incidencias, conciliaciones y casos de revisión manual. |
-| **VIVO** | Sistema en alcance | Recibe, valida y registra solicitudes, las tramita ante el RNDC y notifica el estado real. |
-| WhatsApp Business Platform | Sistema externo | Canal de mensajería: entrega los mensajes entrantes y envía las respuestas. |
-| RNDC | Sistema externo | Registro oficial del Ministerio de Transporte. Expide y valida el manifiesto. |
+| Conductor / propietario | Persona | Solicita, confirma y consulta operaciones autorizadas. |
+| Operador VIVO | Persona | Revisa excepciones y seguimiento. |
+| Responsable de cumplimiento / administrador | Persona | Configura reglas y permisos; controla habilitación. |
+| WhatsApp Business Platform | Sistema externo | Canal externo de mensajes y medios. |
+| RNDC | Sistema externo | Sistema oficial de registro de operaciones. |
+| Extracción documental (opcional) | Sistema externo | OCR/IA de candidatos; sin autoridad ni credenciales RNDC. |
+| VIVO | Sistema de software | Gestiona operaciones de transporte y trámites autorizados. |
 
 ## Relaciones
-
-| Origen | Destino | Descripción | Tecnología |
+| Origen | Destino | Interacción | Interfaz |
 |---|---|---|---|
-| Operador autorizado | WhatsApp | Envía solicitudes y consulta el estado | Chat WhatsApp |
-| WhatsApp | VIVO | Entrega los mensajes entrantes (webhook firmado) | HTTPS |
-| VIVO | WhatsApp | Responde y envía notificaciones de estado | API HTTPS |
-| VIVO | RNDC | Solicita la expedición y consulta el estado | Servicio web autorizado |
-| Administrador VIVO | VIVO | Revisa casos, conciliaciones y auditoría | HTTPS |
-| VIVO | Administrador VIVO | Envía alertas | Correo / mensajería |
+| Conductor / propietario | WhatsApp Business Platform | Solicita y confirma | Chat |
+| WhatsApp Business Platform | VIVO | Entrega mensajes y medios | HTTPS |
+| VIVO | WhatsApp Business Platform | Notifica estado y resultado | HTTPS |
+| Operador VIVO | VIVO | Revisa y gestiona excepciones | HTTPS |
+| Responsable de cumplimiento / administrador | VIVO | Controla permisos y reglas | HTTPS |
+| VIVO | RNDC | Tramita y consulta | Servicio web |
+| VIVO | Extracción documental (opcional) | Extrae candidatos opcionalmente | Adaptador |

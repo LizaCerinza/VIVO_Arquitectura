@@ -1,0 +1,19 @@
+digraph VIVO {
+graph [rankdir=LR, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="C4 · Nivel 1 · Contexto de VIVO (objetivo)", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
+edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
+"conductor" [label="Conductor / propietario\n[Persona]\nSolicita, confirma y consulta\noperaciones autorizadas.", fillcolor="#e6edf5"];
+"operador" [label="Operador VIVO\n[Persona]\nRevisa excepciones y\nseguimiento.", fillcolor="#e6edf5"];
+"cumplimiento" [label="Responsable de cumplimiento / administrador\n[Persona]\nConfigura reglas y permisos;\ncontrola habilitación.", fillcolor="#e6edf5"];
+"whatsapp" [label="WhatsApp Business Platform\n[Sistema externo]\nCanal externo de mensajes y\nmedios.", fillcolor="#edf0f2"];
+"rndc" [label="RNDC\n[Sistema externo]\nSistema oficial de registro de\noperaciones.", fillcolor="#edf0f2"];
+"extractor" [label="Extracción documental (opcional)\n[Sistema externo]\nOCR/IA de candidatos; sin\nautoridad ni credenciales RNDC.", fillcolor="#edf0f2"];
+"vivo" [label="VIVO\n[Sistema de software]\nGestiona operaciones de\ntransporte y trámites\nautorizados.", fillcolor="#d3e5fa"];
+"conductor" -> "whatsapp" [label="Solicita y confirma\n[Chat]"];
+"whatsapp" -> "vivo" [label="Entrega mensajes y medios\n[HTTPS]"];
+"vivo" -> "whatsapp" [label="Notifica estado y resultado\n[HTTPS]"];
+"operador" -> "vivo" [label="Revisa y gestiona excepciones\n[HTTPS]"];
+"cumplimiento" -> "vivo" [label="Controla permisos y reglas\n[HTTPS]"];
+"vivo" -> "rndc" [label="Tramita y consulta\n[Servicio web]"];
+"vivo" -> "extractor" [label="Extrae candidatos opcionalmente\n[Adaptador]"];
+}

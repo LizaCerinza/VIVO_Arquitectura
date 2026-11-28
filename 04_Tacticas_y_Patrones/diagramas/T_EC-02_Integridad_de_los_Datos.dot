@@ -1,0 +1,22 @@
+digraph VIVO {
+graph [rankdir=LR, bgcolor="white", fontname="DejaVu Sans", fontsize=20, labelloc=t, label="EC-02 · Integridad de los datos · Mecanismos de diseño", pad=0.3, nodesep=0.55, ranksep=0.8, splines=polyline];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, margin="0.14,0.10", color="#28557a", penwidth=1.3];
+edge [fontname="DejaVu Sans", fontsize=9, color="#52677d", arrowsize=0.7];
+"T1" [label="T1 · Identificador interno y unicidad\n[Mecanismo]\nBD y API — Deduplicar eventos y\ntrabajos dentro de VIVO; no\nimplica idempotencia RNDC.", fillcolor="#e8f0fa"];
+"T2" [label="T2 · Transacciones\n[Prevenir]\nBD — Cambios de estado, versión,\nevidencia y outbox atómicos;\ncontrol de versión.", fillcolor="#e8f0fa"];
+"T3" [label="T3 · Sanity checking y secuencia/versiones\n[Detectar]\nOrquestador — Permite únicamente\ntransiciones válidas; rechaza\nescritura desactualizada.", fillcolor="#e8f0fa"];
+"T4" [label="T4 · Conciliar antes de recrear\n[Mecanismo]\nConciliador — No crear de nuevo\nsi existe incertidumbre;\nconsultar y escalar con\nevidencia.", fillcolor="#e8f0fa"];
+"T5" [label="T5 · Bitácora de solo agregado\n[Mecanismo]\nBD — Conserva historial\nprotegido de estados, actor,\ncorrelación y evidencia.", fillcolor="#e8f0fa"];
+"P1" [label="P1 · Receptor/consumidor idempotente\n[Patrón]\nAPI y worker — Llave única por\nevento/operación; reserva\natómica y no reejecutar estado\nincierto.", fillcolor="#e8f0fa"];
+"P2" [label="P2 · Transactional Outbox\n[Patrón]\nBD/relay — Guarda datos y\ntrabajo juntos; publicación\nposterior con confirmación.", fillcolor="#e8f0fa"];
+"P3" [label="P3 · Scheduler Agent Supervisor\n[Patrón candidato simplificado]\nConciliador — Supervisor revisa\nestados intermedios y vencidos;\nconsulta o deriva a operador.", fillcolor="#e8f0fa"];
+"objetivo" [label="EC-02\n[Objetivo]\nRespuesta y medida del\nescenario.", fillcolor="#d3e5fa"];
+"T1" -> "objetivo" [label="Apoya"];
+"T2" -> "objetivo" [label="Apoya"];
+"T3" -> "objetivo" [label="Apoya"];
+"T4" -> "objetivo" [label="Apoya"];
+"T5" -> "objetivo" [label="Apoya"];
+"P1" -> "objetivo" [label="Apoya"];
+"P2" -> "objetivo" [label="Apoya"];
+"P3" -> "objetivo" [label="Apoya"];
+}
