@@ -8,11 +8,11 @@
 
 | Parte | Definición |
 | --- | --- |
-| Fuente del estímulo | Usuario registrado, legítimo o comprometido |
-| Estímulo | Intenta consultar o expedir sobre otra persona, vehículo o solicitud sin permiso, o después de revocación. |
-| Artefacto | Identidad, autorización, consola, worker y documentos. |
+| Fuente del estímulo | Usuario interno registrado e identificado (conductor de otra operación) |
+| Estímulo | Intenta consultar o expedir sobre un vehículo o una solicitud que no le pertenece. |
+| Artefacto | Servicios de consulta y expedición, y los datos de solicitudes ajenas. |
 | Ambiente | Operación normal; usuarios con permisos distintos y trabajos en espera. |
-| Respuesta | Denegar sin revelar datos, auditar intento y revalidar permiso antes de actuar. Si una llamada pudo salir, conciliar y bloquear nuevas creaciones. Alertar por abuso. |
+| Respuesta | Deniega sin revelar datos, audita el intento, revalida el permiso antes de cualquier acción y alerta ante abuso. |
 | Medida de respuesta | 100% casos negativos bloqueados y auditados; 0 datos ajenos y 0 llamadas oficiales no autorizadas; alerta ≤ 5 min tras 3 intentos según umbral de diseño. |
 
 **Validación:** VAL-03/07/09. Ver [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
