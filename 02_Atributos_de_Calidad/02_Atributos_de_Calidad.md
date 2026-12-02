@@ -12,6 +12,7 @@ Se distinguen atributos explícitos (necesidades y metas del caso) e implícitos
 | Desempeño | Operacional | Explícito | MN-02; reducir tiempos sin bloqueo por archivos. |
 | Usabilidad | Transversal | Explícito | WhatsApp familiar y confirmaciones comprensibles. |
 | Privacidad | Transversal | Explícito | RT-03; limitar exposición y tratamiento. |
+| Archivabilidad | Transversal | Implícito | RF-05, MN-06, RT-03, SP-04; soportes, documentos y evidencias se conservan el tiempo exigido y luego se archivan o eliminan de forma controlada. |
 | Recuperabilidad | Operacional | Implícito | RF-14, MN-01; restaurar y conciliar. |
 | Observabilidad | Operacional | Implícito | RF-22; detectar pendientes y fallas. |
 | Configurabilidad | Estructural | Implícito | RF-19; reglas versionadas. |
@@ -29,7 +30,7 @@ Se distinguen atributos explícitos (necesidades y metas del caso) e implícitos
 | 4 | D-04 | Trazabilidad | Versiones, evidencias y auditoría protegida. |
 | 5 | D-05 | Interoperabilidad | Adaptadores y pruebas de contratos externos. |
 
-La selección se fundamenta en impacto sobre el negocio y riesgo. La integridad se diferencia de la seguridad: una operación puede estar autorizada y aun así quedar duplicada. Recuperabilidad y desempeño son preocupaciones transversales y se evalúan mediante escenarios complementarios; no se convierten en drivers adicionales. Un QAW con interesados permite confirmar prioridades y umbrales durante la preparación del piloto; esta priorización corresponde al análisis documental de las autoras, no a una votación realizada.
+La selección se fundamenta en impacto sobre el negocio y riesgo. La integridad se diferencia de la seguridad: una operación puede estar autorizada y aun así quedar duplicada. Recuperabilidad y desempeño son preocupaciones transversales y se evalúan mediante escenarios complementarios; no se convierten en drivers adicionales. La archivabilidad tampoco se prioriza como driver: su efecto estructural (almacén documental privado, ciclo de vida y retención) se resuelve con políticas de conservación y depende de la política de retención aún pendiente (SP-04). Se atiende desde D-04 Trazabilidad, que exige conservar las evidencias, y desde D-02 Seguridad, con la privacidad, que exige no conservar datos personales más de lo necesario (PA-05). Un QAW con interesados permite confirmar prioridades y umbrales durante la preparación del piloto; esta priorización corresponde al análisis documental de las autoras, no a una votación realizada.
 
 ---
 [Volver al índice general](../README.md)

@@ -18,7 +18,7 @@ VIVO está concebida como la plataforma de una futura empresa transportadora hab
 | Punto | Documento | Contenido |
 | --- | --- | --- |
 | 1 | [Contexto del problema](01_Contexto_del_Problema/01_Contexto_del_Problema.md) | Necesidad, alcance, actores, requisitos y restricciones |
-| 2 | [Atributos de calidad](02_Atributos_de_Calidad/02_Atributos_de_Calidad.md) | 15 características; cinco prioritarias |
+| 2 | [Atributos de calidad](02_Atributos_de_Calidad/02_Atributos_de_Calidad.md) | 16 características; cinco prioritarias |
 | 3 | [Escenarios de calidad](03_Escenarios_de_Atributos_de_Calidad/03_Escenarios_de_Atributos_de_Calidad.md) | Tres escenarios principales y cuatro complementarios |
 | 4 | [Tácticas y patrones](04_Tacticas_y_Patrones/04_Tacticas_y_Patrones.md) | Tácticas, patrones y compromisos |
 | 5 | [Diseño ADD y C4](05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) | Cinco iteraciones ADD, C4, estados y controles |
