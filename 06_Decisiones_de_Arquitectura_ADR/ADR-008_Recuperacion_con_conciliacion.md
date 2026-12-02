@@ -8,11 +8,11 @@ Si la base de datos o el almacén se pierden y se restaura una copia de segurida
 
 **Alternativas evaluadas:**
 
-| Alternativa | A favor | En contra | Resultado |
-|---|---|---|---|
-| (a) Reanudar todo apenas se restaura | Recuperación más rápida. | Alto riesgo de duplicar operaciones oficiales. | Descartada |
-| (b) Detener todo hasta revisar cada caso | Cero duplicados. | VIVO deja de recibir durante horas o días (incumple D-03). | Descartada |
-| (c) **Recuperación por fases** | Recibe pronto y solo reactiva el trámite cuando todo está conciliado. | Más tiempo para reactivar el trámite y trabajo de conciliación. | **Elegida** |
+| Alternativa | Patrón / táctica relacionada | A favor | En contra | Resultado |
+|---|---|---|---|---|
+| (a) Reanudar todo apenas se restaura | Restaurar la copia (*rollback*) sin resincronizar con el RNDC | Recuperación más rápida. | Alto riesgo de duplicar operaciones oficiales. | Descartada |
+| (b) Detener todo hasta revisar cada caso | Parada total (*fail-stop*) | Cero duplicados. | VIVO deja de recibir durante horas o días (incumple D-03). | Descartada |
+| (c) **Recuperación por fases** | Tácticas de Bass de recuperación: **rollback** (restaurar la copia), **resincronización de estados** con el RNDC y **reintroducción gradual**; **degradación controlada** en la fase 1 (solo recepción) | Recibe pronto y solo reactiva el trámite cuando todo está conciliado. | Más tiempo para reactivar el trámite y trabajo de conciliación. | **Elegida** |
 
 ## Decisión
 Tras una restauración, VIVO se recupera **en dos fases**:
@@ -41,6 +41,7 @@ Tras una restauración, VIVO se recupera **en dos fases**:
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
+- **Fuentes de patrones y tácticas:** Bass, Clements & Kazman (catálogo de tácticas de clase); Nygard, *Release It!*; Hohpe & Woolf, *Enterprise Integration Patterns*; Evans, *Domain-Driven Design*; Microsoft, *Cloud Design Patterns*; OWASP.
 - **Relacionado con:** ADR-002, ADR-005 y ADR-007; escenario EC-01; riesgos R-04 y R-14.
 - Revisión obligatoria cuando se valide el contrato y el procedimiento oficial del RNDC. Ver [controles](../05_Diseno_de_Arquitectura_ADD/5.6_Controles_de_Arquitectura.md).
 
