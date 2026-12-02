@@ -1,16 +1,17 @@
-# Vista dinámica · EC-01
+# Vista dinámica · EC-01 · Respuesta perdida del RNDC
 
 ![Secuencia de conciliación](imagenes/Secuencia_Conciliacion.svg)
 
 [Ampliar diagrama](imagenes/Secuencia_Conciliacion.svg)
 
-1. Worker reserva etapa estable y verifica autorización vigente, habilitación y versión; registra intento y posible envío antes de la llamada.
-2. Adaptador ejecuta la creación autorizada. El RNDC puede efectuarla aunque la respuesta se pierda.
-3. Ante timeout o caída después de posible envío, persistir incertidumbre (o detectarla durante recuperación). Bloquear nuevas creaciones equivalentes.
-4. Conciliador consulta con mecanismo oficial validado. Si hay evidencia positiva, guarda número, evidencia y estado en una transacción; notifica por separado.
-5. Si no hay evidencia concluyente, deriva a revisión sin repetir. Solo se permite nuevo intento si la no ejecución está demostrada o la idempotencia externa es verificable, y se revalida autorización.
+1. El **planificador** asigna el trámite al **orquestador**.
+2. El orquestador **revalida** permiso, versión y habilitación y **registra el intento** en la base de datos antes de llamar (ADR-005).
+3. El **adaptador** envía la creación al RNDC. La respuesta se pierde y se cumple el tiempo límite (ADR-003).
+4. El orquestador marca el intento como **incierto**, bloquea nuevas creaciones de esa operación y lo deriva al **conciliador**.
+5. El conciliador **consulta el estado** en el RNDC (solo lectura) a través del adaptador.
+6. Si el RNDC confirma que existe, registra la **evidencia** y el estado «Emitida»; si no se puede concluir, envía el caso a **revisión humana**. Nunca reenvía la creación a ciegas.
 
-La identidad de etapa es estable aun con cambios de versión; una consulta negativa no demuestra por sí misma no ejecución. La recuperación tras restauración aplica el mismo principio a toda la ventana afectada (VAL-15).
+La recuperación tras una restauración aplica el mismo principio a toda la ventana afectada (ADR-008).
 
 ---
 [Volver al índice general](../../README.md)

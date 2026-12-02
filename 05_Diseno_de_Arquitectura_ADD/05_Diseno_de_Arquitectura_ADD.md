@@ -15,7 +15,7 @@ La arquitectura se construye de forma iterativa a partir de cinco drivers, funci
 
 [Ampliar diagrama](5.4_Arquitectura_Refinada_C4/imagenes/C2_Contenedores.svg)
 
-El mecanismo de trabajos persistentes es independiente del producto: tabla transaccional en BD o broker durable con outbox. La elección de infraestructura se rige por VAL-08/12. El núcleo y las invariantes no cambian.
+Los trabajos pendientes se guardan en una **tabla de trabajos en la misma base de datos** que la solicitud, en una sola transacción, y el procesador de fondo los toma de ahí (ADR-002). No hay broker. La vista de despliegue propone la infraestructura en **AWS** con servicios administrados.
 
 ---
 [Volver al índice general](../README.md)

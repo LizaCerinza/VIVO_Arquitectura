@@ -1,49 +1,41 @@
 # C4 · Nivel 3 · Procesador de fondo
 
-Consumidor asigna cupos y prioridades; orquestador verifica reglas vigentes e identidad estable de etapa. Conciliación cubre respuestas inciertas y restauración. Los cupos son lógicos, no microservicios.
+El **planificador** toma los trabajos de la tabla de trabajos con bloqueo de fila (`FOR UPDATE SKIP LOCKED`) y los reparte con cupos y prioridad por clase (ADR-009). El **orquestador** revalida antes de cada trámite y el **conciliador** verifica los resultados inciertos antes de recrear (ADR-005). Todo acceso al RNDC pasa por el **adaptador** (ADR-003).
 
 ![C4 · Nivel 3 · Procesador de fondo](imagenes/C3_Componentes_Procesador_RNDC.svg)
 
-[Ampliar diagrama SVG](imagenes/C3_Componentes_Procesador_RNDC.svg)
+[Ampliar diagrama](imagenes/C3_Componentes_Procesador_RNDC.svg)
 
 ## Elementos
 | Nombre | Tipo | Responsabilidad |
 | --- | --- | --- |
-| Consumidor y reserva | Control / módulo | Deduplica, reserva atómicamente y asigna cupos. |
-| Procesamiento documental | Sistema / aplicación / módulo | Descarga, analiza, extrae candidatos; nunca autoriza. |
-| Orquestador de trámite | Control / módulo | Revalida identidad, permiso, versión y habilitación. |
-| Adaptador RNDC | Sistema / aplicación / módulo | Traduce contrato, timeout, circuito y límites. |
-| Conciliador | Control / módulo | Consulta segura y recuperación conciliada. |
-| Notificador | Sistema / aplicación / módulo | Entrega a destinatario verificado. |
-| WhatsApp Business Platform | Sistema externo | Canal de mensajes y medios. |
-| RNDC | Sistema externo | Fuente oficial de resultados. |
-| Extracción documental | Sistema externo | OCR/IA de candidatos, opcional, sin autoridad. |
-| Base de datos | Almacén / trabajos | Relacional ACID; estado, intentos, versiones y trabajo. |
-| Almacén documental | Almacén / trabajos | Objetos privados, cifrados y verificados. |
-| Trabajos persistentes | Almacén / trabajos | Tabla BD o broker con outbox, según VAL-08/12. |
+| Planificador de trabajos | Módulo de control | Toma trabajos con bloqueo de fila, aplica cupos y prioridad por clase. |
+| Procesamiento documental | Módulo | Descarga, pone en cuarentena, analiza y extrae candidatos; nunca autoriza. |
+| Orquestador de trámite | Módulo de control | Revalida permiso, versión y habilitación; registra el intento antes de llamar. |
+| Adaptador RNDC | Módulo | Capa anticorrupción: tiempo límite, Circuit Breaker, límite de ritmo y simulador. |
+| Conciliador | Módulo de control | Verifica resultados inciertos con el RNDC antes de recrear; deriva a revisión. |
+| Notificador | Módulo | Entrega resultados al destinatario verificado. |
 
 ## Relaciones
 | Origen | Destino | Interacción | Interfaz |
 | --- | --- | --- | --- |
-| Consumidor y reserva | Trabajos persistentes | Consume y confirma | SQL o mensajería |
-| Consumidor y reserva | Base de datos | Reserva y verifica versión | SQL |
-| Consumidor y reserva | Procesamiento documental | Asigna documentos | Interna |
-| Consumidor y reserva | Orquestador de trámite | Asigna trámite | Interna |
-| Consumidor y reserva | Notificador | Asigna aviso | Interna |
-| Consumidor y reserva | Conciliador | Asigna conciliación | Interna |
-| Procesamiento documental | WhatsApp Business Platform | Descarga medio | HTTPS |
-| Procesamiento documental | Almacén documental | Guarda archivo analizado | API privada |
-| Procesamiento documental | Extracción documental | Solicita candidatos | Adaptador |
+| Planificador de trabajos | Base de datos | Toma trabajos (FOR UPDATE SKIP LOCKED) | SQL |
+| Planificador de trabajos | Procesamiento documental | Asigna descargas y extracción | Interna |
+| Planificador de trabajos | Orquestador de trámite | Asigna trámite | Interna |
+| Planificador de trabajos | Conciliador | Asigna conciliación | Interna |
+| Planificador de trabajos | Notificador | Asigna avisos | Interna |
+| Procesamiento documental | WhatsApp Business Platform | Descarga el documento | HTTPS |
+| Procesamiento documental | Almacén documental | Guarda el documento | API privada |
+| Procesamiento documental | Extracción documental | Solicita candidatos | HTTPS |
 | Procesamiento documental | Base de datos | Guarda candidatos | SQL |
-| Orquestador de trámite | Base de datos | Revalida y registra intento | SQL |
-| Orquestador de trámite | Adaptador RNDC | Comando autorizado | Interna |
+| Orquestador de trámite | Base de datos | Revalida y registra el intento | SQL |
+| Orquestador de trámite | Adaptador RNDC | Envía comando autorizado | Interna |
 | Orquestador de trámite | Conciliador | Deriva resultado incierto | Interna |
-| Conciliador | Base de datos | Registra evidencia | SQL |
-| Conciliador | Adaptador RNDC | Consulta segura | Interna |
-| Adaptador RNDC | RNDC | Registra o consulta | Servicio autorizado |
-| Notificador | Base de datos | Verifica destinatario y guarda entrega | SQL |
-| Notificador | Almacén documental | Lee documento autorizado | API privada |
-| Notificador | WhatsApp Business Platform | Entrega resultado | HTTPS |
+| Conciliador | Adaptador RNDC | Consulta el estado (solo lectura) | Interna |
+| Conciliador | Base de datos | Registra evidencia o revisión | SQL |
+| Adaptador RNDC | RNDC | Crea o consulta | Servicio web autorizado |
+| Notificador | Base de datos | Verifica destinatario y registra entrega | SQL |
+| Notificador | WhatsApp Business Platform | Entrega el resultado | HTTPS |
 
 Ver [estados e interfaces](../5.5_Estados_Interfaces_y_Datos.md) y [controles](../5.6_Controles_de_Arquitectura.md).
 
