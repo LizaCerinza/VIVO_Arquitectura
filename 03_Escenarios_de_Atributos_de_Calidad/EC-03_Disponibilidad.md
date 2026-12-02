@@ -1,10 +1,10 @@
-# EC-01 · Disponibilidad ante caída del RNDC
+# EC-03 · Disponibilidad ante caída del RNDC
 
 **Driver:** D-03 · **Origen:** MN-01, RF-04/05/14/22
 
-![Escenario EC-01](diagramas/EC-01_Disponibilidad.svg)
+![Escenario EC-03](diagramas/EC-03_Disponibilidad.svg)
 
-[Ampliar diagrama](diagramas/EC-01_Disponibilidad.svg)
+[Ampliar diagrama](diagramas/EC-03_Disponibilidad.svg)
 
 | Parte | Definición |
 | --- | --- |

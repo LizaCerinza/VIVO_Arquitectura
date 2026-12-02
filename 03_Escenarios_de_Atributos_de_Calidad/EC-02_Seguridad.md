@@ -1,10 +1,10 @@
-# EC-03 · Seguridad ante operación no autorizada
+# EC-02 · Seguridad ante operación no autorizada
 
 **Driver:** D-02 · **Origen:** MN-03, RF-01/02/03/08/10/18
 
-![Escenario EC-03](diagramas/EC-03_Seguridad.svg)
+![Escenario EC-02](diagramas/EC-02_Seguridad.svg)
 
-[Ampliar diagrama](diagramas/EC-03_Seguridad.svg)
+[Ampliar diagrama](diagramas/EC-02_Seguridad.svg)
 
 | Parte | Definición |
 | --- | --- |

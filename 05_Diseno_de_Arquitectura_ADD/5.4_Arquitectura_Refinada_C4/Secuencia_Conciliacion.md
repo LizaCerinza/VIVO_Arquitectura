@@ -1,4 +1,4 @@
-# Vista dinámica · EC-02
+# Vista dinámica · EC-01
 
 ![Secuencia de conciliación](imagenes/Secuencia_Conciliacion.svg)
 

@@ -1,10 +1,10 @@
-# Seguridad · EC-03
+# Seguridad · EC-02
 
 **Driver:** D-02. Las tácticas se seleccionan por su efecto sobre el escenario.
 
-![Tácticas EC-03](diagramas/T_EC-03_Seguridad.svg)
+![Tácticas EC-02](diagramas/T_EC-02_Seguridad.svg)
 
-[Ampliar diagrama](diagramas/T_EC-03_Seguridad.svg)
+[Ampliar diagrama](diagramas/T_EC-02_Seguridad.svg)
 
 | ID local | Concepto | Tipo / categoría | Dónde | Mecanismo | Trade-off |
 | --- | --- | --- | --- | --- | --- |

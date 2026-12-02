@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283pt" height="617pt" viewBox="0.00 0.00 282.68 616.68" role="img" aria-label="EC-01 · Disponibilidad">
-<title>EC-01 · Disponibilidad</title><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 600.84)">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283pt" height="617pt" viewBox="0.00 0.00 282.68 616.68" role="img" aria-label="EC-03 · Disponibilidad">
+<title>EC-03 · Disponibilidad</title><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 600.84)">
 <title>G</title>
 <polygon fill="#ffffff" stroke="transparent" points="-15.84,15.84 -15.84,-600.84 266.84,-600.84 266.84,15.84 -15.84,15.84"/>
-<text text-anchor="start" x="8" y="-564.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="22.00" fill="#18354d">EC-01 · Disponibilidad</text>
+<text text-anchor="start" x="8" y="-564.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="22.00" fill="#18354d">EC-03 · Disponibilidad</text>
 <text text-anchor="start" x="11" y="-551.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.00" fill="#64748b">Estímulo, respuesta y control del escenario</text>
 <!-- wa -->
 <g id="node1" class="node">

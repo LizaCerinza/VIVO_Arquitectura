@@ -1,10 +1,10 @@
-# Integridad de los Datos · EC-02
+# Integridad de los Datos · EC-01
 
 **Driver:** D-01. Las tácticas se seleccionan por su efecto sobre el escenario.
 
-![Tácticas EC-02](diagramas/T_EC-02_Integridad_de_los_Datos.svg)
+![Tácticas EC-01](diagramas/T_EC-01_Integridad_de_los_Datos.svg)
 
-[Ampliar diagrama](diagramas/T_EC-02_Integridad_de_los_Datos.svg)
+[Ampliar diagrama](diagramas/T_EC-01_Integridad_de_los_Datos.svg)
 
 | ID local | Concepto | Tipo / categoría | Dónde | Mecanismo | Trade-off |
 | --- | --- | --- | --- | --- | --- |

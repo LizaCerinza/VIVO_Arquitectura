@@ -4,7 +4,7 @@
 Decisión del diseño objetivo académico. Su verificación corresponde a la implementación.
 
 ## Contexto
-D-01/D-03, EC-04, R-04/14. El RNDC puede conservar operaciones oficiales que no figuran en una copia restaurada de VIVO. Recuperar infraestructura no equivale a recuperar consistencia externa.
+D-01/D-03, EC-01, R-04/14. El RNDC puede conservar operaciones oficiales que no figuran en una copia restaurada de VIVO. Recuperar infraestructura no equivale a recuperar consistencia externa.
 
 ## Decisión
 Separar la reanudación de recepción de la reactivación de creaciones oficiales. Tras restaurar BD/objetos, bloquear creaciones, delimitar ventana afectada, reconstruir y conciliar con fuentes autorizadas, verificar habilitación y permisos y requerir aprobación de operación/cumplimiento. Comparar reanudar todo (riesgo de duplicidad), detener todo indefinidamente (afecta disponibilidad) y recuperación por fases (elegida). Si no se puede acotar incertidumbre, mantener bloqueo global.

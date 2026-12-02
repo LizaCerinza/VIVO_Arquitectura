@@ -1,10 +1,10 @@
-# EC-06 | Interoperabilidad ante cambio de contrato
+# EC-05 | Interoperabilidad ante cambio de contrato
 
 **Drivers:** D-05. **Origen:** MN-05, RF-11/19, R-10.
 
-![EC-06 · Interoperabilidad](diagramas/EC-06_Interoperabilidad.svg)
+![EC-05 · Interoperabilidad](diagramas/EC-05_Interoperabilidad.svg)
 
-[Ampliar diagrama](diagramas/EC-06_Interoperabilidad.svg)
+[Ampliar diagrama](diagramas/EC-05_Interoperabilidad.svg)
 
 | Parte | Definición |
 |---|---|

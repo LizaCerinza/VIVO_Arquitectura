@@ -4,7 +4,7 @@
 Decisión del diseño objetivo académico. Su verificación corresponde a la implementación y no autoriza por sí sola la puesta en servicio.
 
 ## Contexto
-D-01/D-04, EC-02. Timeout no prueba rechazo; UUID local no prueba idempotencia RNDC.
+D-01/D-04, EC-01. Timeout no prueba rechazo; UUID local no prueba idempotencia RNDC.
 
 ## Decisión
 Identidad de operación real y etapa/ocurrencia legítima estable, independiente de versiones. Detectar solicitudes equivalentes y revisar ambigüedad. Unicidad y reserva atómica, intento antes de llamada y estado/evidencia juntos. Bloquear recreación incierta; consulta validada o revisión sin reenvío. Comparar reenvío automático, nunca reintentar y conciliación controlada. Repetir solo con no ejecución verificable o idempotencia externa probada y permiso vigente.

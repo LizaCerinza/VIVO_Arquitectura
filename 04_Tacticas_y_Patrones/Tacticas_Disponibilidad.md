@@ -1,10 +1,10 @@
-# Disponibilidad · EC-01
+# Disponibilidad · EC-03
 
 **Driver:** D-03. Las tácticas se seleccionan por su efecto sobre el escenario.
 
-![Tácticas EC-01](diagramas/T_EC-01_Disponibilidad.svg)
+![Tácticas EC-03](diagramas/T_EC-03_Disponibilidad.svg)
 
-[Ampliar diagrama](diagramas/T_EC-01_Disponibilidad.svg)
+[Ampliar diagrama](diagramas/T_EC-03_Disponibilidad.svg)
 
 | ID local | Concepto | Tipo / categoría | Dónde | Mecanismo | Trade-off |
 | --- | --- | --- | --- | --- | --- |

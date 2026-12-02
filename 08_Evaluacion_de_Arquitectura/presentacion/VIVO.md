@@ -27,7 +27,7 @@ Cinco drivers condicionan la arquitectura.
 ## 05. 04 · Escenarios · 1:45
 Tres situaciones críticas, con respuesta medible.
 
-**Guion:** Presentar las seis partes del escenario. Explicar 30 minutos de caída, respuesta perdida y operación no autorizada. Cuatro complementarios cubren restauración, trazabilidad, contrato y carga. Las cifras son objetivos de diseño.
+**Guion:** Presentar las seis partes del escenario. Explicar, en orden de prioridad, respuesta perdida, operación no autorizada y 30 minutos de caída. Trazabilidad e interoperabilidad completan un escenario por driver. Las cifras son objetivos de diseño.
 
 ## 06. 05 · Tácticas y patrones · 1:30
 Cada mecanismo tiene una razón y un costo.

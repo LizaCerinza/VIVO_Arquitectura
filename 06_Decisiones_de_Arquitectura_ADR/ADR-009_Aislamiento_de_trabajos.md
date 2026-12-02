@@ -4,7 +4,7 @@
 Decisión del diseño objetivo académico. Su verificación corresponde a la implementación.
 
 ## Contexto
-D-03/D-05, EC-07, R-16/17. Un worker que procesa documentos, expediciones y avisos puede saturarse por archivos y dejar sin capacidad trabajos críticos.
+D-03/D-05, EC-03, R-16/17. Un worker que procesa documentos, expediciones y avisos puede saturarse por archivos y dejar sin capacidad trabajos críticos.
 
 ## Decisión
 Organizar clases lógicas de descarga, extracción, trámite, conciliación y notificación; controlar cupos y antigüedad por clase, reservar capacidad para trámite/conciliación, priorizar descargas que expiran y evitar inanición. Mantener un ejecutable modular inicialmente. Comparar FIFO única (simple pero susceptible a bloqueo), clases con cuotas (elegida) y servicios independientes (no justificados aún). Implementar el mismo contrato en broker o tabla BD.

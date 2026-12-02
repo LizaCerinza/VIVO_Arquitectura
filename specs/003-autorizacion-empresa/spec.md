@@ -1,6 +1,6 @@
 # Especificación · Autorización por persona, vehículo y operación
 
-**Trazabilidad:** RF-01–03/08–10/18; EC-03; ADR-004.
+**Trazabilidad:** RF-01–03/08–10/18; EC-02; ADR-004.
 
 ## Objetivo
 Verificar actor, vehículo, vinculación, recurso y vigencia en API y worker; denegar por defecto y registrar decisión.

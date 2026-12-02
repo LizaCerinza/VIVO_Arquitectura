@@ -1,6 +1,6 @@
 # Control de calidad documental
 
-La entrega académica comprende ocho entregables, cinco drivers, siete escenarios (tres principales y cuatro complementarios), cinco iteraciones ADD, cuatro vistas C4, nueve ADR, 19 riesgos y 15 criterios de validación experimental.
+La entrega académica comprende ocho entregables, cinco drivers, cinco escenarios (uno por driver, en orden de prioridad), cinco iteraciones ADD, cuatro vistas C4, nueve ADR, 19 riesgos y 15 criterios de validación experimental.
 
 ## Verificaciones de la entrega
 

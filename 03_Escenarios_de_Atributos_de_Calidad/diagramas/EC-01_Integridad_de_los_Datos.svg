@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383pt" height="528pt" viewBox="0.00 0.00 382.68 527.68" role="img" aria-label="EC-02 · Integridad">
-<title>EC-02 · Integridad</title><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 511.84)">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383pt" height="528pt" viewBox="0.00 0.00 382.68 527.68" role="img" aria-label="EC-01 · Integridad">
+<title>EC-01 · Integridad</title><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(15.84 511.84)">
 <title>G</title>
 <polygon fill="#ffffff" stroke="transparent" points="-15.84,15.84 -15.84,-511.84 366.84,-511.84 366.84,15.84 -15.84,15.84"/>
-<text text-anchor="start" x="8" y="-475.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="22.00" fill="#18354d">EC-02 · Integridad</text>
+<text text-anchor="start" x="8" y="-475.4" font-family="Inter, Segoe UI, Arial, sans-serif" font-weight="bold" font-size="22.00" fill="#18354d">EC-01 · Integridad</text>
 <text text-anchor="start" x="8" y="-462.2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.00" fill="#64748b">Estímulo, respuesta y control del escenario</text>
 <!-- a -->
 <g id="node1" class="node">

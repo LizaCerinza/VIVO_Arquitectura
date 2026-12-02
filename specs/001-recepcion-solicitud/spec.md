@@ -1,6 +1,6 @@
 # Especificación · Recepción de solicitud
 
-**Trazabilidad:** RF-04/05/07/16; EC-01; ADR-002.
+**Trazabilidad:** RF-04/05/07/16; EC-03; ADR-002.
 
 ## Objetivo
 Recibir evento firmado, deduplicar, persistir referencia de medio y solicitud antes del ACK; confirmar soporte solo tras almacenamiento durable.

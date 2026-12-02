@@ -1,16 +1,14 @@
 # 3. Escenarios de atributos de calidad
 
-Cada escenario define fuente del estímulo, estímulo, artefacto, ambiente, respuesta y medida de respuesta. Los tres principales corresponden a los atributos de mayor prioridad; los cuatro complementarios amplían la evaluación de riesgos transversales.
+Cada escenario define fuente del estímulo, estímulo, artefacto, ambiente, respuesta y medida de respuesta. Hay un escenario por cada uno de los cinco atributos priorizados en el Punto 2, en el mismo orden de prioridad. Recuperabilidad y desempeño no tienen escenario propio: se atienden dentro de EC-01 (integridad) y EC-03 (disponibilidad).
 
 | Escenario | Driver | Propósito |
 | --- | --- | --- |
-| [EC-01 Disponibilidad](EC-01_Disponibilidad.md) | D-03 | Recepción durante falla externa |
-| [EC-02 Integridad de los Datos](EC-02_Integridad_de_los_Datos.md) | D-01 | Resultado incierto y duplicidad |
-| [EC-03 Seguridad](EC-03_Seguridad.md) | D-02 | Autorización vigente |
-| [EC-04 Recuperabilidad](EC-04_Recuperabilidad.md) | D-01/D-03 | Restauración conciliada |
-| [EC-05 Trazabilidad](EC-05_Trazabilidad.md) | D-04 | Historia verificable |
-| [EC-06 Interoperabilidad](EC-06_Interoperabilidad.md) | D-05 | Cambios de contrato |
-| [EC-07 Desempeno](EC-07_Desempeno.md) | D-03/D-05 | Aislamiento de carga documental |
+| [EC-01 Integridad de los Datos](EC-01_Integridad_de_los_Datos.md) | D-01 | Resultado incierto y duplicidad |
+| [EC-02 Seguridad](EC-02_Seguridad.md) | D-02 | Autorización vigente |
+| [EC-03 Disponibilidad](EC-03_Disponibilidad.md) | D-03 | Recepción durante falla externa |
+| [EC-04 Trazabilidad](EC-04_Trazabilidad.md) | D-04 | Historia verificable |
+| [EC-05 Interoperabilidad](EC-05_Interoperabilidad.md) | D-05 | Cambios de contrato |
 
 Ver [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 

@@ -4,7 +4,7 @@
 Decisión del diseño objetivo académico. Su verificación corresponde a la implementación y no autoriza por sí sola la puesta en servicio.
 
 ## Contexto
-D-03/D-05; RT-01/04/07, EC-01/02. Contrato y permisos externos condicionan ejecución.
+D-03/D-05; RT-01/04/07, EC-01/03. Contrato y permisos externos condicionan ejecución.
 
 ## Decisión
 Aislar contrato en adaptador con simulador por defecto, timeouts, Circuit Breaker, límites y espera creciente para operaciones seguras. Comparar integración directa y adaptador sin circuito. No reintentar creaciones inciertas ni usar creaciones como sondas; reservar capacidad para consultas permitidas y conciliación.

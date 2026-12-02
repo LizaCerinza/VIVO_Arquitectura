@@ -1,10 +1,10 @@
-# EC-02 · Integridad ante resultado incierto de expedición
+# EC-01 · Integridad ante resultado incierto de expedición
 
 **Driver:** D-01 · **Origen:** MN-04, RF-08/12/13/14/18
 
-![Escenario EC-02](diagramas/EC-02_Integridad_de_los_Datos.svg)
+![Escenario EC-01](diagramas/EC-01_Integridad_de_los_Datos.svg)
 
-[Ampliar diagrama](diagramas/EC-02_Integridad_de_los_Datos.svg)
+[Ampliar diagrama](diagramas/EC-01_Integridad_de_los_Datos.svg)
 
 | Parte | Definición |
 | --- | --- |

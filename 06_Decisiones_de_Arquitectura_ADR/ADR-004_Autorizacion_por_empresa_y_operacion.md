@@ -4,7 +4,7 @@
 Decisión del diseño objetivo académico. Su verificación corresponde a la implementación y no autoriza por sí sola la puesta en servicio.
 
 ## Contexto
-D-02/D-04, EC-03, RF-01–03/08/10/18. Una transportadora con múltiples personas y operaciones autorizadas.
+D-02/D-04, EC-02, RF-01–03/08/10/18. Una transportadora con múltiples personas y operaciones autorizadas.
 
 ## Decisión
 Autorizar actor, recurso, acción, vínculo, versión y vigencia tanto en API como antes de cada acción del worker. Identidad verificada, mínimo privilegio, MFA consola, filtros obligatorios en repositorios y denegación por defecto. Compartir biblioteca de reglas versionadas. Alta, cambio de número, recuperación independiente, reautenticación sensible y revocación. Descartar solo rol general o filtro UI.

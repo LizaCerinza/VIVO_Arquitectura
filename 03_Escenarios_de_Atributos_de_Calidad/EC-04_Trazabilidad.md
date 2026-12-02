@@ -1,10 +1,10 @@
-# EC-05 | Trazabilidad de una operación
+# EC-04 | Trazabilidad de una operación
 
 **Drivers:** D-04. **Origen:** MN-06, RF-16/18/22, R-07/13.
 
-![EC-05 · Trazabilidad](diagramas/EC-05_Trazabilidad.svg)
+![EC-04 · Trazabilidad](diagramas/EC-04_Trazabilidad.svg)
 
-[Ampliar diagrama](diagramas/EC-05_Trazabilidad.svg)
+[Ampliar diagrama](diagramas/EC-04_Trazabilidad.svg)
 
 | Parte | Definición |
 |---|---|
