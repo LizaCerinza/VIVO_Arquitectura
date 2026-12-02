@@ -14,7 +14,7 @@ Los valores numéricos (tiempos límite, umbrales, cupos) son decisiones inicial
 
 | ID | Decisión |
 | --- | --- |
-| ADR-001 | [Decisión de estilo de arquitectura](ADR-001_Monolito_modular_con_procesador_separado.md) |
+| ADR-001 | [Decisión de estilo de arquitectura](ADR-001_Estilo_de_arquitectura.md) |
 | ADR-002 | [Recepción persistente y procesamiento diferido](ADR-002_Recepcion_persistente_y_procesamiento_diferido.md) |
 | ADR-003 | [Adaptador RNDC con control de fallas y ritmo](ADR-003_Adaptador_RNDC_con_control_de_fallas.md) |
 | ADR-004 | [Autorización por persona, vehículo y operación](ADR-004_Autorizacion_por_empresa_y_operacion.md) |
