@@ -1,6 +1,6 @@
 # Especificación · Trámite ante el RNDC
 
-**Trazabilidad:** RF-11–15/17; EC-01/05; ADR-003/005/008.
+**Trazabilidad:** RF-11–15/17; EC-01; ADR-003/005/008.
 
 ## Objetivo
 Tramitar etapas autorizadas sin recrear resultados inciertos, con identidad de negocio, evidencia y seguimiento; simulador por defecto.

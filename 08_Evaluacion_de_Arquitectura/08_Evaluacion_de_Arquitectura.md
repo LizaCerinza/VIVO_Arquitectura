@@ -31,8 +31,6 @@ A = alta, M = media. El par indica impacto de negocio / dificultad arquitectóni
 | EC-01 Integridad | ADR-005, intento previo, identidad de negocio, conciliación | Favorable en diseño local; depende de semántica externa, duplicados del negocio y recuperación. | VAL-02/05/06/11/15 |
 | EC-02 Seguridad | ADR-004/006/007, autorización contextual y regla compartida | Favorable condicionado a alta, revocación, controles de archivos y pruebas negativas. | VAL-03/07/09 |
 | EC-03 Disponibilidad | ADR-001/002/003/009, ACK tras persistencia, circuito, cupos | Favorable condicionado a BD, canal, almacenamiento y capacidad. RNDC caído no implica recepción caída. | VAL-01/04/08/12/14 |
-| EC-04 Trazabilidad | ADR-005/007, historial y evidencias protegidas | Diseño favorable; retención, integridad de auditoría y acceso requieren validación. | VAL-03/13 |
-| EC-05 Interoperabilidad | ADR-003/004, adaptadores, contratos y reglas versionadas | Favorable condicionado al contrato RNDC, compatibilidad y pruebas de contrato. | VAL-06/09 |
 
 ## 8.5 Riesgos y no-riesgos de diseño
 Los 19 riesgos están en la matriz; los controles incorporados no reducen la calificación sin evidencia. Temas principales:
