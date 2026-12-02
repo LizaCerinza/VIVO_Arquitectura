@@ -1,21 +1,23 @@
 # Integridad de los Datos · EC-01
 
-**Driver:** D-01. Las tácticas se seleccionan por su efecto sobre el escenario.
+**Driver:** D-01 · **Escenario:** [EC-01](../03_Escenarios_de_Atributos_de_Calidad/EC-01_Integridad_de_los_Datos.md). Integridad entendida como consistencia del estado.
+
+**Fuentes:** la integridad de los datos no tiene una sesión propia en clase. Por eso se usan las tácticas de clase para **prevenir, detectar y recuperarse de fallas** (Bass, *QA-Availability*), junto con la auditoría de *QA-Security*, y patrones de la literatura de integración: Hohpe & Woolf (2003), Richardson (2018) y Microsoft *Cloud Design Patterns*.
 
 ![Tácticas EC-01](diagramas/T_EC-01_Integridad_de_los_Datos.svg)
 
 [Ampliar diagrama](diagramas/T_EC-01_Integridad_de_los_Datos.svg)
 
-| ID local | Concepto | Tipo / categoría | Dónde | Mecanismo | Trade-off |
-| --- | --- | --- | --- | --- | --- |
-| T1 | Identidad estable y unicidad | Mecanismo | BD/API | Deduplicar eventos y etapas; revisar solicitudes de una misma operación. | Índices, reglas de identidad y retención. |
-| T2 | Transacciones | Prevención | BD | Estado, versión, evidencia y trabajo atómicos; reserva por etapa. | Contención. |
-| T3 | Sanity checking y secuencia/versiones | Detección | Orquestador | Transiciones válidas, rechazar escritura desactualizada. | Mayor lógica y pruebas. |
-| T4 | Conciliación antes de recrear | Mecanismo | Conciliador | Consulta segura y escalamiento con evidencia; incluye restauración. | Espera y revisión humana. |
-| T5 | Bitácora de solo agregado | Mecanismo | BD | Registrar actor, versión, intento, correlación y evidencia. | Retención y almacenamiento. |
-| P1 | Idempotent Receiver | Patrón | API/worker | Unicidad local y reserva atómica; no repetir estado incierto. | Persistencia de claves. |
-| P2 | Transactional Outbox | Patrón | BD/relay | Guardar datos y trabajo juntos; publicación confirmada. | Entrega al menos una vez. |
-| P3 | Scheduler Agent Supervisor (simplificado) | Patrón candidato | Conciliador | Proceso periódico revisa estados vencidos y deriva excepciones. | Complejidad; evitar otro servicio inicial. |
+| ID | Táctica / patrón | Categoría | Fuente | Dónde se aplica | Atiende (respuesta → medida) | Trade-off |
+| --- | --- | --- | --- | --- | --- | --- |
+| T1 | Transacciones | Prevenir | Clase (Bass) | Base de datos | Estado, intento y evidencia se guardan juntos → 0 «Emitida» sin evidencia | Contención en la base de datos. |
+| T2 | Sanity checking (máquina de estados) | Detectar | Clase (Bass) | Orquestador | Marca el intento como incierto; solo admite transiciones válidas → 0 «Emitida» sin evidencia | Más lógica y pruebas. |
+| T3 | Timestamp (secuencia y versiones) | Detectar | Clase (Bass) | Orquestador | Rechaza respuestas tardías o escrituras desactualizadas → 0 estados falsos | Control de versiones en cada escritura. |
+| T4 | Resincronización de estados (conciliar antes de recrear) | Recuperar | Clase (Bass) | Conciliador | Verifica el resultado con el RNDC antes de repetir → 0 duplicados | Espera y, a veces, revisión humana. |
+| T5 | Auditoría (bitácora de solo agregado) | Recuperar | Clase (Bass, seguridad) | Base de datos | Registra la evidencia de cada intento → 100 % de intentos auditados | Retención y almacenamiento. |
+| P1 | Idempotent Receiver (llave de idempotencia) | Patrón | Literatura (Hohpe & Woolf) | API y worker | No crea otra expedición de la misma operación → 0 duplicados | Guardar y limpiar las claves procesadas. |
+| P2 | Transactional Outbox | Patrón | Literatura (Richardson) | Base de datos y relay | La solicitud y su trabajo se guardan en una transacción → ningún intento queda sin registrar | Entrega al menos una vez: requiere P1. |
+| P3 | Scheduler Agent Supervisor (simplificado) | Patrón | Literatura (Microsoft) | Conciliador | Revisa estados vencidos y los deriva a revisión → asignación ≤ 30 min | Un proceso más que operar. |
 
 Los IDs son locales al escenario. Consultar [escenarios](../03_Escenarios_de_Atributos_de_Calidad/03_Escenarios_de_Atributos_de_Calidad.md) y [validaciones](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 

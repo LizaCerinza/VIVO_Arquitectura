@@ -1,21 +1,24 @@
 # Disponibilidad · EC-03
 
-**Driver:** D-03. Las tácticas se seleccionan por su efecto sobre el escenario.
+**Driver:** D-03 · **Escenario:** [EC-03](../03_Escenarios_de_Atributos_de_Calidad/EC-03_Disponibilidad.md).
+
+**Fuentes:** tácticas de disponibilidad de clase (Bass, *QA-Availability*), organizadas en **detectar, recuperar y prevenir** fallas. Los patrones *Circuit Breaker* y *Repuesto redundante* son de las mismas diapositivas (Circuit Breaker también en Nygard, *Release It!*), y *Queue-Based Load Leveling* viene de Microsoft *Cloud Design Patterns*.
 
 ![Tácticas EC-03](diagramas/T_EC-03_Disponibilidad.svg)
 
 [Ampliar diagrama](diagramas/T_EC-03_Disponibilidad.svg)
 
-| ID local | Concepto | Tipo / categoría | Dónde | Mecanismo | Trade-off |
-| --- | --- | --- | --- | --- | --- |
-| T1 | Excepciones y tiempo límite | Detección | Adaptadores | Clasificar falla y resultado incierto; timeout no demuestra no ejecución. | Timeout corto aumenta incertidumbre. |
-| T2 | Monitoreo y ping/eco | Detección | Monitor/adaptador | Medir errores, latencia y edad; sondas solo autorizadas. | Consumo de recursos y falsas alarmas. |
-| T3 | Degradación controlada | Recuperación | API/worker | Aceptar eventos persistidos mientras RNDC falla; informar pendiente. | No expide inmediatamente. |
-| T4 | Reintento acotado con espera creciente | Recuperación | Worker | Solo lectura, operación interna idempotente o creación demostrablemente segura. | Mayor espera. |
-| T5 | Transacciones | Prevención | BD | Persistir evento y trabajo antes de ACK. | Contención y dependencia BD. |
-| T6 | Redundancia selectiva | Recuperación | Gateway/API/BD | Instancias sin estado y persistencia recuperable; dimensionar según SLO. | Costo y fallas comunes. |
-| P1 | Circuit Breaker | Patrón | Adaptador RNDC | Contener fallas; prueba half-open solo segura. | Calibrar parámetros. |
-| P2 | Queue-Based Load Leveling | Patrón | Trabajos/worker | Absorber ráfagas y asignar cupos por clase. | Consistencia eventual y atraso. |
+| ID | Táctica / patrón | Categoría | Fuente | Dónde se aplica | Atiende (respuesta → medida) | Trade-off |
+| --- | --- | --- | --- | --- | --- | --- |
+| T1 | Detección de excepciones (tiempo límite) | Detectar | Clase (Bass) | Adaptador RNDC | Detecta la omisión del RNDC y clasifica el resultado → activa el modo degradado | Un tiempo límite corto aumenta los resultados inciertos (EC-01). |
+| T2 | Monitor de condiciones | Detectar | Clase (Bass) | Monitor | Mide errores, latencia y edad de los pendientes → alerta ≤ 5 min | Falsas alarmas. |
+| T3 | Ping/eco | Detectar | Clase (Bass) | Monitor → RNDC | Sonda autorizada que indica cuándo vuelve el RNDC → reanudación ≤ 15 min | Consumo; respetar los límites del RNDC (RT-04). |
+| T4 | Degradación controlada | Recuperar | Clase (Bass) | API y worker | Sigue recibiendo e informa «pendiente» → 0 eventos perdidos y p95 ≤ 3 s | No expide de inmediato. |
+| T5 | Reintento acotado con espera creciente | Recuperar | Clase (Bass) | Worker | Reanuda solo trabajos elegibles, sin repetir creaciones inciertas → reanudación ≤ 15 min | Más espera. |
+| T6 | Transacciones | Prevenir | Clase (Bass) | Base de datos | Persiste el evento y su trabajo antes de confirmar → 0 eventos aceptados perdidos | Contención y dependencia de la base de datos. |
+| P1 | Circuit Breaker | Patrón | Clase (diapositivas) | Adaptador RNDC | Deja de llamar al RNDC caído y prueba la recuperación solo de forma segura → mantiene el modo degradado | Calibrar umbrales. |
+| P2 | Queue-Based Load Leveling | Patrón | Literatura (Microsoft) | Trabajos y worker | Acumula los pendientes y absorbe las ráfagas → p95 ≤ 3 s y 0 perdidos | Consistencia eventual y atraso. |
+| P3 | Repuesto redundante (activo) | Patrón | Clase (diapositivas) | Gateway y API | Instancias sin estado duplicadas: la recepción no depende de una sola → objetivo ≥ 99,5 % | Costo adicional. |
 
 Los IDs son locales al escenario. Consultar [escenarios](../03_Escenarios_de_Atributos_de_Calidad/03_Escenarios_de_Atributos_de_Calidad.md) y [validaciones](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 
