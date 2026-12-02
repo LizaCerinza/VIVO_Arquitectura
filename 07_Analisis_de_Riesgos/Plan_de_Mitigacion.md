@@ -11,8 +11,8 @@ Los tratamientos y responsables por rol se establecen para la construcción y el
 | R-05 | Medición separada, degradación, circuito, alertas, límites, reanudación gradual. | Operación técnica | VAL-01/08/12/14 | 2×2=4 si disminuye impacto interno | ADR-001/003/009 |
 | R-06 | Gestor de secretos, mínimo privilegio, rotación, ambientes separados, sin secretos en logs/IA. | Seguridad / cumplimiento | VAL-03/06 | 1×3=3 con evidencia | ADR-003/004 |
 | R-07 | Cuarentena, límites, cifrado, autorización por archivo, retención, revisión de proveedor y logs mínimos. | Seguridad / cumplimiento | VAL-03/07/13 | 1×3=3 con evidencia | ADR-004/006/007 |
-| R-08 | Unicidad, reserva atómica, versión, transacciones, DLQ si aplica y conciliación. | Desarrollo / QA | VAL-02/05 | 1×3=3 con evidencia | ADR-002/005 |
-| R-09 | Comparar tabla BD/broker, medir costo y esfuerzo, limitar alcance y OCR. | Arquitectura / negocio | VAL-08/12 | 1×2=2 con medición | ADR-001/006/009 |
+| R-08 | Unicidad, reserva con bloqueo de fila (SKIP LOCKED), versión, transacciones, idempotencia y conciliación. | Desarrollo / QA | VAL-02/05 | 1×3=3 con evidencia | ADR-002/005 |
+| R-09 | Usar servicios administrados de AWS y la tabla de trabajos en la BD (sin broker); medir costo y esfuerzo, limitar alcance y OCR. | Arquitectura / negocio | VAL-08/12 | 1×2=2 con medición | ADR-001/006/009 |
 | R-10 | Adaptadores, reglas versionadas, pruebas de contrato, bloquear tipo no soportado. | Cumplimiento / desarrollo | VAL-06/09 | 1×3=3 con evidencia | ADR-003/004/005 |
 | R-11 | Candidatos con fuente, validar, confirmar y revisar; extractor sin permiso RNDC. | Operación / QA | VAL-07 | 1×3=3 con evidencia | ADR-006/007 |
 | R-12 | Excluir cobro del núcleo; expedición gratuita no condicionada; revisar modelo futuro. | Negocio / asesoría jurídica | VAL-10 | 1×3=3 con evidencia | ADR-004 |
