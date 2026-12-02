@@ -16,7 +16,7 @@ VIVO guarda documentos sensibles: identificaciones, facturas, manifiestos y evid
 |---|---|---|---|---|
 | (a) Guardar los archivos dentro de la base de datos | Archivos como BLOB en la base de datos | Una sola copia de seguridad. | La base de datos crece mucho, se vuelve lenta y más cara de respaldar. | Descartada |
 | (b) Enlaces públicos en un almacenamiento externo | Contenedor de acceso público (antipatrón: exposición de datos sensibles) | Fácil de compartir. | Cualquiera con el enlace ve datos personales. | Descartada |
-| (c) **Almacén de objetos privado y cifrado, con referencia en la base de datos** | *Claim Check* (Hohpe & Woolf): la BD y los trabajos llevan solo la referencia; *Valet Key* (Microsoft): enlaces temporales autorizados; cuarentena de archivos; tácticas de Bass: **cifrar datos**, **limitar exposición**, **verificar la integridad** (hash) y **auditoría** | Aísla los archivos, controla el acceso y no carga la BD. | Hay que mantener coherentes la BD y el almacén. | **Elegida** |
+| (c) **Almacén de objetos privado y cifrado, con referencia en la base de datos** | *Claim Check*: la BD y los trabajos llevan solo la referencia; *Valet Key*: enlaces temporales autorizados; cuarentena de archivos; tácticas: **cifrar datos**, **limitar exposición**, **verificar la integridad** (hash) y **auditoría** | Aísla los archivos, controla el acceso y no carga la BD. | Hay que mantener coherentes la BD y el almacén. | **Elegida** |
 
 ## Decisión
 1. Los documentos se guardan en un **almacén de objetos privado y cifrado**. La base de datos guarda los metadatos, la referencia y un **hash** de integridad.
@@ -41,7 +41,6 @@ VIVO guarda documentos sensibles: identificaciones, facturas, manifiestos y evid
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
-- **Fuentes de patrones y tácticas:** Bass, Clements & Kazman (catálogo de tácticas de clase); Nygard, *Release It!*; Hohpe & Woolf, *Enterprise Integration Patterns*; Evans, *Domain-Driven Design*; Microsoft, *Cloud Design Patterns*; OWASP.
 - **Relacionado con:** ADR-002 (descarga de documentos), ADR-004 (autorización), ADR-008 (restauración); riesgos R-04, R-07 y R-11.
 - El cifrado, por sí solo, no acredita el cumplimiento de la Ley 1581. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 

@@ -16,7 +16,7 @@ El error más costoso de VIVO es **expedir dos veces la misma operación** o rep
 |---|---|---|---|---|
 | (a) Reenviar automáticamente | Reintento ciego, sin idempotencia | Rápido. | Puede crear un manifiesto duplicado. | Descartada |
 | (b) No volver a intentar nunca | Entrega «como máximo una vez» (*at-most-once*) | Cero duplicados. | Deja operaciones legítimas sin trámite si la primera llamada nunca llegó. | Descartada |
-| (c) **Conciliación controlada: verificar antes de recrear** | **Idempotent Receiver** (Hohpe & Woolf); *Scheduler Agent Supervisor* (Microsoft); tácticas de Bass: **transacciones**, **sanity checking**, **timestamp** y **resincronización de estados** | Evita duplicados y no abandona operaciones legítimas. | Más tiempo de resolución y algunos casos manuales. | **Elegida** |
+| (c) **Conciliación controlada: verificar antes de recrear** | **Idempotent Receiver**; *Scheduler Agent Supervisor*; tácticas: **transacciones**, **sanity checking**, **timestamp** y **resincronización de estados** | Evita duplicados y no abandona operaciones legítimas. | Más tiempo de resolución y algunos casos manuales. | **Elegida** |
 
 ## Decisión
 1. Cada operación real y cada etapa (remesa, manifiesto) tiene una **identidad de negocio estable**, que no cambia entre versiones de los datos. Se detectan solicitudes equivalentes del mismo viaje y se revisan si hay ambigüedad.
@@ -42,7 +42,6 @@ El error más costoso de VIVO es **expedir dos veces la misma operación** o rep
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
-- **Fuentes de patrones y tácticas:** Bass, Clements & Kazman (catálogo de tácticas de clase); Nygard, *Release It!*; Hohpe & Woolf, *Enterprise Integration Patterns*; Evans, *Domain-Driven Design*; Microsoft, *Cloud Design Patterns*; OWASP.
 - **Relacionado con:** ADR-002 (trabajos), ADR-003 (adaptador), ADR-008 (restauración); escenario EC-01; riesgos R-02, R-08, R-10 y R-15.
 - Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 

@@ -15,8 +15,8 @@ Para reducir la digitación (MN-02), VIVO extrae datos de los soportes que enví
 | Alternativa | Patrón / táctica relacionada | A favor | En contra | Resultado |
 |---|---|---|---|---|
 | (a) Captura manual completa | Sin automatización: entrada manual | Sin errores de extracción automática. | Mucha digitación: no cumple MN-02. | Descartada como modo principal; queda como respaldo |
-| (b) **Extracción asistida: OCR/IA propone, reglas y personas deciden** | Humano en el ciclo (*human-in-the-loop*); **Intercepting Validator** (clase) para las reglas deterministas; adaptador aislado del proveedor con concurrencia limitada (*Bulkhead*, Nygard); tácticas de Bass: **limitar acceso**, **separar entidades** y **validar entradas** | Reduce la digitación sin ceder la decisión. | Costo, latencia y una revisión cuando hay dudas. | **Elegida** |
-| (c) Agente autónomo que extrae y tramita | Agente con herramientas y credenciales: riesgo de **agencia excesiva** (OWASP Top 10 para aplicaciones con LLM) | Mínima intervención humana. | Daría a un componente no determinista el poder de expedir; inaceptable para D-01 y D-02. | Descartada |
+| (b) **Extracción asistida: OCR/IA propone, reglas y personas deciden** | Humano en el ciclo (*human-in-the-loop*); **Intercepting Validator** para las reglas deterministas; adaptador aislado del proveedor con concurrencia limitada (*Bulkhead*); tácticas: **limitar acceso**, **separar entidades** y **validar entradas** | Reduce la digitación sin ceder la decisión. | Costo, latencia y una revisión cuando hay dudas. | **Elegida** |
+| (c) Agente autónomo que extrae y tramita | Agente con herramientas y credenciales: riesgo de **agencia excesiva** | Mínima intervención humana. | Daría a un componente no determinista el poder de expedir; inaceptable para D-01 y D-02. | Descartada |
 
 ## Decisión
 1. La extracción produce solo **candidatos**: cada valor guarda una referencia al documento, campo y versión de origen.
@@ -41,7 +41,6 @@ Para reducir la digitación (MN-02), VIVO extrae datos de los soportes que enví
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
-- **Fuentes de patrones y tácticas:** Bass, Clements & Kazman (catálogo de tácticas de clase); Nygard, *Release It!*; Hohpe & Woolf, *Enterprise Integration Patterns*; Evans, *Domain-Driven Design*; Microsoft, *Cloud Design Patterns*; OWASP.
 - **Relacionado con:** ADR-004 (autorización), ADR-007 (almacenamiento), ADR-009 (prioridad de trabajos); riesgos R-03, R-07, R-09, R-11, R-16 y R-17.
 - El 95 % es un umbral de diseño, no una medición. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 

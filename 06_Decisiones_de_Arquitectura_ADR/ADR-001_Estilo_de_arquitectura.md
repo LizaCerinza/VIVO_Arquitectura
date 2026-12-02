@@ -12,7 +12,7 @@ VIVO debe recibir solicitudes 24/7 aunque el RNDC falle (D-03 Disponibilidad), i
 - **Consistencia local obligatoria.** La integridad (D-01) exige guardar estado, intento y evidencia en una misma transacción. Repartir eso entre servicios obliga a coordinación distribuida (sagas, compensaciones), que es difícil de hacer bien con un equipo pequeño.
 - **Dependencias externas que ya fallan.** El RNDC es intermitente. Agregar fallas de red internas entre servicios propios multiplicaría los puntos de falla.
 
-**Alternativas evaluadas** (estilos de Richards & Ford, *Fundamentals of Software Architecture*):
+**Alternativas evaluadas:**
 
 | Alternativa | A favor | En contra | Resultado |
 |---|---|---|---|

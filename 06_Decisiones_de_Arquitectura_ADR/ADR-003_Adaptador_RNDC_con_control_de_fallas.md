@@ -16,8 +16,8 @@ El trámite oficial depende del RNDC, un sistema que VIVO no controla. Cuatro fu
 | Alternativa | Patrón / táctica relacionada | A favor | En contra | Resultado |
 |---|---|---|---|---|
 | (a) Cada módulo llama al RNDC directamente | Integración punto a punto, sin intermediario | Rápido de construir. | El protocolo del RNDC se dispersa por el código; un cambio de contrato toca muchos módulos y una caída bloquea a todos. | Descartada |
-| (b) Adaptador único sin Circuit Breaker | *Adapter* / capa anticorrupción (Evans); táctica de Bass: **usar un intermediario** (modificabilidad e interoperabilidad) | Aísla el contrato. | Durante una caída sigue llamando y esperando: consume recursos y presiona al RNDC. | Descartada |
-| (c) **Adaptador único con tiempo límite, Circuit Breaker, límite de ritmo y simulador** | Capa anticorrupción (Evans); **Circuit Breaker** (clase; Nygard); *Timeout* (Nygard); *Rate Limiting* (Microsoft); tácticas de Bass: **detección de excepciones**, **ping/eco** (sonda de solo lectura) y **reintento acotado**; simulador como *test double* (virtualización de servicios) | Aísla el contrato y contiene las fallas; permite probar sin el RNDC real. | Hay que calibrar parámetros; puede abrir el circuito por falsos positivos. | **Elegida** |
+| (b) Adaptador único sin Circuit Breaker | *Adapter* / capa anticorrupción; táctica: **usar un intermediario** (modificabilidad e interoperabilidad) | Aísla el contrato. | Durante una caída sigue llamando y esperando: consume recursos y presiona al RNDC. | Descartada |
+| (c) **Adaptador único con tiempo límite, Circuit Breaker, límite de ritmo y simulador** | Capa anticorrupción; **Circuit Breaker**; *Timeout*; *Rate Limiting*; tácticas: **detección de excepciones**, **ping/eco** (sonda de solo lectura) y **reintento acotado**; simulador como *test double* (virtualización de servicios) | Aísla el contrato y contiene las fallas; permite probar sin el RNDC real. | Hay que calibrar parámetros; puede abrir el circuito por falsos positivos. | **Elegida** |
 
 ## Decisión
 Todo acceso al RNDC pasa por **un único adaptador** que:
@@ -47,7 +47,6 @@ Todo acceso al RNDC pasa por **un único adaptador** que:
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
-- **Fuentes de patrones y tácticas:** Bass, Clements & Kazman (catálogo de tácticas de clase); Nygard, *Release It!*; Hohpe & Woolf, *Enterprise Integration Patterns*; Evans, *Domain-Driven Design*; Microsoft, *Cloud Design Patterns*; OWASP.
 - **Relacionado con:** ADR-005 (conciliación), ADR-009 (prioridad de trabajos); escenarios EC-01 y EC-03; riesgos R-01, R-02, R-06 y R-10.
 - No garantiza la disponibilidad del RNDC ni presume detalles de su protocolo. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 

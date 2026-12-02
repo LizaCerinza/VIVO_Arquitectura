@@ -14,9 +14,9 @@ VIVO es una sola transportadora, pero atiende a **muchos conductores y propietar
 
 | Alternativa | Patrón / táctica relacionada | A favor | En contra | Resultado |
 |---|---|---|---|---|
-| (a) Solo roles generales (conductor, administrador) | RBAC: control de acceso basado en roles; deja abierto OWASP API1 (*Broken Object Level Authorization*) | Simple. | Un conductor podría actuar sobre cualquier vehículo: no evita el acceso cruzado. | Descartada |
-| (b) Filtrar en la interfaz | Seguridad del lado del cliente (antipatrón, OWASP) | Fácil de implementar. | Se salta llamando directamente a la API. | Descartada |
-| (c) **Autorización por recurso en cada acción, en API y procesador de fondo, con reglas compartidas** | Autorización a nivel de objeto (OWASP API1) basada en atributos (ABAC); **Security Gateway** e **Intercepting Validator** (clase); principios de **mediación completa** y **denegación por defecto** (Saltzer & Schroeder); tácticas de Bass: **autenticar actores**, **autorizar actores**, **limitar acceso** y **limitar exposición** | Evita el acceso cruzado y la ejecución de permisos revocados. | Más consultas y más casos de prueba. | **Elegida** |
+| (a) Solo roles generales (conductor, administrador) | RBAC: control de acceso basado en roles; deja abierto el acceso a objetos ajenos (BOLA) | Simple. | Un conductor podría actuar sobre cualquier vehículo: no evita el acceso cruzado. | Descartada |
+| (b) Filtrar en la interfaz | Seguridad del lado del cliente (antipatrón) | Fácil de implementar. | Se salta llamando directamente a la API. | Descartada |
+| (c) **Autorización por recurso en cada acción, en API y procesador de fondo, con reglas compartidas** | Autorización a nivel de objeto basada en atributos (ABAC); **Security Gateway** e **Intercepting Validator**; principios de **mediación completa** y **denegación por defecto**; tácticas: **autenticar actores**, **autorizar actores**, **limitar acceso** y **limitar exposición** | Evita el acceso cruzado y la ejecución de permisos revocados. | Más consultas y más casos de prueba. | **Elegida** |
 
 ## Decisión
 Toda acción se autoriza **por actor, recurso (persona, vehículo, operación), acción, vínculo y vigencia**:
@@ -42,7 +42,6 @@ Toda acción se autoriza **por actor, recurso (persona, vehículo, operación), 
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
-- **Fuentes de patrones y tácticas:** Bass, Clements & Kazman (catálogo de tácticas de clase); Nygard, *Release It!*; Hohpe & Woolf, *Enterprise Integration Patterns*; Evans, *Domain-Driven Design*; Microsoft, *Cloud Design Patterns*; OWASP.
 - **Relacionado con:** ADR-005 (conciliación), ADR-007 (documentos); escenario EC-02; riesgos R-01, R-03, R-07, R-18 y R-19; controles en 5.6.
 - Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 
