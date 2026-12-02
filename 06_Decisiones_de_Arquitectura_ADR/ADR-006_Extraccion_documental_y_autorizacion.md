@@ -1,22 +1,48 @@
 # ADR-006 · Separar extracción documental y autorización
 
 ## Estado
-Decisión del diseño objetivo académico. Su verificación corresponde a la implementación y no autoriza por sí sola la puesta en servicio.
+**Aprobado** · 2026-12-01.
 
 ## Contexto
-D-01/D-02, RF-05–10. Los documentos y datos extraídos pueden ser incorrectos o maliciosos.
+Para reducir la digitación (MN-02), VIVO extrae datos de los soportes que envía el usuario: identificaciones, facturas y remisiones (RF-05 a RF-10). Pero:
+
+- La extracción automática (OCR o IA) **se equivoca**, y un documento puede ser **falso aunque se lea bien**.
+- Los archivos pueden ser **maliciosos** (D-02).
+- Un dato mal extraído que llegue al RNDC produce un manifiesto erróneo (D-01).
+
+**Alternativas evaluadas:**
+
+| Alternativa | A favor | En contra | Resultado |
+|---|---|---|---|
+| (a) Captura manual completa | Sin errores de extracción automática. | Mucha digitación: no cumple MN-02. | Descartada como modo principal; queda como respaldo |
+| (b) **Extracción asistida: OCR/IA propone, reglas y personas deciden** | Reduce la digitación sin ceder la decisión. | Costo, latencia y una revisión cuando hay dudas. | **Elegida** |
+| (c) Agente autónomo que extrae y tramita | Mínima intervención humana. | Daría a un componente no determinista el poder de expedir; inaceptable para D-01 y D-02. | Descartada |
 
 ## Decisión
-Extraer candidatos con referencia a campo y versión; aplicar reglas deterministas, confirmación del solicitante y revisión humana. Comparar captura manual (línea base), OCR/IA asistida (selección condicionada a exactitud y privacidad) y agente autónomo (descartado). Limitar concurrencia y datos del proveedor; sin herramientas ni secretos RNDC.
+1. La extracción produce solo **candidatos**: cada valor guarda una referencia al documento, campo y versión de origen.
+2. Los candidatos pasan por **reglas deterministas** y por la **confirmación del solicitante**. Si hay inconsistencias o baja confianza, van a **revisión humana**.
+3. **Ningún candidato autoriza por sí solo.** El extractor no tiene credenciales del RNDC ni herramientas para tramitar.
+4. El proveedor de extracción se usa a través de un **adaptador aislado**, con concurrencia limitada y **solo los datos mínimos** necesarios.
+5. **Umbral de uso:** un campo se acepta como candidato automático si en el conjunto de prueba alcanza una exactitud de 95 % o más. Si queda por debajo, ese campo se captura de forma manual asistida.
+
+**Por qué:** la extracción asistida es la única opción que reduce la digitación (MN-02) sin entregar la decisión de expedir a un componente que se equivoca (D-01) ni exponer credenciales (D-02).
 
 ## Consecuencias
-Menos digitación potencial, costo/latencia y errores posibles. Revisión ante duda; OCR no certifica autenticidad. Cambios de modelo requieren evaluación.
+- (+) Menos digitación para el operador y el usuario.
+- (+) El extractor no puede expedir ni ver secretos.
+- (−) Costo y latencia del proveedor de extracción.
+- (−) Revisión humana cuando hay dudas.
+- (−) Un cambio de modelo o de proveedor obliga a volver a medir la exactitud.
+- La extracción **no certifica autenticidad**: un documento falso bien leído debe detectarse por reglas o revisión.
 
 ## Cumplimiento
-VAL-07/12/14: documentos sintéticos legibles, incorrectos, hostiles, expiración, medir exactitud y revisión; ningún candidato autoriza por sí solo.
+- **Conjunto de documentos sintéticos** (VAL-07/12/14): legibles, incorrectos, hostiles y con enlaces vencidos. Se mide la exactitud por campo frente al umbral de 95 % y la tasa de revisión.
+- **Prueba automática:** ningún candidato cambia un estado oficial sin pasar por reglas y confirmación.
 
 ## Notas
-R-03/07/09/11/16/17; proveedor autorizado y datos mínimos. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+- **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
+- **Relacionado con:** ADR-004 (autorización), ADR-007 (almacenamiento), ADR-009 (prioridad de trabajos); riesgos R-03, R-07, R-09, R-11, R-16 y R-17.
+- El 95 % es un umbral de diseño, no una medición. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 
 ---
 [Volver al índice general](../README.md)

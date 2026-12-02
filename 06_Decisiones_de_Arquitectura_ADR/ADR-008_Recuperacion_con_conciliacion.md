@@ -1,22 +1,48 @@
-# ADR-008 | Recuperación con conciliación previa al trámite
+# ADR-008 · Recuperación con conciliación previa al trámite
 
 ## Estado
-Decisión del diseño objetivo académico. Su verificación corresponde a la implementación.
+**Aprobado** · 2026-12-01.
 
 ## Contexto
-D-01/D-03, EC-01, R-04/14. El RNDC puede conservar operaciones oficiales que no figuran en una copia restaurada de VIVO. Recuperar infraestructura no equivale a recuperar consistencia externa.
+Si la base de datos o el almacén se pierden y se restaura una copia de seguridad, esa copia puede ser **anterior** a operaciones que el RNDC **sí registró**. Si VIVO reanuda como si nada, volvería a crear manifiestos que ya existen (D-01, EC-01). Por eso, **recuperar la infraestructura no equivale a recuperar la consistencia** con el RNDC. Al mismo tiempo, VIVO debe volver a recibir solicitudes lo antes posible (D-03).
+
+**Alternativas evaluadas:**
+
+| Alternativa | A favor | En contra | Resultado |
+|---|---|---|---|
+| (a) Reanudar todo apenas se restaura | Recuperación más rápida. | Alto riesgo de duplicar operaciones oficiales. | Descartada |
+| (b) Detener todo hasta revisar cada caso | Cero duplicados. | VIVO deja de recibir durante horas o días (incumple D-03). | Descartada |
+| (c) **Recuperación por fases** | Recibe pronto y solo reactiva el trámite cuando todo está conciliado. | Más tiempo para reactivar el trámite y trabajo de conciliación. | **Elegida** |
 
 ## Decisión
-Separar la reanudación de recepción de la reactivación de creaciones oficiales. Tras restaurar BD/objetos, bloquear creaciones, delimitar ventana afectada, reconstruir y conciliar con fuentes autorizadas, verificar habilitación y permisos y requerir aprobación de operación/cumplimiento. Comparar reanudar todo (riesgo de duplicidad), detener todo indefinidamente (afecta disponibilidad) y recuperación por fases (elegida). Si no se puede acotar incertidumbre, mantener bloqueo global.
+Tras una restauración, VIVO se recupera **en dos fases**:
+
+1. **Fase 1 · Recepción:** se reanuda la recepción de solicitudes y documentos de inmediato. **Todas las creaciones oficiales quedan bloqueadas.**
+2. **Fase 2 · Trámite:** antes de reactivar las creaciones, VIVO:
+   - delimita la **ventana afectada**, desde la marca de la copia restaurada hasta el momento de la falla;
+   - **concilia** cada operación de esa ventana con el RNDC y con las evidencias disponibles (ADR-005);
+   - verifica habilitación y permisos;
+   - pide la **aprobación de operación y cumplimiento** para reactivar.
+
+   Si la incertidumbre de la ventana no se puede acotar, **el bloqueo se mantiene** para todas las creaciones.
+
+**Por qué:** separar las dos fases protege la integridad (D-01), porque no se recrea nada incierto, sin sacrificar la disponibilidad de la recepción (D-03).
 
 ## Consecuencias
-Reduce riesgo de duplicidad posterior a restauración y separa recuperación interna de oficial. Aumenta tiempo de reanudación, esfuerzo de conciliación y dependencia de evidencia externa. No garantiza RPO cero ni resolución sin contrato RNDC.
+- (+) Evita duplicados después de una restauración.
+- (+) La recepción vuelve rápido.
+- (−) La reactivación del trámite tarda más y exige esfuerzo de conciliación.
+- (−) Depende de que el RNDC permita consultar el estado (contrato por validar).
+- No garantiza pérdida cero de datos internos (RPO cero).
 
 ## Cumplimiento
-VAL-04/09/15: restaurar copia anterior a operación externa, comprobar cero recreaciones de casos inciertos, evidencias y bloqueo hasta aprobación. Medir RTO de recepción y de reactivación, RPO de datos; umbrales por acordar.
+- **Prueba de restauración** (VAL-04/09/15): restaurar una copia anterior a operaciones ya registradas en el simulador y comprobar **cero recreaciones** de casos inciertos, evidencias completas y bloqueo hasta la aprobación.
+- **Métricas:** tiempo de recuperación de la recepción (RTO de recepción), tiempo de reactivación del trámite y pérdida máxima de datos (RPO). Los umbrales se acuerdan con el negocio.
 
 ## Notas
-Complementa ADR-002/005/007. Ver [controles](../05_Diseno_de_Arquitectura_ADD/5.6_Controles_de_Arquitectura.md). Revisión obligatoria cuando se valide contrato y procedimiento oficial.
+- **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
+- **Relacionado con:** ADR-002, ADR-005 y ADR-007; escenario EC-01; riesgos R-04 y R-14.
+- Revisión obligatoria cuando se valide el contrato y el procedimiento oficial del RNDC. Ver [controles](../05_Diseno_de_Arquitectura_ADD/5.6_Controles_de_Arquitectura.md).
 
 ---
 [Volver al índice general](../README.md)

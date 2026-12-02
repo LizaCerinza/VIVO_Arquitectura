@@ -114,8 +114,8 @@ const ec01 = {
   nodes: [
     { id: 'wa', kind: 'ext', x: 20, y: 170, w: 150, h: 110, title: 'WhatsApp', sub: 'Puede repetir eventos' },
     { id: 'api', kind: 'vivo', x: 215, y: 170, w: 200, h: 110, title: 'API de recepción', sub: 'Asigna identidad estable' },
-    { id: 'bd', kind: 'store', shape: 'db', x: 450, y: 165, w: 210, h: 120, title: 'Base de datos', sub: 'Estado, outbox y bitácora' },
-    { id: 'trab', kind: 'store', shape: 'queue', x: 695, y: 170, w: 170, h: 110, title: 'Trabajos', sub: 'Entrega al menos una vez' },
+    { id: 'bd', kind: 'store', shape: 'db', x: 450, y: 165, w: 210, h: 120, title: 'Base de datos', sub: 'Estado, trabajos y bitácora' },
+    { id: 'trab', kind: 'store', shape: 'queue', x: 695, y: 170, w: 170, h: 110, title: 'Tabla de trabajos', sub: 'En la misma BD' },
     { id: 'orq', kind: 'vivo', x: 900, y: 170, w: 210, h: 110, title: 'Orquestador', sub: 'Máquina de estados' },
     { id: 'ad', kind: 'vivo', x: 1145, y: 170, w: 200, h: 110, title: 'Adaptador RNDC', sub: 'Envía con la misma llave' },
     { id: 'rndc', kind: 'ext', x: 1590, y: 170, w: 190, h: 110, title: 'RNDC', sub: 'Respuesta perdida' },
@@ -131,7 +131,7 @@ const ec01 = {
   ],
   chips: [
     { node: 'api', w: 220, items: [['patron', 'P1', 'Idempotent Receiver: descarta repetidos']] },
-    { node: 'bd', w: 230, items: [['prevenir', 'T1', 'Transacciones'], ['patron', 'P2', 'Transactional Outbox'], ['recuperar', 'T5', 'Auditoría: bitácora de solo agregado']] },
+    { node: 'bd', w: 230, items: [['prevenir', 'T1', 'Transacciones'], ['patron', 'P2', 'Tabla de trabajos transaccional (ADR-002)'], ['recuperar', 'T5', 'Auditoría: bitácora de solo agregado']] },
     { node: 'trab', w: 190, items: [['patron', 'P1', 'Consumidor idempotente']] },
     { node: 'orq', w: 220, items: [['detectar', 'T2', 'Sanity checking: transiciones válidas'], ['detectar', 'T3', 'Timestamp: respuestas fuera de orden']] },
     { node: 'ad', w: 210, items: [['patron', 'P1', 'Llave de idempotencia en cada intento']] },

@@ -16,7 +16,7 @@
 | T4 | Resincronización de estados (conciliar antes de recrear) | Recuperar | Clase (Bass) | Conciliador | Verifica el resultado con el RNDC antes de repetir → 0 duplicados | Espera y, a veces, revisión humana. |
 | T5 | Auditoría (bitácora de solo agregado) | Recuperar | Clase (Bass, seguridad) | Base de datos | Registra la evidencia de cada intento → 100 % de intentos auditados | Retención y almacenamiento. |
 | P1 | Idempotent Receiver (llave de idempotencia) | Patrón | Literatura (Hohpe & Woolf) | API y worker | No crea otra expedición de la misma operación → 0 duplicados | Guardar y limpiar las claves procesadas. |
-| P2 | Transactional Outbox | Patrón | Literatura (Richardson) | Base de datos y relay | La solicitud y su trabajo se guardan en una transacción → ningún intento queda sin registrar | Entrega al menos una vez: requiere P1. |
+| P2 | Tabla de trabajos transaccional (variante del Transactional Outbox sin broker, ADR-002) | Patrón | Literatura (Richardson) | Base de datos | La solicitud y su trabajo se guardan en una transacción y el worker los toma de la misma tabla → ningún intento queda sin registrar | Consulta periódica de la BD; entrega al menos una vez: requiere P1. |
 | P3 | Scheduler Agent Supervisor (simplificado) | Patrón | Literatura (Microsoft) | Conciliador | Revisa estados vencidos y los deriva a revisión → asignación ≤ 30 min | Un proceso más que operar. |
 
 Los IDs son locales al escenario. Consultar [escenarios](../03_Escenarios_de_Atributos_de_Calidad/03_Escenarios_de_Atributos_de_Calidad.md) y [validaciones](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).

@@ -1,22 +1,49 @@
 # ADR-005 · Identidad de operación, estados verificables y conciliación
 
 ## Estado
-Decisión del diseño objetivo académico. Su verificación corresponde a la implementación y no autoriza por sí sola la puesta en servicio.
+**Aprobado** · 2026-12-01.
 
 ## Contexto
-D-01/D-04, EC-01. Timeout no prueba rechazo; UUID local no prueba idempotencia RNDC.
+El error más costoso de VIVO es **expedir dos veces la misma operación** o reportar «emitido» sin que el RNDC lo haya registrado (EC-01, D-01). Esto puede pasar porque:
+
+- Un **tiempo límite agotado no prueba** que el RNDC rechazó la creación: pudo registrarla y perderse la respuesta.
+- Un **identificador interno** (por ejemplo, un UUID) evita duplicados dentro de VIVO, pero **no prueba** que el RNDC sea idempotente.
+- WhatsApp puede **repetir eventos**, y un mismo viaje puede llegar como dos solicitudes distintas.
+
+**Alternativas evaluadas** ante un resultado incierto:
+
+| Alternativa | A favor | En contra | Resultado |
+|---|---|---|---|
+| (a) Reenviar automáticamente | Rápido. | Puede crear un manifiesto duplicado. | Descartada |
+| (b) No volver a intentar nunca | Cero duplicados. | Deja operaciones legítimas sin trámite si la primera llamada nunca llegó. | Descartada |
+| (c) **Conciliación controlada: verificar antes de recrear** | Evita duplicados y no abandona operaciones legítimas. | Más tiempo de resolución y algunos casos manuales. | **Elegida** |
 
 ## Decisión
-Identidad de operación real y etapa/ocurrencia legítima estable, independiente de versiones. Detectar solicitudes equivalentes y revisar ambigüedad. Unicidad y reserva atómica, intento antes de llamada y estado/evidencia juntos. Bloquear recreación incierta; consulta validada o revisión sin reenvío. Comparar reenvío automático, nunca reintentar y conciliación controlada. Repetir solo con no ejecución verificable o idempotencia externa probada y permiso vigente.
+1. Cada operación real y cada etapa (remesa, manifiesto) tiene una **identidad de negocio estable**, que no cambia entre versiones de los datos. Se detectan solicitudes equivalentes del mismo viaje y se revisan si hay ambigüedad.
+2. Antes de llamar al RNDC, VIVO **registra el intento** y reserva la etapa en una transacción. El estado y la evidencia se guardan juntos.
+3. Ante un **resultado incierto**, VIVO **bloquea toda nueva creación** de esa operación y etapa y **consulta su estado** en el RNDC por el contrato validado:
+   - si el RNDC confirma que existe → «Emitida», con el número oficial como evidencia;
+   - si confirma que **no** existe y hay permiso vigente → un solo reintento con la misma identidad;
+   - si la consulta no permite concluir → **revisión humana**, sin reenvío.
+4. Una etapa ya confirmada **nunca se recrea**.
+
+**Por qué:** es la única opción que cumple a la vez las medidas de EC-01 (0 duplicados y 0 «Emitida» sin evidencia) sin dejar operaciones legítimas sin trámite.
 
 ## Consecuencias
-Previene duplicados locales y reduce riesgo externo a cambio de tiempo de resolución y carga operativa. Cada remesa/etapa conserva su resultado; no recrear etapas confirmadas.
+- (+) Previene duplicados locales y reduce el riesgo de duplicar en el RNDC.
+- (+) Cada estado oficial tiene evidencia verificable.
+- (−) Más tiempo hasta la emisión cuando hay incertidumbre.
+- (−) Carga operativa para la revisión humana.
+- (−) Una sola consulta negativa no basta si el RNDC no es consistente de inmediato: puede requerir una segunda verificación.
 
 ## Cumplimiento
-VAL-02/05/06/11/15: respuesta perdida, concurrencia, caída del worker, solicitudes distintas del mismo viaje, restauración; 0 estados oficiales sin evidencia.
+- **Pruebas con el simulador** (VAL-02/05/06/11/15): respuesta perdida, concurrencia, caída del worker, dos solicitudes del mismo viaje y restauración. Metas: 0 duplicados y 0 estados oficiales sin evidencia.
+- **Restricción de unicidad** en la base de datos por identidad de operación y etapa.
 
 ## Notas
-R-02/08/10/15; una consulta negativa no basta; ADR-008 para restauración. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+- **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
+- **Relacionado con:** ADR-002 (trabajos), ADR-003 (adaptador), ADR-008 (restauración); escenario EC-01; riesgos R-02, R-08, R-10 y R-15.
+- Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 
 ---
 [Volver al índice general](../README.md)

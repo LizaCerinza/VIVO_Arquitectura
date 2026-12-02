@@ -1,10 +1,20 @@
 # 6. Decisiones de arquitectura (ADR)
 
-Las nueve decisiones describen el contexto, la solución elegida, consecuencias y condiciones de cumplimiento. Cada ADR conserva las siete secciones del curso. Las decisiones son parte del diseño académico, no evidencia de controles ya implementados.
+Las nueve decisiones están **aprobadas** y cada una deja **una opción elegida con su porqué**. Siguen las siete secciones del formato de Richards & Ford (*Fundamentals of Software Architecture*):
+
+- **Título.**
+- **Estado.**
+- **Contexto:** incluye las alternativas evaluadas y por qué se descartaron.
+- **Decisión:** incluye el porqué.
+- **Consecuencias:** las positivas (+) y negativas (−).
+- **Cumplimiento:** cómo se verifica.
+- **Notas:** autoras, fecha y relaciones.
+
+Los valores numéricos (tiempos límite, umbrales, cupos) son decisiones iniciales del equipo y se recalibran con datos del piloto. Las decisiones son parte del diseño académico, no evidencia de controles ya implementados.
 
 | ID | Decisión |
 | --- | --- |
-| ADR-001 | [Monolito modular con procesador separado](ADR-001_Monolito_modular_con_procesador_separado.md) |
+| ADR-001 | [Decisión de estilo de arquitectura](ADR-001_Monolito_modular_con_procesador_separado.md) |
 | ADR-002 | [Recepción persistente y procesamiento diferido](ADR-002_Recepcion_persistente_y_procesamiento_diferido.md) |
 | ADR-003 | [Adaptador RNDC con control de fallas y ritmo](ADR-003_Adaptador_RNDC_con_control_de_fallas.md) |
 | ADR-004 | [Autorización por persona, vehículo y operación](ADR-004_Autorizacion_por_empresa_y_operacion.md) |
