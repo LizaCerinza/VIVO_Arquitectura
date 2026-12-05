@@ -7,6 +7,8 @@ Los componentes son **módulos** del monolito, no servicios. La API valida y aut
 [Ampliar diagrama](imagenes/C3_Componentes_API.svg)
 
 ## Elementos
+Cada componente es un **módulo de Spring Modulith** (Java 21 + Spring Boot 3), con límites verificados por una prueba automática ([ADR-010](../../06_Decisiones_de_Arquitectura_ADR/ADR-010_Stack_tecnologico.md)).
+
 | Nombre | Tipo | Responsabilidad |
 | --- | --- | --- |
 | Recepción y conversación | Módulo | Recibe eventos de WhatsApp, descarta duplicados y conserva el progreso de la conversación. |

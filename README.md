@@ -22,7 +22,7 @@ VIVO está concebida como la plataforma de una futura empresa transportadora hab
 | 3 | [Escenarios de calidad](03_Escenarios_de_Atributos_de_Calidad/03_Escenarios_de_Atributos_de_Calidad.md) | Tres escenarios: los tres atributos de mayor prioridad |
 | 4 | [Tácticas y patrones](04_Tacticas_y_Patrones/04_Tacticas_y_Patrones.md) | Tácticas, patrones y compromisos |
 | 5 | [Diseño ADD y C4](05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) | Cinco iteraciones ADD, C4, estados y controles |
-| 6 | [Decisiones de arquitectura](06_Decisiones_de_Arquitectura_ADR/06_Decisiones_de_Arquitectura_ADR.md) | Nueve ADR con siete secciones |
+| 6 | [Decisiones de arquitectura](06_Decisiones_de_Arquitectura_ADR/06_Decisiones_de_Arquitectura_ADR.md) | Diez ADR con siete secciones |
 | 7 | [Análisis de riesgos](07_Analisis_de_Riesgos/07_Analisis_de_Riesgos.md) | 19 riesgos y sus tratamientos |
 | 8 | [Presentación de sustentación](08_Evaluacion_de_Arquitectura/presentacion/VIVO_Presentacion.html) | Presentación de 20 minutos para el comité y su [guion](08_Evaluacion_de_Arquitectura/presentacion/VIVO.md) |
 

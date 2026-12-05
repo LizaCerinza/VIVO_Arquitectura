@@ -7,6 +7,8 @@ El **planificador** toma los trabajos de la tabla de trabajos con bloqueo de fil
 [Ampliar diagrama](imagenes/C3_Componentes_Procesador_RNDC.svg)
 
 ## Elementos
+Cada componente es un **módulo de Spring Modulith** (Java 21 + Spring Boot 3), con límites verificados por una prueba automática ([ADR-010](../../06_Decisiones_de_Arquitectura_ADR/ADR-010_Stack_tecnologico.md)).
+
 | Nombre | Tipo | Responsabilidad |
 | --- | --- | --- |
 | Planificador de trabajos | Módulo de control | Toma trabajos con bloqueo de fila, aplica cupos y prioridad por clase. |

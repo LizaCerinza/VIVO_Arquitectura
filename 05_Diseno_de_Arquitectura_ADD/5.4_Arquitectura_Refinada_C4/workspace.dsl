@@ -1,4 +1,4 @@
-workspace "VIVO" "Arquitectura de VIVO: monolito modular + worker con tabla de trabajos en la BD (ADR-001, ADR-002), desplegada en AWS." {
+workspace "VIVO" "Arquitectura de VIVO: monolito modular + worker con tabla de trabajos en la BD (ADR-001, ADR-002), con Java 21 + Spring Boot (ADR-010), desplegada en AWS." {
 
   !identifiers hierarchical
 
@@ -18,29 +18,29 @@ workspace "VIVO" "Arquitectura de VIVO: monolito modular + worker con tabla de t
 
       gateway = container "Gateway" "Verifica firma de WhatsApp, TLS, autenticación y límites de uso." "API Gateway + WAF" "Control"
 
-      consola = container "Consola operativa" "Revisión de excepciones, seguimiento y configuración." "SPA web" "Web"
+      consola = container "Consola operativa" "Revisión de excepciones, seguimiento y configuración." "React + TypeScript (SPA)" "Web"
 
-      api = container "API de recepción y gestión" "Monolito modular: recibe, valida, guarda solicitud y trabajo en una transacción y responde de inmediato." "Aplicación web (contenedor)" {
-        recepcion = component "Recepción y conversación" "Recibe eventos de WhatsApp, descarta duplicados y conserva el progreso de la conversación." "Módulo"
-        identidad = component "Identidad y vinculación" "Personas, vehículos, vínculos y vigencia; MFA en la consola." "Módulo" "Control"
-        validacion = component "Validación y autorización" "Autorización por recurso y reglas versionadas compartidas con el worker." "Módulo" "Control"
-        solicitudes = component "Gestión de solicitudes" "Estado de la solicitud, identidad de la operación y registro del trabajo pendiente." "Módulo"
-        documental = component "Gestión documental" "Metadatos, candidatos y enlaces temporales a documentos." "Módulo"
-        auditoria = component "Auditoría" "Bitácora de solo agregado de decisiones y cambios." "Módulo" "Control"
+      api = container "API de recepción y gestión" "Monolito modular: recibe, valida, guarda solicitud y trabajo en una transacción y responde de inmediato." "Java 21 · Spring Boot 3 · Spring Modulith (modo API)" {
+        recepcion = component "Recepción y conversación" "Recibe eventos de WhatsApp, descarta duplicados y conserva el progreso de la conversación." "Módulo Spring Modulith"
+        identidad = component "Identidad y vinculación" "Personas, vehículos, vínculos y vigencia; MFA en la consola." "Módulo · Spring Security" "Control"
+        validacion = component "Validación y autorización" "Autorización por recurso y reglas versionadas compartidas con el worker." "Módulo · Spring Security" "Control"
+        solicitudes = component "Gestión de solicitudes" "Estado de la solicitud, identidad de la operación y registro del trabajo pendiente." "Módulo Spring Modulith"
+        documental = component "Gestión documental" "Metadatos, candidatos y enlaces temporales a documentos." "Módulo Spring Modulith"
+        auditoria = component "Auditoría" "Bitácora de solo agregado de decisiones y cambios." "Módulo Spring Modulith" "Control"
       }
 
-      worker = container "Worker" "Toma trabajos de la tabla de trabajos y hace lo lento o externo: descarga, extracción, trámite, conciliación y avisos." "Proceso de fondo (contenedor)" {
-        planificador = component "Planificador de trabajos" "Toma trabajos con bloqueo de fila (SKIP LOCKED), aplica cupos y prioridad por clase." "Módulo" "Control"
-        procesar_docs = component "Procesamiento documental" "Descarga, pone en cuarentena, analiza y extrae candidatos; nunca autoriza." "Módulo"
-        orquestador = component "Orquestador de trámite" "Revalida permiso, versión y habilitación; registra el intento antes de llamar." "Módulo" "Control"
-        adaptador = component "Adaptador RNDC" "Capa anticorrupción: tiempo límite, Circuit Breaker, límite de ritmo y simulador." "Módulo"
-        conciliador = component "Conciliador" "Verifica resultados inciertos con el RNDC antes de recrear; deriva a revisión." "Módulo" "Control"
-        notificador = component "Notificador" "Entrega resultados al destinatario verificado." "Módulo"
+      worker = container "Worker" "Toma trabajos de la tabla de trabajos y hace lo lento o externo: descarga, extracción, trámite, conciliación y avisos." "Java 21 · Spring Boot 3 (misma imagen, modo worker)" {
+        planificador = component "Planificador de trabajos" "Toma trabajos con bloqueo de fila (SKIP LOCKED), aplica cupos y prioridad por clase." "Módulo · Spring JDBC" "Control"
+        procesar_docs = component "Procesamiento documental" "Descarga, pone en cuarentena, analiza y extrae candidatos; nunca autoriza." "Módulo Spring Modulith"
+        orquestador = component "Orquestador de trámite" "Revalida permiso, versión y habilitación; registra el intento antes de llamar." "Módulo Spring Modulith" "Control"
+        adaptador = component "Adaptador RNDC" "Capa anticorrupción: tiempo límite, Circuit Breaker, límite de ritmo y simulador." "Módulo · Resilience4j"
+        conciliador = component "Conciliador" "Verifica resultados inciertos con el RNDC antes de recrear; deriva a revisión." "Módulo Spring Modulith" "Control"
+        notificador = component "Notificador" "Entrega resultados al destinatario verificado." "Módulo Spring Modulith"
       }
 
-      bd = container "Base de datos" "Estado, intentos, evidencia, bitácora y tabla de trabajos (misma transacción)." "PostgreSQL" "Database"
-      docs = container "Almacén documental" "Documentos privados y cifrados; acceso con enlaces temporales." "Almacén de objetos" "Storage"
-      monitor = container "Monitor y alertas" "Métricas, trazas y alertas sin datos personales." "Observabilidad" "Control"
+      bd = container "Base de datos" "Estado, intentos, evidencia, bitácora y tabla de trabajos (misma transacción)." "PostgreSQL 16" "Database"
+      docs = container "Almacén documental" "Documentos privados y cifrados; acceso con enlaces temporales." "Amazon S3" "Storage"
+      monitor = container "Monitor y alertas" "Métricas, trazas y alertas sin datos personales." "OpenTelemetry + CloudWatch" "Control"
     }
 
     # ---------- Relaciones de contexto y contenedores ----------

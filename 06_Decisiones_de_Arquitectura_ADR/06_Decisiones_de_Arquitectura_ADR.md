@@ -1,6 +1,6 @@
 # 6. Decisiones de arquitectura (ADR)
 
-Las nueve decisiones están **aprobadas** y cada una deja **una opción elegida con su porqué**. Siguen las siete secciones del formato de ADR:
+Las diez decisiones están **aprobadas** y cada una deja **una opción elegida con su porqué**. Siguen las siete secciones del formato de ADR:
 
 - **Título.**
 - **Estado.**
@@ -23,6 +23,7 @@ Los valores numéricos (tiempos límite, umbrales, cupos) son decisiones inicial
 | ADR-007 | [Almacenamiento seguro y ciclo de vida documental](ADR-007_Almacenamiento_seguro_de_documentos.md) |
 | ADR-008 | [Recuperación con conciliación previa al trámite](ADR-008_Recuperacion_con_conciliacion.md) |
 | ADR-009 | [Aislamiento y prioridad de trabajos de fondo](ADR-009_Aislamiento_de_trabajos.md) |
+| ADR-010 | [Stack tecnológico de la API, el worker y la consola](ADR-010_Stack_tecnologico.md) |
 
 ---
 [Volver al índice general](../README.md)

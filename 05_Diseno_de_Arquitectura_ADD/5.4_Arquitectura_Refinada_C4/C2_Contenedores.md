@@ -7,15 +7,17 @@ VIVO es un **monolito modular** (ADR-001) que se ejecuta en **dos procesos**: la
 [Ampliar diagrama](imagenes/C2_Contenedores.svg)
 
 ## Elementos
+La tecnología de cada contenedor se decide en el [ADR-010](../../06_Decisiones_de_Arquitectura_ADR/ADR-010_Stack_tecnologico.md). La API y el worker son **la misma imagen** de Java + Spring Boot, que arranca en modo API o en modo worker.
+
 | Nombre | Tecnología | Responsabilidad |
 | --- | --- | --- |
 | Gateway | API Gateway + WAF | Verifica firma de WhatsApp, TLS, autenticación y límites de uso. |
-| Consola operativa | SPA web | Revisión de excepciones, seguimiento y configuración. |
-| API de recepción y gestión | Aplicación web (contenedor) | Recibe, valida, guarda solicitud y trabajo en una transacción y responde de inmediato. |
-| Worker | Proceso de fondo (contenedor) | Toma trabajos de la tabla de trabajos: descarga, extracción, trámite, conciliación y avisos. |
-| Base de datos | PostgreSQL | Estado, intentos, evidencia, bitácora y tabla de trabajos. |
-| Almacén documental | Almacén de objetos | Documentos privados y cifrados; acceso con enlaces temporales. |
-| Monitor y alertas | Observabilidad | Métricas, trazas y alertas sin datos personales. |
+| Consola operativa | React + TypeScript (SPA) | Revisión de excepciones, seguimiento y configuración. |
+| API de recepción y gestión | Java 21 · Spring Boot 3 · Spring Modulith (modo API) | Recibe, valida, guarda solicitud y trabajo en una transacción y responde de inmediato. |
+| Worker | Java 21 · Spring Boot 3 (misma imagen, modo worker) | Toma trabajos de la tabla de trabajos: descarga, extracción, trámite, conciliación y avisos. |
+| Base de datos | PostgreSQL 16 | Estado, intentos, evidencia, bitácora y tabla de trabajos. |
+| Almacén documental | Amazon S3 | Documentos privados y cifrados; acceso con enlaces temporales. |
+| Monitor y alertas | OpenTelemetry + CloudWatch | Métricas, trazas y alertas sin datos personales. |
 
 ## Relaciones
 | Origen | Destino | Interacción | Interfaz |
