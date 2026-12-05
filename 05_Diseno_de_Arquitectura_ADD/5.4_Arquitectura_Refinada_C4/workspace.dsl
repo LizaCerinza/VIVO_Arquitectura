@@ -280,6 +280,6 @@ workspace "VIVO" "Arquitectura de VIVO: monolito modular + worker con tabla de t
       }
     }
 
-    themes https://static.structurizr.com/themes/amazon-web-services-2023.01.31/theme.json
+    themes https://cdn.jsdelivr.net/gh/structurizr/themes@master/amazon-web-services-2023.01.31/theme.json
   }
 }

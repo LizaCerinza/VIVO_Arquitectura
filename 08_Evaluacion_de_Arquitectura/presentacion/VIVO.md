@@ -2,7 +2,7 @@
 
 **Liza Cerinza · Valentina Luna | PUJ Cali | Arquitectura de Software | Eduard Correa**
 
-13 diapositivas · 20 minutos, en las cinco partes que pide el enunciado. Abrir [presentación HTML](VIVO_Presentacion.html).
+14 diapositivas · 20 minutos, en las cinco partes que pide el enunciado. Abrir [presentación HTML](VIVO_Presentacion.html).
 
 ## 01. VIVO · 0:45
 Arquitectura para la expedición de manifiestos electrónicos de carga.
@@ -39,31 +39,36 @@ Tres situaciones críticas, con respuesta medible.
 
 ## Parte 3 · Diseño de arquitectura (C4)
 
-Las cuatro vistas (C1, C2 y los dos C3) son diagramas de Structurizr. Si se necesita ampliar un detalle, abrirlos en vivo en [Structurizr](https://playground.structurizr.com) con el código de [workspace.dsl](https://github.com/LizaCerinza/VIVO_Arquitectura/blob/main/05_Diseno_de_Arquitectura_ADD/5.4_Arquitectura_Refinada_C4/workspace.dsl).
+Las cinco vistas (C1, C2, los dos C3 y el despliegue en AWS) son diagramas de Structurizr. Si se necesita ampliar un detalle, abrirlos en vivo en [Structurizr](https://playground.structurizr.com) con el código de [workspace.dsl](https://github.com/LizaCerinza/VIVO_Arquitectura/blob/main/05_Diseno_de_Arquitectura_ADD/5.4_Arquitectura_Refinada_C4/workspace.dsl).
 
 ### 07. C4 · Contexto · 1:00
 VIVO entre el conductor, WhatsApp y el RNDC.
 
 **Guion:** Mostrar el límite del sistema. El RNDC es la autoridad oficial; la extracción solo propone datos. Los operadores revisan excepciones y cumplimiento configura reglas.
 
-### 08. C4 · Contenedores · 1:45
+### 08. C4 · Contenedores · 1:30
 Una entrada independiente del trámite oficial.
 
-**Guion:** Recorrer gateway, consola, API, base de datos con la tabla de trabajos, almacén documental, worker y monitor. La API confirma solo después del commit y nunca llama al RNDC. Mencionar que se despliega en AWS con servicios administrados.
+**Guion:** Recorrer gateway, consola, API, base de datos con la tabla de trabajos, almacén documental, worker y monitor. La API confirma solo después del commit y nunca llama al RNDC.
 
-### 09. C4 · Componentes de la API · 1:30
+### 09. C4 · Componentes de la API · 1:15
 La API recibe, autoriza y guarda; nunca llama al RNDC.
 
 **Guion:** Recorrer recepción, identidad, validación y autorización, solicitudes, gestión documental y auditoría. La autorización usa reglas versionadas compartidas con el worker.
 
-### 10. C4 · Componentes del worker · 1:30
+### 10. C4 · Componentes del worker · 1:15
 El worker hace lo lento y lo externo.
 
 **Guion:** El planificador toma trabajos con SKIP LOCKED y aplica cupos. El procesamiento documental no autoriza. El orquestador revalida y registra el intento; el adaptador protege con Circuit Breaker. Ante un tiempo límite, el conciliador consulta: nunca se vuelve a crear a ciegas.
 
+### 11. Despliegue en AWS · 1:00
+Servicios administrados en sa-east-1 (São Paulo).
+
+**Guion:** El mismo modelo de Structurizr, con los íconos de AWS. WAF y API Gateway en el borde; ALB y ECS on Fargate con dos tareas de la API y el worker en la VPC; RDS PostgreSQL Multi-AZ con la tabla de trabajos; S3 para documentos, Textract, CloudWatch, Secrets Manager, KMS y AWS Backup.
+
 ## Parte 4 · Decisiones de arquitectura (ADR)
 
-### 11. ADR-001 a ADR-004 · 2:45
+### 12. ADR-001 a ADR-004 · 2:30
 Cuatro decisiones que definen la arquitectura.
 
 **Guion:** Para cada ADR, decir la decisión, el porqué y qué se descartó:
@@ -74,14 +79,14 @@ Cuatro decisiones que definen la arquitectura.
 
 ## Parte 5 · Análisis de riesgo
 
-### 12. Riesgos y mitigaciones · 2:15
+### 13. Riesgos y mitigaciones · 2:15
 Los controles propuestos no eliminan el riesgo por sí solos.
 
 **Guion:** Presentar la matriz: 19 riesgos, 18 altos y 1 medio, con valoración inicial. Explicar los de mayor exposición (operar sin habilitación y duplicación en el RNDC) y su mitigación. Cada riesgo tiene responsable, prueba y ADR asociado.
 
 ## Cierre
 
-### 13. Conclusiones · 1:15
+### 14. Conclusiones · 1:15
 Una arquitectura trazable, con decisiones concretas.
 
 **Guion:** Cerrar con el diseño: monolito modular con worker, desplegado en AWS. Mostrar el ejemplo de trazabilidad MN-04 → D-01/EC-01 → conciliador → ADR-005 → R-02. Antes de producción: habilitación, contrato RNDC y pruebas.
