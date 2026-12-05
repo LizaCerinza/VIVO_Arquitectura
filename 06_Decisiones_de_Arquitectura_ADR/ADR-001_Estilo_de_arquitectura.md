@@ -25,7 +25,7 @@ Adoptamos un **monolito modular**: una sola aplicación, dividida en **módulos 
 
 **Por qué:** es el estilo que cumple D-01 con **transacciones locales** y tiene el **menor costo de operación** para un equipo de pocas personas. La arquitectura basada en servicios y los microservicios resolverían problemas de escala y de autonomía de equipos que VIVO todavía no tiene, a cambio de despliegues, llamadas de red y consistencia distribuida que el equipo no podría sostener. Si el sistema crece, los módulos con límites claros permiten pasar primero a la alternativa (b).
 
-Cómo se ejecuta el trabajo lento o que depende de terceros (el procesador de fondo) es una decisión aparte: ver ADR-002.
+Cómo se ejecuta el trabajo lento o que depende de terceros (el worker) es una decisión aparte: ver ADR-002.
 
 ## Consecuencias
 - (+) Pocos despliegues y una sola base de datos.

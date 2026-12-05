@@ -41,7 +41,7 @@ with Diagram("VIVO · Despliegue en AWS (sa-east-1)", filename="imagenes/Desplie
                 with Cluster("ECS on Fargate"):
                     with Cluster("Zona A"):
                         api_a = ElasticContainerServiceService("API · tarea 1")
-                        worker = Fargate("Procesador de fondo")
+                        worker = Fargate("Worker")
                     with Cluster("Zona B"):
                         api_b = ElasticContainerServiceService("API · tarea 2")
 

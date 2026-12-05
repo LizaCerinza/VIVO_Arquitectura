@@ -1,8 +1,8 @@
-# C4 · Nivel 3 · Procesador de fondo
+# C4 · Nivel 3 · Worker
 
 El **planificador** toma los trabajos de la tabla de trabajos con bloqueo de fila (`FOR UPDATE SKIP LOCKED`) y los reparte con cupos y prioridad por clase (ADR-009). El **orquestador** revalida antes de cada trámite y el **conciliador** verifica los resultados inciertos antes de recrear (ADR-005). Todo acceso al RNDC pasa por el **adaptador** (ADR-003).
 
-![C4 · Nivel 3 · Procesador de fondo](imagenes/C3_Componentes_Procesador_RNDC.svg)
+![C4 · Nivel 3 · Worker](imagenes/C3_Componentes_Procesador_RNDC.svg)
 
 [Ampliar diagrama](imagenes/C3_Componentes_Procesador_RNDC.svg)
 

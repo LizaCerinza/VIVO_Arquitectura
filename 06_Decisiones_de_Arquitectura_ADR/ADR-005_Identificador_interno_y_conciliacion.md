@@ -37,7 +37,7 @@ El error más costoso de VIVO es **expedir dos veces la misma operación** o rep
 - (−) Una sola consulta negativa no basta si el RNDC no es consistente de inmediato: puede requerir una segunda verificación.
 
 ## Cumplimiento
-- **Pruebas con el simulador**: respuesta perdida, concurrencia, caída del procesador de fondo, dos solicitudes del mismo viaje y restauración. Metas: 0 duplicados y 0 estados oficiales sin evidencia.
+- **Pruebas con el simulador**: respuesta perdida, concurrencia, caída del worker, dos solicitudes del mismo viaje y restauración. Metas: 0 duplicados y 0 estados oficiales sin evidencia.
 - **Restricción de unicidad** en la base de datos por identidad de operación y etapa.
 
 ## Notas

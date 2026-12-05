@@ -13,11 +13,11 @@
 | T1 | Detección de excepciones (tiempo límite) | Detectar | Clase | Adaptador RNDC | Detecta la omisión del RNDC y clasifica el resultado → activa el modo degradado | Un tiempo límite corto aumenta los resultados inciertos (EC-01). |
 | T2 | Monitor de condiciones | Detectar | Clase | Monitor | Mide errores, latencia y edad de los pendientes → alerta ≤ 5 min | Falsas alarmas. |
 | T3 | Ping/eco | Detectar | Clase | Monitor → RNDC | Sonda autorizada que indica cuándo vuelve el RNDC → reanudación ≤ 15 min | Consumo; respetar los límites del RNDC (RT-04). |
-| T4 | Degradación controlada | Recuperar | Clase | API y procesador de fondo | Sigue recibiendo e informa «pendiente» → 0 eventos perdidos y p95 ≤ 3 s | No expide de inmediato. |
-| T5 | Reintento acotado con espera creciente | Recuperar | Clase | Procesador de fondo | Reanuda solo trabajos elegibles, sin repetir creaciones inciertas → reanudación ≤ 15 min | Más espera. |
+| T4 | Degradación controlada | Recuperar | Clase | API y worker | Sigue recibiendo e informa «pendiente» → 0 eventos perdidos y p95 ≤ 3 s | No expide de inmediato. |
+| T5 | Reintento acotado con espera creciente | Recuperar | Clase | Worker | Reanuda solo trabajos elegibles, sin repetir creaciones inciertas → reanudación ≤ 15 min | Más espera. |
 | T6 | Transacciones | Prevenir | Clase | Base de datos | Persiste el evento y su trabajo antes de confirmar → 0 eventos aceptados perdidos | Contención y dependencia de la base de datos. |
 | P1 | Circuit Breaker | Patrón | Clase | Adaptador RNDC | Deja de llamar al RNDC caído y prueba la recuperación solo de forma segura → mantiene el modo degradado | Calibrar umbrales. |
-| P2 | Queue-Based Load Leveling | Patrón | Literatura de patrones | Trabajos y procesador de fondo | Acumula los pendientes y absorbe las ráfagas → p95 ≤ 3 s y 0 perdidos | Consistencia eventual y atraso. |
+| P2 | Queue-Based Load Leveling | Patrón | Literatura de patrones | Trabajos y worker | Acumula los pendientes y absorbe las ráfagas → p95 ≤ 3 s y 0 perdidos | Consistencia eventual y atraso. |
 | P3 | Repuesto redundante (activo) | Patrón | Clase | Gateway y API | Instancias sin estado duplicadas: la recepción no depende de una sola → objetivo ≥ 99,5 % | Costo adicional. |
 
 Los IDs son locales al escenario. Consultar [escenarios](../03_Escenarios_de_Atributos_de_Calidad/03_Escenarios_de_Atributos_de_Calidad.md).

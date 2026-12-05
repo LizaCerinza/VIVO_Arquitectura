@@ -11,7 +11,7 @@ Pontificia Universidad Javeriana Cali · Maestría en Ingeniería de Software ·
 
 ## Propuesta de arquitectura
 
-VIVO está concebida como la plataforma de una futura empresa transportadora habilitada. Recibe solicitudes y documentos por WhatsApp, verifica identidad, vinculación y condiciones de la operación, y separa el ingreso del trámite oficial ante el RNDC. El diseño adopta un monolito modular y un procesador de fondo independiente. Su prioridad es evitar expediciones duplicadas o no autorizadas y conservar información aun cuando una integración externa falle.
+VIVO está concebida como la plataforma de una futura empresa transportadora habilitada. Recibe solicitudes y documentos por WhatsApp, verifica identidad, vinculación y condiciones de la operación, y separa el ingreso del trámite oficial ante el RNDC. El diseño adopta un monolito modular y un worker independiente. Su prioridad es evitar expediciones duplicadas o no autorizadas y conservar información aun cuando una integración externa falle.
 
 ## Entregables del curso
 

@@ -49,15 +49,15 @@ VIVO entre el conductor, WhatsApp y el RNDC.
 ### 08. C4 · Contenedores · 1:45
 Una entrada independiente del trámite oficial.
 
-**Guion:** Recorrer gateway, consola, API, base de datos con la tabla de trabajos, almacén documental, procesador de fondo y monitor. La API confirma solo después del commit y nunca llama al RNDC. Mencionar que se despliega en AWS con servicios administrados.
+**Guion:** Recorrer gateway, consola, API, base de datos con la tabla de trabajos, almacén documental, worker y monitor. La API confirma solo después del commit y nunca llama al RNDC. Mencionar que se despliega en AWS con servicios administrados.
 
 ### 09. C4 · Componentes de la API · 1:30
 La API recibe, autoriza y guarda; nunca llama al RNDC.
 
-**Guion:** Recorrer recepción, identidad, validación y autorización, solicitudes, gestión documental y auditoría. La autorización usa reglas versionadas compartidas con el procesador de fondo.
+**Guion:** Recorrer recepción, identidad, validación y autorización, solicitudes, gestión documental y auditoría. La autorización usa reglas versionadas compartidas con el worker.
 
-### 10. C4 · Componentes del procesador de fondo · 1:30
-El procesador hace lo lento y lo externo.
+### 10. C4 · Componentes del worker · 1:30
+El worker hace lo lento y lo externo.
 
 **Guion:** El planificador toma trabajos con SKIP LOCKED y aplica cupos. El procesamiento documental no autoriza. El orquestador revalida y registra el intento; el adaptador protege con Circuit Breaker. Ante un tiempo límite, el conciliador consulta: nunca se vuelve a crear a ciegas.
 
@@ -68,9 +68,9 @@ Cuatro decisiones que definen la arquitectura.
 
 **Guion:** Para cada ADR, decir la decisión, el porqué y qué se descartó:
 - **ADR-001:** monolito modular; se descartan basada en servicios (por ahora) y microservicios.
-- **ADR-002:** procesador de fondo con tabla de trabajos; la recepción sigue con el RNDC caído.
+- **ADR-002:** worker con tabla de trabajos; la recepción sigue con el RNDC caído.
 - **ADR-003:** adaptador RNDC con tiempo límite, Circuit Breaker y límite de ritmo; nunca reintenta una creación incierta.
-- **ADR-004:** autorización por recurso en la API y otra vez en el procesador de fondo.
+- **ADR-004:** autorización por recurso en la API y otra vez en el worker.
 
 ## Parte 5 · Análisis de riesgo
 
@@ -84,7 +84,7 @@ Los controles propuestos no eliminan el riesgo por sí solos.
 ### 13. Conclusiones · 1:15
 Una arquitectura trazable, con decisiones concretas.
 
-**Guion:** Cerrar con el diseño: monolito modular con procesador de fondo, desplegado en AWS. Mostrar el ejemplo de trazabilidad MN-04 → D-01/EC-01 → conciliador → ADR-005 → R-02. Antes de producción: habilitación, contrato RNDC y pruebas.
+**Guion:** Cerrar con el diseño: monolito modular con worker, desplegado en AWS. Mostrar el ejemplo de trazabilidad MN-04 → D-01/EC-01 → conciliador → ADR-005 → R-02. Antes de producción: habilitación, contrato RNDC y pruebas.
 
 ---
 [Índice general](../../README.md)

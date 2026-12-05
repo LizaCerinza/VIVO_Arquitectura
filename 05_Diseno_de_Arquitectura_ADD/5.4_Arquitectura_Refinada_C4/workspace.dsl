@@ -1,4 +1,4 @@
-workspace "VIVO" "Arquitectura de VIVO: monolito modular + procesador de fondo con tabla de trabajos en la BD (ADR-001, ADR-002), desplegada en AWS." {
+workspace "VIVO" "Arquitectura de VIVO: monolito modular + worker con tabla de trabajos en la BD (ADR-001, ADR-002), desplegada en AWS." {
 
   !identifiers hierarchical
 
@@ -23,13 +23,13 @@ workspace "VIVO" "Arquitectura de VIVO: monolito modular + procesador de fondo c
       api = container "API de recepción y gestión" "Monolito modular: recibe, valida, guarda solicitud y trabajo en una transacción y responde de inmediato." "Aplicación web (contenedor)" {
         recepcion = component "Recepción y conversación" "Recibe eventos de WhatsApp, descarta duplicados y conserva el progreso de la conversación." "Módulo"
         identidad = component "Identidad y vinculación" "Personas, vehículos, vínculos y vigencia; MFA en la consola." "Módulo" "Control"
-        validacion = component "Validación y autorización" "Autorización por recurso y reglas versionadas compartidas con el procesador." "Módulo" "Control"
+        validacion = component "Validación y autorización" "Autorización por recurso y reglas versionadas compartidas con el worker." "Módulo" "Control"
         solicitudes = component "Gestión de solicitudes" "Estado de la solicitud, identidad de la operación y registro del trabajo pendiente." "Módulo"
         documental = component "Gestión documental" "Metadatos, candidatos y enlaces temporales a documentos." "Módulo"
         auditoria = component "Auditoría" "Bitácora de solo agregado de decisiones y cambios." "Módulo" "Control"
       }
 
-      worker = container "Procesador de fondo" "Toma trabajos de la tabla de trabajos y hace lo lento o externo: descarga, extracción, trámite, conciliación y avisos." "Proceso de fondo (contenedor)" {
+      worker = container "Worker" "Toma trabajos de la tabla de trabajos y hace lo lento o externo: descarga, extracción, trámite, conciliación y avisos." "Proceso de fondo (contenedor)" {
         planificador = component "Planificador de trabajos" "Toma trabajos con bloqueo de fila (SKIP LOCKED), aplica cupos y prioridad por clase." "Módulo" "Control"
         procesar_docs = component "Procesamiento documental" "Descarga, pone en cuarentena, analiza y extrae candidatos; nunca autoriza." "Módulo"
         orquestador = component "Orquestador de trámite" "Revalida permiso, versión y habilitación; registra el intento antes de llamar." "Módulo" "Control"
@@ -77,7 +77,7 @@ workspace "VIVO" "Arquitectura de VIVO: monolito modular + procesador de fondo c
     vivo.api.documental -> vivo.docs "Genera enlaces temporales" "API privada"
     vivo.api.auditoria -> vivo.bd "Agrega a la bitácora" "SQL"
 
-    # ---------- Componentes del procesador de fondo ----------
+    # ---------- Componentes del worker ----------
     vivo.worker.planificador -> vivo.bd "Toma trabajos (FOR UPDATE SKIP LOCKED)" "SQL"
     vivo.worker.planificador -> vivo.worker.procesar_docs "Asigna descargas y extracción" "Interna"
     vivo.worker.planificador -> vivo.worker.orquestador "Asigna trámite" "Interna"
@@ -126,7 +126,7 @@ workspace "VIVO" "Arquitectura de VIVO: monolito modular + procesador de fondo c
               servicioApi = deploymentNode "Servicio API" "" "2 tareas, una por zona" "Amazon Web Services - Elastic Container Service" 2 {
                 apiInst = containerInstance vivo.api
               }
-              servicioProcesador = deploymentNode "Servicio Procesador de fondo" "" "Tarea con reinicio automático" "Amazon Web Services - Elastic Container Service" {
+              servicioProcesador = deploymentNode "Servicio Worker" "" "Tarea con reinicio automático" "Amazon Web Services - Elastic Container Service" {
                 workerInst = containerInstance vivo.worker
               }
             }
@@ -181,7 +181,7 @@ workspace "VIVO" "Arquitectura de VIVO: monolito modular + procesador de fondo c
       autoLayout tb 300 200
     }
 
-    component vivo.worker "C3_Componentes_Procesador_RNDC" "C4 · Nivel 3 · Componentes del procesador de fondo" {
+    component vivo.worker "C3_Componentes_Procesador_RNDC" "C4 · Nivel 3 · Componentes del worker" {
       include *
       autoLayout tb 300 200
     }

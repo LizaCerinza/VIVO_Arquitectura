@@ -12,9 +12,9 @@ Flujo principal de VIVO, de punta a punta. Los pasos numerados son los mismos de
 3. El gateway pasa la entrada verificada a la **API**.
 4. La API guarda la **solicitud y su trabajo pendiente en una sola transacción**. Solo después del *commit* responde «recibido, en proceso». La API **nunca llama al RNDC**, así que la recepción sigue aunque el RNDC esté caído.
 
-**Procesamiento diferido (procesador de fondo).**
+**Procesamiento diferido (worker).**
 
-5. El **procesador de fondo** toma el trabajo con bloqueo de fila (`SKIP LOCKED`), así dos hilos nunca toman el mismo (ADR-002, ADR-009).
+5. El **worker** toma el trabajo con bloqueo de fila (`SKIP LOCKED`), así dos hilos nunca toman el mismo (ADR-002, ADR-009).
 6. Descarga los documentos antes de que venza el enlace temporal de WhatsApp.
 7. Los guarda cifrados en el **almacén documental** (ADR-007).
 8. Pide a la **extracción** candidatos de datos; los candidatos no autorizan nada por sí solos (ADR-006).

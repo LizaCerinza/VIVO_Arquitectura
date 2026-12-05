@@ -11,7 +11,7 @@ Los componentes son **módulos** del monolito, no servicios. La API valida y aut
 | --- | --- | --- |
 | Recepción y conversación | Módulo | Recibe eventos de WhatsApp, descarta duplicados y conserva el progreso de la conversación. |
 | Identidad y vinculación | Módulo de control | Personas, vehículos, vínculos y vigencia; MFA en la consola. |
-| Validación y autorización | Módulo de control | Autorización por recurso y reglas versionadas compartidas con el procesador. |
+| Validación y autorización | Módulo de control | Autorización por recurso y reglas versionadas compartidas con el worker. |
 | Gestión de solicitudes | Módulo | Estado de la solicitud, identidad de la operación y registro del trabajo pendiente. |
 | Gestión documental | Módulo | Metadatos, candidatos y enlaces temporales a documentos. |
 | Auditoría | Módulo de control | Bitácora de solo agregado de decisiones y cambios. |

@@ -1,5 +1,5 @@
 // Genera los diagramas de escenarios de atributos de calidad con la estructura de la figura vista en clase
-// (Bass, Clements & Kazman, Software Architecture in Practice): Fuente -> Estímulo -> Artefacto (Ambiente) -> Respuesta -> Medida,
+// Estructura del escenario: Fuente -> Estímulo -> Artefacto (Ambiente) -> Respuesta -> Medida,
 // con un color por parte y las partes numeradas 1-6 como en la diapositiva.
 // Uso: node generar_escenarios.js
 const fs = require('fs');
@@ -143,7 +143,7 @@ const escenarios = [
     ambiente: 'Operación normal, con el RNDC respondiendo lento y una expedición autorizada en curso',
     respuesta: 'Marca el intento como incierto\nNo crea otra expedición de la misma operación\nVerifica el resultado con el RNDC\nRegistra la evidencia o pasa el caso a revisión',
     medida: '0 duplicados\n0 estados «Emitida» sin evidencia\n100 % de intentos auditados\nAsignar a conciliación o revisión ≤ 30 min',
-    pie: 'VIVO · Punto 3 · Estructura de escenario de atributo de calidad (Bass, Clements & Kazman)',
+    pie: 'VIVO · Punto 3 · Estructura de escenario de atributo de calidad',
   },
   {
     archivo: 'EC-02_Seguridad.svg', id: 'EC-02', color: '#E0A526',
@@ -155,7 +155,7 @@ const escenarios = [
     ambiente: 'Operación normal, con usuarios de permisos distintos y trabajos en espera',
     respuesta: 'Deniega sin revelar datos\nAudita el intento\nRevalida el permiso antes de cualquier acción\nAlerta ante abuso',
     medida: '100 % de casos negativos bloqueados y auditados\n0 datos ajenos expuestos\n0 llamadas oficiales no autorizadas\nAlerta ≤ 5 min tras 3 intentos',
-    pie: 'VIVO · Punto 3 · Estructura de escenario de atributo de calidad (Bass, Clements & Kazman)',
+    pie: 'VIVO · Punto 3 · Estructura de escenario de atributo de calidad',
   },
   {
     archivo: 'EC-03_Disponibilidad.svg', id: 'EC-03', color: '#E0A526',
@@ -163,11 +163,11 @@ const escenarios = [
     subtitulo: 'Driver D-03 · Prioridad 3 · MN-01, RF-04/05/14/22',
     fuente: 'Externa: RNDC, servicio oficial del Ministerio de Transporte',
     estimulo: 'Falla por omisión: el RNDC no responde durante 30 minutos',
-    artefacto: 'Recepción, persistencia y procesador de fondo',
+    artefacto: 'Recepción, persistencia y worker',
     ambiente: 'Pico de diseño, con WhatsApp y el almacenamiento interno disponibles',
     respuesta: 'Sigue recibiendo en modo degradado\nPersiste los eventos aceptados\nMantiene los trámites pendientes y deja de llamar al RNDC\nAlerta\nReanuda solo trabajos elegibles, sin repetir creaciones inciertas',
     medida: '0 eventos aceptados perdidos\nRecepción interna ≤ 3 s (p95)\nAlerta ≤ 5 min\nIniciar reanudación ≤ 15 min tras la recuperación\nObjetivo mensual ≥ 99,5 %, medido aparte',
-    pie: 'VIVO · Punto 3 · Estructura de escenario de atributo de calidad (Bass, Clements & Kazman)',
+    pie: 'VIVO · Punto 3 · Estructura de escenario de atributo de calidad',
   },
 ];
 

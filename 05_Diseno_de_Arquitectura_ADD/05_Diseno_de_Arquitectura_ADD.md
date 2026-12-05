@@ -1,6 +1,6 @@
 # 5. Diseño de arquitectura (ADD)
 
-La arquitectura se construye de forma iterativa a partir de cinco drivers, funcionalidad primaria, restricciones y preocupaciones. VIVO adopta un monolito modular para la lógica principal y un procesador de fondo independiente. Se conservan transacciones locales, límites explícitos de módulos y adaptadores de integración.
+La arquitectura se construye de forma iterativa a partir de cinco drivers, funcionalidad primaria, restricciones y preocupaciones. VIVO adopta un monolito modular para la lógica principal y un worker independiente. Se conservan transacciones locales, límites explícitos de módulos y adaptadores de integración.
 
 | Sección | Documento |
 | --- | --- |
@@ -15,7 +15,7 @@ La arquitectura se construye de forma iterativa a partir de cinco drivers, funci
 
 [Ampliar diagrama](5.4_Arquitectura_Refinada_C4/imagenes/C2_Contenedores.svg)
 
-Los trabajos pendientes se guardan en una **tabla de trabajos en la misma base de datos** que la solicitud, en una sola transacción, y el procesador de fondo los toma de ahí (ADR-002). No hay broker. La vista de despliegue propone la infraestructura en **AWS** con servicios administrados.
+Los trabajos pendientes se guardan en una **tabla de trabajos en la misma base de datos** que la solicitud, en una sola transacción, y el worker los toma de ahí (ADR-002). No hay broker. La vista de despliegue propone la infraestructura en **AWS** con servicios administrados.
 
 ---
 [Volver al índice general](../README.md)

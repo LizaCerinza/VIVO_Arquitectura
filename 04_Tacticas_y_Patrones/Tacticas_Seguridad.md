@@ -12,7 +12,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | T1 | Identificar actores | Resistir | Clase | Identidad | Asocia el número a un usuario registrado y a sus vehículos y operaciones → base para revalidar el permiso | Alta y mantenimiento de datos. |
 | T2 | Autenticar actores | Resistir | Clase | Identidad y consola | Alta verificada, recuperación independiente y MFA en la consola → la identidad del intento es confiable | Fricción y soporte. |
-| T3 | Autorizar actores | Resistir | Clase | API y procesador de fondo | Revalida el permiso por actor, recurso, operación y vigencia antes de cualquier acción → 0 llamadas oficiales no autorizadas | Latencia; reglas compartidas entre API y procesador de fondo. |
+| T3 | Autorizar actores | Resistir | Clase | API y worker | Revalida el permiso por actor, recurso, operación y vigencia antes de cualquier acción → 0 llamadas oficiales no autorizadas | Latencia; reglas compartidas entre API y worker. |
 | T4 | Separar entidades | Resistir | Clase | Consultas y base de datos | Toda consulta filtra por el titular → 0 datos ajenos expuestos | Pruebas de aislamiento. |
 | T5 | Limitar la exposición | Resistir | Clase | API | Deniega con un mensaje genérico, sin confirmar si el recurso existe → 0 datos ajenos expuestos | Al usuario honesto le cuesta más entender el rechazo. |
 | T6 | Cifrar datos | Resistir | Clase | Base de datos y documentos | Protege los datos personales aunque otro control falle → 0 datos ajenos expuestos | Gestión de llaves. |

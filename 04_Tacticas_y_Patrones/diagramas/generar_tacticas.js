@@ -108,7 +108,7 @@ const pick = (...k) => Object.fromEntries(k.map(x => [x, CAT[x]]));
 const ec01 = {
   archivo: 'T_EC-01_Integridad_de_los_Datos.svg', id: 'EC-01', W: 1800, H: 720,
   titulo: 'Tácticas y patrones · Integridad ante resultado incierto de expedición',
-  subtitulo: 'Tácticas de prevenir/detectar/recuperar de Bass (clase) + patrones de integración (Hohpe & Woolf, Richardson, Microsoft)',
+  subtitulo: 'Tácticas de prevenir, detectar y recuperar + patrones de integración',
   cats: pick('prevenir', 'detectar', 'recuperar', 'patron'),
   zone: { x: 190, y: 128, w: 1370, h: 512 },
   nodes: [
@@ -144,7 +144,7 @@ const ec01 = {
 const ec02 = {
   archivo: 'T_EC-02_Seguridad.svg', id: 'EC-02', W: 1800, H: 740,
   titulo: 'Tácticas y patrones · Seguridad ante operación no autorizada',
-  subtitulo: 'Tácticas de seguridad de Bass (detectar, resistir, reaccionar, recuperar) y patrones de las diapositivas de clase',
+  subtitulo: 'Tácticas de seguridad (detectar, resistir, reaccionar y recuperar) + patrones',
   cats: pick('detectar', 'resistir', 'reaccionar', 'recuperar', 'patron'),
   zone: { x: 400, y: 128, w: 1125, h: 532 },
   nodes: [
@@ -181,7 +181,7 @@ const ec02 = {
 const ec03 = {
   archivo: 'T_EC-03_Disponibilidad.svg', id: 'EC-03', W: 1800, H: 720,
   titulo: 'Tácticas y patrones · Disponibilidad ante caída del RNDC',
-  subtitulo: 'Tácticas de detectar/recuperar/prevenir de Bass (clase) · Circuit Breaker y Repuesto redundante (clase) · Queue-Based Load Leveling (Microsoft)',
+  subtitulo: 'Tácticas de detectar, recuperar y prevenir · Circuit Breaker, Repuesto redundante y Queue-Based Load Leveling',
   cats: pick('detectar', 'recuperar', 'prevenir', 'patron'),
   zone: { x: 395, y: 128, w: 1165, h: 512 },
   nodes: [
@@ -190,7 +190,7 @@ const ec03 = {
     { id: 'api', kind: 'vivo', x: 420, y: 170, w: 210, h: 110, title: 'Gateway y API', sub: 'Responde sin esperar al RNDC' },
     { id: 'bd', kind: 'store', shape: 'db', x: 665, y: 165, w: 190, h: 120, title: 'Base de datos', sub: 'Evento + trabajo' },
     { id: 'trab', kind: 'store', shape: 'queue', x: 890, y: 170, w: 180, h: 110, title: 'Trabajos', sub: 'Pendientes' },
-    { id: 'proc', kind: 'vivo', x: 1105, y: 170, w: 190, h: 110, title: 'Procesador de fondo', sub: 'Trámite diferido' },
+    { id: 'proc', kind: 'vivo', x: 1105, y: 170, w: 190, h: 110, title: 'Worker', sub: 'Trámite diferido' },
     { id: 'ad', kind: 'vivo', x: 1330, y: 170, w: 210, h: 110, title: 'Adaptador RNDC', sub: 'Control de llamadas' },
     { id: 'rndc', kind: 'ext', x: 1590, y: 170, w: 190, h: 110, title: 'RNDC', sub: 'Sin respuesta 30 min' },
     { id: 'mon', kind: 'vivo', x: 1330, y: 520, w: 210, h: 100, title: 'Monitor', sub: 'Salud del RNDC y pendientes' },
