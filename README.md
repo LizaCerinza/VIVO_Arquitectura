@@ -24,12 +24,11 @@ VIVO está concebida como la plataforma de una futura empresa transportadora hab
 | 5 | [Diseño ADD y C4](05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) | Cinco iteraciones ADD, C4, estados y controles |
 | 6 | [Decisiones de arquitectura](06_Decisiones_de_Arquitectura_ADR/06_Decisiones_de_Arquitectura_ADR.md) | Nueve ADR con siete secciones |
 | 7 | [Análisis de riesgos](07_Analisis_de_Riesgos/07_Analisis_de_Riesgos.md) | 19 riesgos y sus tratamientos |
-| 8 | [Evaluación de arquitectura](08_Evaluacion_de_Arquitectura/08_Evaluacion_de_Arquitectura.md) | Evaluación por escenarios, árbol de utilidad, compromisos y plan de validación |
+| 8 | [Presentación de sustentación](08_Evaluacion_de_Arquitectura/presentacion/VIVO_Presentacion.html) | Presentación de 20 minutos para el comité y su [guion](08_Evaluacion_de_Arquitectura/presentacion/VIVO.md) |
 
 ## Lectura y sustentación
 
 - [Portal de documentación](index.html): abrir localmente en el navegador, sin conexión ni instalación.
-- [Presentación de sustentación](08_Evaluacion_de_Arquitectura/presentacion/VIVO_Presentacion.html): abrir localmente en el navegador.
-- [Guion de sustentación](08_Evaluacion_de_Arquitectura/presentacion/VIVO.md) · [Trazabilidad](TRAZABILIDAD.md) · [Referencias](REFERENCIAS.md) · [Especificaciones de implementación](specs/specs.md) · [Guía de diagramas](GUIA_DIAGRAMAS.md) · [Control de calidad documental](VALIDACION_DOCUMENTAL.md).
+- [Especificaciones de implementación](specs/specs.md): criterios de construcción alineados con los ADR.
 
-**Alcance académico:** entrega de diseño arquitectónico y evaluación documental. Las métricas son criterios de aceptación del diseño; su demostración corresponde a la implementación. El uso productivo exige habilitación de la transportadora, contratos y permisos RNDC verificados y controles operativos aprobados. La expedición es gratuita; los servicios comerciales adicionales quedan fuera del núcleo.
+**Alcance académico:** entrega de diseño arquitectónico. Las métricas son criterios de aceptación del diseño; su demostración corresponde a la implementación. El uso productivo exige habilitación de la transportadora, contratos y permisos RNDC verificados y controles operativos aprobados. La expedición es gratuita; los servicios comerciales adicionales quedan fuera del núcleo.

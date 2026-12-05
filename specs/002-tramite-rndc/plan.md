@@ -8,7 +8,7 @@
 4. Conciliar incertidumbre y restauración.
 5. Probar respuesta perdida y concurrencia.
 
-**Verificación:** VAL-02/05/06/11/15. Revisar [especificación](spec.md) y [tareas](tasks.md).
+**Verificación:** pruebas de respuesta perdida, duplicados y concurrencia, contrato RNDC simulado, operación duplicada y restauración con conciliación. Revisar [especificación](spec.md) y [tareas](tasks.md).
 
 ---
 [Volver al índice general](../../README.md)

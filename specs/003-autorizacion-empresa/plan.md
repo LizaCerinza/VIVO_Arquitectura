@@ -8,7 +8,7 @@
 4. Revalidar antes de cada acción.
 5. Probar revocación y permisos negativos.
 
-**Verificación:** VAL-03/07/09. Revisar [especificación](spec.md) y [tareas](tasks.md).
+**Verificación:** pruebas de permisos negativos, documentos sintéticos y versiones mixtas. Revisar [especificación](spec.md) y [tareas](tasks.md).
 
 ---
 [Volver al índice general](../../README.md)

@@ -36,7 +36,7 @@ Tras una restauración, VIVO se recupera **en dos fases**:
 - No garantiza pérdida cero de datos internos (RPO cero).
 
 ## Cumplimiento
-- **Prueba de restauración** (VAL-04/09/15): restaurar una copia anterior a operaciones ya registradas en el simulador y comprobar **cero recreaciones** de casos inciertos, evidencias completas y bloqueo hasta la aprobación.
+- **Prueba de restauración**: restaurar una copia anterior a operaciones ya registradas en el simulador y comprobar **cero recreaciones** de casos inciertos, evidencias completas y bloqueo hasta la aprobación.
 - **Métricas:** tiempo de recuperación de la recepción (RTO de recepción), tiempo de reactivación del trámite y pérdida máxima de datos (RPO). Los umbrales se acuerdan con el negocio.
 
 ## Notas

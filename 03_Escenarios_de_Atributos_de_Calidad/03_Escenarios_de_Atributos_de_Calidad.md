@@ -8,7 +8,6 @@ Cada escenario define fuente del estímulo, estímulo, artefacto, ambiente, resp
 | [EC-02 Seguridad](EC-02_Seguridad.md) | D-02 | Autorización vigente |
 | [EC-03 Disponibilidad](EC-03_Disponibilidad.md) | D-03 | Recepción durante falla externa |
 
-Ver [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
 
 ---
 [Volver al índice general](../README.md)

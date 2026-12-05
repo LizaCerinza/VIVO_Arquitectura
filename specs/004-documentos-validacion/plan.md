@@ -8,7 +8,7 @@
 4. Aplicar reglas y confirmación.
 5. Medir exactitud, expiración y carga.
 
-**Verificación:** VAL-03/04/07/12/14. Revisar [especificación](spec.md) y [tareas](tasks.md).
+**Verificación:** pruebas de permisos negativos, falla de BD o almacén, documentos sintéticos, extracción saturada y enlace vencido. Revisar [especificación](spec.md) y [tareas](tasks.md).
 
 ---
 [Volver al índice general](../../README.md)

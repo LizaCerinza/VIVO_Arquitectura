@@ -8,7 +8,7 @@
 4. Definir procedimiento manual autorizado.
 5. Probar reconstrucción y cierre.
 
-**Verificación:** VAL-06/10/13. Revisar [especificación](spec.md) y [tareas](tasks.md).
+**Verificación:** pruebas de contrato RNDC simulado, revisión de habilitación y reconstrucción de historia. Revisar [especificación](spec.md) y [tareas](tasks.md).
 
 ---
 [Volver al índice general](../../README.md)

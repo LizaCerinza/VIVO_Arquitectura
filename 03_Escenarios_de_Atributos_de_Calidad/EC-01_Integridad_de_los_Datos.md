@@ -17,7 +17,7 @@
 | Respuesta | Marca el intento como incierto, no crea otra expedición de la misma operación, verifica el resultado con el RNDC y registra la evidencia o pasa el caso a revisión. |
 | Medida de respuesta | 0 duplicados y 0 estados Emitida sin evidencia; 100% intentos auditados; asignar a conciliación/revisión ≤ 30 min. |
 
-**Validación:** VAL-02/05/06/11/15. Ver [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+**Validación:** pruebas de respuesta perdida, duplicados y concurrencia, contrato RNDC simulado, operación duplicada y restauración con conciliación.
 
 ---
 [Volver al índice general](../README.md)

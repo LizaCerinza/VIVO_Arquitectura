@@ -32,13 +32,13 @@ El procesador de fondo atiende trabajos muy distintos: **descargar documentos** 
 - (−) Si una clase necesita escalar por separado con evidencia, se evalúa en un nuevo ADR. No se pasa a microservicios de forma automática.
 
 ## Cumplimiento
-- **Prueba de carga mixta** (VAL-08/12/14): ráfaga de documentos, extractor lento y enlaces por vencer. Se verifica que el p95 de recepción se mantiene en 3 s o menos, que el trámite y la conciliación no se detienen, que no se pierden eventos y que ningún enlace vence por falta de prioridad.
+- **Prueba de carga mixta**: ráfaga de documentos, extractor lento y enlaces por vencer. Se verifica que el p95 de recepción se mantiene en 3 s o menos, que el trámite y la conciliación no se detienen, que no se pierden eventos y que ningún enlace vence por falta de prioridad.
 - **Métricas por clase:** tiempo de espera, antigüedad, recursos y costo.
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
 - **Relacionado con:** ADR-001 (estilo), ADR-002 (procesador de fondo y tabla de trabajos), ADR-003 (adaptador), ADR-006 (extracción); escenario EC-03; riesgos R-16 y R-17.
-- Ver [controles](../05_Diseno_de_Arquitectura_ADD/5.6_Controles_de_Arquitectura.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+- Ver [controles](../05_Diseno_de_Arquitectura_ADD/5.6_Controles_de_Arquitectura.md).
 
 ---
 [Volver al índice general](../README.md)

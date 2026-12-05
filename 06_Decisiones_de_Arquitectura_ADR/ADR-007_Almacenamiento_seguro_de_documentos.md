@@ -36,13 +36,13 @@ VIVO guarda documentos sensibles: identificaciones, facturas, manifiestos y evid
 - El hash prueba que el archivo no cambió, pero **no prueba quién lo creó**. La bitácora no equivale a no repudio.
 
 ## Cumplimiento
-- **Pruebas** (VAL-03/04/07/13/15): acceso ajeno bloqueado, archivos hostiles aislados en cuarentena, verificación de hash, restauración coherente y logs sin datos sensibles.
+- **Pruebas**: acceso ajeno bloqueado, archivos hostiles aislados en cuarentena, verificación de hash, restauración coherente y logs sin datos sensibles.
 - **Revisión de cumplimiento:** aprobación del plazo de retención por tipo de documento antes de producción.
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
 - **Relacionado con:** ADR-002 (descarga de documentos), ADR-004 (autorización), ADR-008 (restauración); riesgos R-04, R-07 y R-11.
-- El cifrado, por sí solo, no acredita el cumplimiento de la Ley 1581. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+- El cifrado, por sí solo, no acredita el cumplimiento de la Ley 1581. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md).
 
 ---
 [Volver al índice general](../README.md)

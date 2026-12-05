@@ -6,7 +6,7 @@
 Descargar soportes con prioridad, analizar, extraer candidatos y validar; revisar excepciones; no conceder permisos oficiales al extractor.
 
 ## Criterio de aceptación
-Superar VAL-03/04/07/12/14 del [plan de validación](../../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md). Datos sintéticos, sin llamadas reales RNDC durante pruebas.
+Superar las pruebas de permisos negativos, falla de BD o almacén, documentos sintéticos, extracción saturada y enlace vencido. Datos sintéticos, sin llamadas reales RNDC durante pruebas.
 
 ---
 [Volver al índice general](../../README.md)

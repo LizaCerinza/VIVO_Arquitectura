@@ -42,7 +42,7 @@ Cómo se ejecuta el trabajo lento o que depende de terceros (el procesador de fo
 - **Autoras:** Liza Cerinza, Valentina Luna.
 - **Aprobado:** 2026-12-01.
 - **Relacionado con:** ADR-002 (procesamiento diferido), ADR-009 (aislamiento de trabajos); riesgos R-04, R-05, R-09 y R-16; iteraciones ADD I1 e I5.
-- Los módulos no son servicios. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+- Los módulos no son servicios. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md).
 
 ---
 [Volver al índice general](../README.md)

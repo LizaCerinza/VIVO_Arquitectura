@@ -15,7 +15,7 @@
 | Respuesta | Sigue recibiendo en modo degradado: persiste los eventos aceptados, mantiene los trámites pendientes, deja de llamar al RNDC, alerta y reanuda solo los trabajos elegibles, sin repetir creaciones inciertas. |
 | Medida de respuesta | 0 eventos aceptados perdidos; p95 interno ≤ 3 s; alerta ≤ 5 min; iniciar reanudación ≤ 15 min tras recuperación confirmada. Objetivo mensual ≥ 99,5%, medido por separado. |
 
-**Validación:** VAL-01/04/08/12/14. Ver [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+**Validación:** pruebas de RNDC caído, falla de BD o almacén, carga de la tabla de trabajos, extracción saturada y enlace vencido.
 
 ---
 [Volver al índice general](../README.md)

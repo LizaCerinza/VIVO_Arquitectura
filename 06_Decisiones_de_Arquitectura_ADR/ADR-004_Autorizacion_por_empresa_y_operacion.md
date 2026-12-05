@@ -37,13 +37,13 @@ Toda acción se autoriza **por actor, recurso (persona, vehículo, operación), 
 - (−) Si una llamada al RNDC alcanzó a salir antes de una revocación, no se puede deshacer localmente: se concilia (ADR-005).
 
 ## Cumplimiento
-- **Matriz de pruebas negativas** de permisos (VAL-03/07/09): cada actor contra recursos ajenos, revocación entre el registro del trabajo y su ejecución, cuenta comprometida y cambio de versión de reglas. Meta: 0 datos ajenos y 0 llamadas no autorizadas.
+- **Matriz de pruebas negativas** de permisos: cada actor contra recursos ajenos, revocación entre el registro del trabajo y su ejecución, cuenta comprometida y cambio de versión de reglas. Meta: 0 datos ajenos y 0 llamadas no autorizadas.
 - **Prueba automática:** ningún repositorio expone consultas sin filtro por titular.
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
 - **Relacionado con:** ADR-005 (conciliación), ADR-007 (documentos); escenario EC-02; riesgos R-01, R-03, R-07, R-18 y R-19; controles en 5.6.
-- Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+- Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md).
 
 ---
 [Volver al índice general](../README.md)

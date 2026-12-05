@@ -186,6 +186,21 @@ workspace "VIVO" "Arquitectura de VIVO: monolito modular + procesador de fondo c
       autoLayout tb 300 200
     }
 
+    dynamic vivo "Secuencia_Recepcion_Tramite" "Flujo principal · Recepción de una solicitud y trámite ante el RNDC" {
+      conductor -> whatsapp "Envía la solicitud y los documentos"
+      whatsapp -> vivo.gateway "Envía el evento firmado"
+      vivo.gateway -> vivo.api "Entrada verificada"
+      vivo.api -> vivo.bd "Guarda solicitud y trabajo en una transacción; luego responde «recibido»"
+      vivo.worker -> vivo.bd "Toma el trabajo (SKIP LOCKED)"
+      vivo.worker -> whatsapp "Descarga los documentos"
+      vivo.worker -> vivo.docs "Guarda los documentos"
+      vivo.worker -> extractor "Solicita candidatos de datos"
+      vivo.worker -> rndc "Tramita el manifiesto"
+      vivo.worker -> vivo.bd "Registra resultado y evidencia"
+      vivo.worker -> whatsapp "Envía el resultado al conductor"
+      autoLayout lr
+    }
+
     dynamic vivo.worker "Secuencia_Conciliacion" "EC-01 · Respuesta perdida del RNDC y conciliación" {
       vivo.worker.planificador -> vivo.worker.orquestador "Asigna el trámite"
       vivo.worker.orquestador -> vivo.bd "Revalida y registra el intento"

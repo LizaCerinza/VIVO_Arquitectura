@@ -8,7 +8,7 @@
 | 4 | Aplicar reglas y confirmación |
 | 5 | Medir exactitud, expiración y carga |
 
-Criterio de término de la implementación: evidencias de VAL-03/04/07/12/14. Ver [plan](plan.md).
+Criterio de término de la implementación: evidencias de las pruebas de permisos negativos, falla de BD o almacén, documentos sintéticos, extracción saturada y enlace vencido. Ver [plan](plan.md).
 
 ---
 [Volver al índice general](../../README.md)

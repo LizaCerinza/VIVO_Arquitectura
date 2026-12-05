@@ -41,14 +41,14 @@ Todo acceso al RNDC pasa por **un único adaptador** que:
 - (−) Una respuesta que llega después de los 10 s queda como incierta y pasa a conciliación (más trabajo para EC-01).
 
 ## Cumplimiento
-- **Pruebas con el simulador** (VAL-01/02/06/15): caída de 30 minutos, recuperación, respuesta tardía y cambio de contrato. Se verifica que el circuito abre y cierra según los valores definidos.
+- **Pruebas con el simulador**: caída de 30 minutos, recuperación, respuesta tardía y cambio de contrato. Se verifica que el circuito abre y cierra según los valores definidos.
 - **Cero llamadas reales** en pruebas automáticas.
 - **Prueba automática de dependencias:** ningún módulo fuera del adaptador importa el cliente del RNDC.
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
 - **Relacionado con:** ADR-005 (conciliación), ADR-009 (prioridad de trabajos); escenarios EC-01 y EC-03; riesgos R-01, R-02, R-06 y R-10.
-- No garantiza la disponibilidad del RNDC ni presume detalles de su protocolo. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+- No garantiza la disponibilidad del RNDC ni presume detalles de su protocolo. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md).
 
 ---
 [Volver al índice general](../README.md)

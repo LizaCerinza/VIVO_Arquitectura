@@ -36,13 +36,13 @@ Para reducir la digitación (MN-02), VIVO extrae datos de los soportes que enví
 - La extracción **no certifica autenticidad**: un documento falso bien leído debe detectarse por reglas o revisión.
 
 ## Cumplimiento
-- **Conjunto de documentos sintéticos** (VAL-07/12/14): legibles, incorrectos, hostiles y con enlaces vencidos. Se mide la exactitud por campo frente al umbral de 95 % y la tasa de revisión.
+- **Conjunto de documentos sintéticos**: legibles, incorrectos, hostiles y con enlaces vencidos. Se mide la exactitud por campo frente al umbral de 95 % y la tasa de revisión.
 - **Prueba automática:** ningún candidato cambia un estado oficial sin pasar por reglas y confirmación.
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
 - **Relacionado con:** ADR-004 (autorización), ADR-007 (almacenamiento), ADR-009 (prioridad de trabajos); riesgos R-03, R-07, R-09, R-11, R-16 y R-17.
-- El 95 % es un umbral de diseño, no una medición. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+- El 95 % es un umbral de diseño, no una medición. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md).
 
 ---
 [Volver al índice general](../README.md)

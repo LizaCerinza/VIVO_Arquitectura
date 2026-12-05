@@ -8,7 +8,7 @@
 | 4 | Revalidar antes de cada acción |
 | 5 | Probar revocación y permisos negativos |
 
-Criterio de término de la implementación: evidencias de VAL-03/07/09. Ver [plan](plan.md).
+Criterio de término de la implementación: evidencias de las pruebas de permisos negativos, documentos sintéticos y versiones mixtas. Ver [plan](plan.md).
 
 ---
 [Volver al índice general](../../README.md)

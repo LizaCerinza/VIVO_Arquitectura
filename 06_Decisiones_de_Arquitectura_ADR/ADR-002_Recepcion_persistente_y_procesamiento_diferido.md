@@ -65,9 +65,9 @@ Este ADR toma **dos decisiones encadenadas**: dónde se ejecuta el trabajo y dó
 - (−) Si un enlace de WhatsApp vence antes de descargarlo, hay que pedir el documento de nuevo.
 
 ## Cumplimiento
-- **Prueba de recepción con el RNDC simulado caído** (VAL-01): la API confirma sin esperar al trámite.
-- **Pruebas de falla** antes y después del *commit* y reinicio del procesador a mitad de un trabajo (VAL-04/05): ningún evento confirmado se pierde y ningún efecto se duplica.
-- **Prueba de carga** con ráfagas de 50 eventos (VAL-08/12/14): el p95 de recepción se mantiene en 3 s o menos con la tabla de trabajos.
+- **Prueba de recepción con el RNDC simulado caído**: la API confirma sin esperar al trámite.
+- **Pruebas de falla** antes y después del *commit* y reinicio del procesador a mitad de un trabajo: ningún evento confirmado se pierde y ningún efecto se duplica.
+- **Prueba de carga** con ráfagas de 50 eventos: el p95 de recepción se mantiene en 3 s o menos con la tabla de trabajos.
 - **Prueba de documentos:** un archivo solo figura como recibido después de guardarse; un enlace vencido genera una solicitud de reenvío.
 - **Prueba de arquitectura:** el código de la API no puede llamar al adaptador RNDC ni al extractor.
 
@@ -75,7 +75,7 @@ Este ADR toma **dos decisiones encadenadas**: dónde se ejecuta el trabajo y dó
 - **Autoras:** Liza Cerinza, Valentina Luna.
 - **Aprobado:** 2026-12-01.
 - **Relacionado con:** ADR-001 (estilo), ADR-003 (adaptador RNDC y reintentos), ADR-005 (idempotencia y conciliación), ADR-007 (almacén documental), ADR-009 (prioridad de trabajos); escenarios EC-01 y EC-03; riesgos R-04, R-05, R-08 y R-17.
-- No es una transacción distribuida: todo ocurre en la misma base de datos. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+- No es una transacción distribuida: todo ocurre en la misma base de datos. Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md).
 
 ---
 [Volver al índice general](../README.md)

@@ -6,6 +6,13 @@ Propuesta de despliegue de VIVO en **Amazon Web Services**, región **sa-east-1 
 
 [Ampliar diagrama](imagenes/Despliegue_AWS.svg)
 
+### Diagrama con íconos de AWS
+La misma propuesta dibujada con los íconos oficiales de AWS: región, VPC, zonas de disponibilidad y cada servicio administrado.
+
+![Despliegue en AWS con íconos oficiales](imagenes/Despliegue_AWS_iconos.png)
+
+[Ampliar diagrama](imagenes/Despliegue_AWS_iconos.png) · Código: [Despliegue_AWS_diagrama.py](Despliegue_AWS_diagrama.py) (librería `diagrams` de Python, requiere Graphviz).
+
 ## Contenedores y servicio de AWS
 | Contenedor | Servicio de AWS | Por qué |
 | --- | --- | --- |
@@ -29,7 +36,7 @@ Propuesta de despliegue de VIVO en **Amazon Web Services**, región **sa-east-1 
 | Cae el RNDC | La recepción sigue; el adaptador abre el circuito y los trámites esperan (EC-03). |
 | Se restaura una copia | Recuperación en dos fases con conciliación antes de reactivar el trámite (ADR-008). |
 
-Los tamaños (CPU, memoria, número de tareas) se ajustan con las pruebas de carga VAL-08/12/14. Ver [ADR-008](../../06_Decisiones_de_Arquitectura_ADR/ADR-008_Recuperacion_con_conciliacion.md).
+Los tamaños (CPU, memoria, número de tareas) se ajustan con las pruebas de carga. Ver [ADR-008](../../06_Decisiones_de_Arquitectura_ADR/ADR-008_Recuperacion_con_conciliacion.md).
 
 ---
 [Volver al índice general](../../README.md)

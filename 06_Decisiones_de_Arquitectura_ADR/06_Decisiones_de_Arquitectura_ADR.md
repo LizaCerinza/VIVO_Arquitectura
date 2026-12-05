@@ -1,6 +1,6 @@
 # 6. Decisiones de arquitectura (ADR)
 
-Las nueve decisiones están **aprobadas** y cada una deja **una opción elegida con su porqué**. Siguen las siete secciones del formato de Richards & Ford (*Fundamentals of Software Architecture*):
+Las nueve decisiones están **aprobadas** y cada una deja **una opción elegida con su porqué**. Siguen las siete secciones del formato de ADR:
 
 - **Título.**
 - **Estado.**

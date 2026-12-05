@@ -37,13 +37,13 @@ El error más costoso de VIVO es **expedir dos veces la misma operación** o rep
 - (−) Una sola consulta negativa no basta si el RNDC no es consistente de inmediato: puede requerir una segunda verificación.
 
 ## Cumplimiento
-- **Pruebas con el simulador** (VAL-02/05/06/11/15): respuesta perdida, concurrencia, caída del procesador de fondo, dos solicitudes del mismo viaje y restauración. Metas: 0 duplicados y 0 estados oficiales sin evidencia.
+- **Pruebas con el simulador**: respuesta perdida, concurrencia, caída del procesador de fondo, dos solicitudes del mismo viaje y restauración. Metas: 0 duplicados y 0 estados oficiales sin evidencia.
 - **Restricción de unicidad** en la base de datos por identidad de operación y etapa.
 
 ## Notas
 - **Autoras:** Liza Cerinza, Valentina Luna · **Aprobado:** 2026-12-01.
 - **Relacionado con:** ADR-002 (trabajos), ADR-003 (adaptador), ADR-008 (restauración); escenario EC-01; riesgos R-02, R-08, R-10 y R-15.
-- Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md) y [plan de validación](../08_Evaluacion_de_Arquitectura/Plan_de_Validacion.md).
+- Ver [ADD](../05_Diseno_de_Arquitectura_ADD/05_Diseno_de_Arquitectura_ADD.md).
 
 ---
 [Volver al índice general](../README.md)
