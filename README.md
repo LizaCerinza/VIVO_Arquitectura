@@ -1,6 +1,6 @@
 # VIVO | Arquitectura de Software
 
-**Diseño de una arquitectura resiliente para automatizar solicitudes y expedición de manifiestos electrónicos de carga mediante WhatsApp.**
+**Diseño de una arquitectura para automatizar solicitudes y expedición de manifiestos electrónicos de carga mediante WhatsApp.**
 
 Pontificia Universidad Javeriana Cali · Maestría en Ingeniería de Software · Arquitectura de Software · 2026-2
 
