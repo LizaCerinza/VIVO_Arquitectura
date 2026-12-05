@@ -39,6 +39,8 @@ Tres situaciones críticas, con respuesta medible.
 
 ## Parte 3 · Diseño de arquitectura (C4)
 
+Las cuatro vistas (C1, C2 y los dos C3) son diagramas de Structurizr. Si se necesita ampliar un detalle, abrirlos en vivo en [Structurizr](https://playground.structurizr.com) con el código de [workspace.dsl](https://github.com/LizaCerinza/VIVO_Arquitectura/blob/main/05_Diseno_de_Arquitectura_ADD/5.4_Arquitectura_Refinada_C4/workspace.dsl).
+
 ### 07. C4 · Contexto · 1:00
 VIVO entre el conductor, WhatsApp y el RNDC.
 
